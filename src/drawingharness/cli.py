@@ -1,0 +1,322 @@
+"""Command line interface."""
+import argparse
+import json
+import datetime
+import sys
+from pathlib import Path
+
+from drawingharness.contracts.envelope import load_envelope
+from drawingharness.core.council import DECISIONS, Council
+from drawingharness.core.errors import HarnessError, ProjectError
+from drawingharness.core.handover import write_handover
+from drawingharness.core.language import DEFAULT, LANGUAGES
+from drawingharness.core import questionnaire, scaffold
+from drawingharness.core.pipeline import STATUS_FILE, Pipeline
+from drawingharness.core.project import DEFAULT_SYSTEM, SYSTEM_TYPES, Project
+from drawingharness.core.registry import Registry
+from drawingharness.core.schema import infer
+from drawingharness.core.services import OfflineTransport
+from drawingharness.core.simulation import latest_number, refresh, revise, simulate
+from drawingharness.core.storage import read_json, read_text, write_json
+from drawingharness.knowledge.library import FOLDER as LIBRARY_FOLDER
+from drawingharness.knowledge.library import BLOCK_PAGES, Library
+from drawingharness.knowledge.standards import Standards
+from drawingharness.knowledge.repository import STATUSES, KnowledgeBase
+
+ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_KNOWLEDGE = ROOT / "knowledge" / "research.json"
+PROFILES = ROOT / "handoffs"
+INPUT_SCHEMAS = ROOT / "schemas" / "inputs"
+LIBRARY = ROOT / LIBRARY_FOLDER
+STANDARDS = ROOT / "knowledge" / "standards"
+
+
+def _add_library(commands):
+    library = commands.add_parser("library", help="private standards and documents the experts learn from")
+    library.add_argument("--root", default=str(LIBRARY))
+    steps = library.add_subparsers(dest="action")
+    done = steps.add_parser("done", help="record that an expert studied a document")
+    done.add_argument("document")
+    done.add_argument("--by", required=True)
+    split = steps.add_parser("split", help="write the text of a document in blocks of pages")
+    split.add_argument("document")
+    split.add_argument("--pages", type=int, default=BLOCK_PAGES)
+
+
+def _add_standards(commands):
+    standards = commands.add_parser("standards", help="data extracted from published standards")
+    steps = standards.add_subparsers(dest="action")
+    find = steps.add_parser("search", help="tables whose title or keywords contain every word")
+    find.add_argument("words", nargs="+")
+    show = steps.add_parser("show", help="print one table as JSON")
+    show.add_argument("standard")
+    show.add_argument("table")
+
+
+def _add_council(commands):
+    council = commands.add_parser("council", help="debate and decision of the design of a project")
+    council.add_argument("project", help="project directory")
+    steps = council.add_subparsers(dest="action")
+    steps.add_parser("propose", help="record the proposal of the council").add_argument("file")
+    decide = steps.add_parser("decide", help="record the decision of the user")
+    decide.add_argument("decision", choices=DECISIONS)
+    decide.add_argument("--reason", default="")
+
+
+def _add_questionnaire(commands):
+    form = commands.add_parser("questionnaire", help="questions of the council, answered in a form inside the project")
+    form.add_argument("project", help="project directory")
+    steps = form.add_subparsers(dest="action", required=True)
+    steps.add_parser("add", help="record the questions of the council").add_argument("file")
+    steps.add_parser("build", help="write the HTML form").add_argument("--lang", default=DEFAULT, choices=sorted(LANGUAGES))
+    steps.add_parser("apply", help="copy the saved answers into the inputs")
+    steps.add_parser("status", help="count the questions still open")
+
+
+def _add_project_files(commands):
+    handoff = commands.add_parser("handoff", help="write the design data requested by another harness")
+    handoff.add_argument("project", help="project directory, already run")
+    handoff.add_argument("--profile", required=True, help="name of a file in handoffs/")
+    new = commands.add_parser("new", help="create a blank project with every datum to be filled in")
+    new.add_argument("directory")
+    new.add_argument("--from", dest="source", help="existing project whose modules and wording are kept")
+    new.add_argument("--system", default=DEFAULT_SYSTEM, choices=SYSTEM_TYPES, help="without --from")
+
+
+def build_parser():
+    parser = argparse.ArgumentParser(prog="drawingharness", description="2D drawing engineering harness")
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("modules", help="list the available modules")
+    run = commands.add_parser("run", help="run every module of a project")
+    run.add_argument("project", help="project directory")
+    run.add_argument("--no-figures", action="store_true")
+    run.add_argument("--offline", action="store_true", help="use only cached external data")
+    run.add_argument("--all", action="store_true", help="calculate every module again, even the unchanged ones")
+    run.add_argument("--lang", default=DEFAULT, choices=sorted(LANGUAGES), help="report language")
+    _add_project_files(commands)
+    simulation = commands.add_parser("simulate", help="run the design, in every language, into the next numbered simulation folder")
+    simulation.add_argument("project", help="project directory")
+    simulation.add_argument("--no-figures", action="store_true")
+    simulation.add_argument("--offline", action="store_true", help="use only cached external data")
+    simulation.add_argument("--revise", type=int, metavar="NNN",
+                            help="run the design again inside this existing simulation instead of creating a new one")
+    simulation.add_argument("--reason", default="", help="why the simulation is revised (with --revise)")
+    status = commands.add_parser("status", help="tell whether the documents of a project may be issued")
+    status.add_argument("project", help="project directory, already run")
+    schemas = commands.add_parser("schemas", help="regenerate the input schemas from a project")
+    schemas.add_argument("project", help="project directory")
+    check = commands.add_parser("validate", help="validate an exchange envelope or exchange file")
+    check.add_argument("file")
+    _add_library(commands)
+    _add_standards(commands)
+    for add_commands in (_add_council, _add_questionnaire):
+        add_commands(commands)
+    knowledge = commands.add_parser("knowledge", help="research knowledge base")
+    knowledge.add_argument("--file", default=str(DEFAULT_KNOWLEDGE))
+    actions = knowledge.add_subparsers(dest="action", required=True)
+    actions.add_parser("search").add_argument("query")
+    actions.add_parser("list", help="every stored question: read it before researching")
+    actions.add_parser("import", help="add a JSON list of research results").add_argument("results")
+    add = actions.add_parser("add")
+    for name in ("topic", "question", "finding"):
+        add.add_argument(f"--{name}", required=True)
+    add.add_argument("--status", required=True, choices=STATUSES)
+    add.add_argument("--source", action="append", default=[])
+    return parser
+
+
+def _modules(_arguments):
+    registry = Registry.discover()
+    for module_id in registry.ids():
+        manifest = registry.get(module_id)
+        print(f"{manifest.id} {manifest.version} - {manifest.title}")
+
+
+def _run(arguments):
+    project = Project.load(arguments.project)
+    registry = Registry.discover(*project.plugin_directories)
+    transport = OfflineTransport() if arguments.offline else None
+    pipeline = Pipeline(project, registry, draw_figures=not arguments.no_figures, transport=transport,
+                        report_language=arguments.lang, force=arguments.all)
+    for report in pipeline.run():
+        state = "unchanged" if report.module_id in pipeline.reused else "calculated"
+        print(f"[ok] {report.module_id}: {len(report.envelope.outputs)} outputs ({state})")
+        if report.changed:
+            print("     changed since last run: " + ", ".join(report.changed))
+        for warning in report.warnings:
+            print("     WARNING: " + warning)
+        for path in report.published:
+            print(f"     published: {path}")
+    for module_id, reason in pipeline.skipped.items():
+        print(f"[skipped] {module_id}: {reason}")
+    print(f"Build directory: {project.build_path}")
+
+
+def _handoff(arguments):
+    project = Project.load(arguments.project)
+    print(f"written: {write_handover(project, PROFILES / f'{arguments.profile}.json')}")
+
+
+def _new(arguments):
+    if arguments.source:
+        count = scaffold.from_project(arguments.directory, arguments.source)
+    else:
+        registry = Registry.discover()
+        modules = [m for m in registry.ids()
+                   if not registry.get(m).systems or arguments.system in registry.get(m).systems]
+        count = scaffold.from_schemas(arguments.directory, INPUT_SCHEMAS, modules, arguments.system)
+    print(f"created {arguments.directory}: {count} values to fill in, listed in {scaffold.PENDING_FILE}")
+
+
+def _simulate(arguments):
+    project = Project.load(arguments.project)
+    registry = Registry.discover(*project.plugin_directories)
+    transport = OfflineTransport() if arguments.offline else None
+    if arguments.revise:
+        done = revise(project, registry, arguments.revise, arguments.reason, not arguments.no_figures, transport)
+    else:
+        if arguments.reason:
+            raise ProjectError("--reason is only used with --revise")
+        done = simulate(project, registry, not arguments.no_figures, transport)
+    for report in done.reports:
+        for warning in report.warnings:
+            print(f"WARNING {report.module_id}: {warning}")
+    print(f"simulation {done.number:03d} ({done.status['state']}): {done.directory}")
+
+
+def _record_council(arguments, project, council, number):
+    if arguments.action == "propose":
+        entry = council.propose(project.system_type, number, read_text(Path(arguments.file)),
+                                datetime.date.today().isoformat())
+        print(f"proposal {entry['id']} of simulation {number:03d} recorded: waiting for the decision of the user")
+        for warning in entry["warnings"]:
+            print(f"WARNING: {warning}")
+    else:
+        entry = council.decide(project.system_type, number, arguments.decision, arguments.reason)
+        print(f"proposal {entry['id']} {entry['status']}")
+    refresh(project, Registry.discover(), number)
+
+
+def _council(arguments):
+    project = Project.load(arguments.project)
+    council, number = Council(project.directory), latest_number(project)
+    if arguments.action:
+        if not number:
+            raise ProjectError("simulate the project before the debate")
+        _record_council(arguments, project, council, number)
+        return
+    print(f"simulation {number:03d}: {council.state(project.system_type, number)}")
+    print(f"demands in force: {len(council.demands(project.system_type))}")
+    for entry in council.proposals():
+        print(f"  {entry['id']} [{entry['status']}] {entry['system_type']}, sim-{entry['simulation']:03d}")
+
+
+def _questionnaire(arguments):
+    project = Project.load(arguments.project)
+    folder = project.directory
+    if arguments.action == "add":
+        print("recorded: " + ", ".join(questionnaire.add(folder, read_json(arguments.file))))
+    elif arguments.action == "build":
+        print(f"form: {questionnaire.build(folder, arguments.lang, project.id)}")
+    elif arguments.action == "apply":
+        print(f"applied {len(questionnaire.apply(folder))} answers; run the project again")
+    else:
+        counts = questionnaire.counts(folder)
+        print(f"open {counts[questionnaire.OPEN]}, applied {counts[questionnaire.APPLIED_STATUS]}")
+
+
+def _status(arguments):
+    path = Project.load(arguments.project).build_path / STATUS_FILE
+    if not path.is_file():
+        raise ProjectError(f"{path}: run the project first")
+    status = read_json(path)
+    print(f"state: {status['state']}")
+    for module_id, matters in status["blockers"].items():
+        print(f"  {module_id}: {len(matters)} open")
+        for matter in matters:
+            print(f"    - {matter}")
+
+
+def _schemas(arguments):
+    project = Project.load(arguments.project)
+    for module_id in project.modules:
+        schema = infer(read_json(project.inputs_path(module_id)))
+        write_json(INPUT_SCHEMAS / f"{module_id}.schema.json", dict(title=f"Inputs of {module_id}", **schema))
+    print(f"written: {len(project.modules)} schemas in {INPUT_SCHEMAS}")
+
+
+def _validate(arguments):
+    data = read_json(arguments.file)
+    envelopes = [load_envelope(item) for item in data.get("modules", [data])]
+    print(f"valid: {len(envelopes)} envelope(s)")
+
+
+def _library(arguments):
+    library = Library(arguments.root)
+    if arguments.action == "done":
+        library.mark_studied(arguments.document, arguments.by)
+        print(f"studied: {arguments.document} ({arguments.by})")
+        return
+    if arguments.action == "split":
+        blocks = library.split(arguments.document, arguments.pages)
+        for path in blocks:
+            print(path)
+        print(f"{len(blocks)} blocks")
+        return
+    library.prepare()
+    documents = library.documents()
+    for document in documents:
+        print(f"[{document.status}] {document.path} {', '.join(document.experts)}".rstrip())
+    pending = sum(d.status != "studied" for d in documents)
+    print(f"{len(documents)} documents, {pending} to study, in {library.root}")
+
+
+def _standards(arguments):
+    standards = Standards(STANDARDS)
+    if arguments.action == "show":
+        print(json.dumps(standards.table(arguments.standard, arguments.table), ensure_ascii=False, indent=1))
+        return
+    for name, table in standards.search(arguments.words if arguments.action == "search" else []):
+        pages = ", ".join(map(str, table["source"]["pages"]))
+        print(f"{name} {table['id']}: {table['title']} (p. {pages})")
+
+
+def _knowledge(arguments):
+    base = KnowledgeBase(arguments.file)
+    if arguments.action == "search":
+        for entry in base.search(arguments.query):
+            print(f"{entry.id} [{entry.status}] {entry.question}\n    {entry.finding}")
+            for source in entry.sources:
+                print(f"    {source}")
+    elif arguments.action == "list":
+        for entry in base.entries:
+            print(f"{entry.id} [{entry.status}] {entry.topic}: {entry.question}")
+        print(f"{len(base.entries)} stored")
+    elif arguments.action == "import":
+        target = Path(arguments.file).resolve()
+        shared = [DEFAULT_KNOWLEDGE, *DEFAULT_KNOWLEDGE.parent.glob("experts/*.json")]
+        shared += Library(LIBRARY).memory_files()
+        others = [KnowledgeBase(p) for p in shared if p.resolve() != target]
+        added, rejected = base.add_many(datetime.date.today().isoformat(), read_json(arguments.results), others)
+        for question, reason in rejected:
+            print(f"rejected: {question} ({reason})")
+        print(f"added {len(added)}, rejected {len(rejected)}")
+    else:
+        entry = base.add(datetime.date.today().isoformat(), arguments.topic, arguments.question,
+                         arguments.finding, arguments.status, arguments.source)
+        print(f"saved {entry.id}")
+
+
+HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "new": _new, "simulate": _simulate, "status": _status,
+            "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "knowledge": _knowledge,
+            "council": _council, "questionnaire": _questionnaire}
+
+
+def main(argv=None):
+    arguments = build_parser().parse_args(argv)
+    try:
+        HANDLERS[arguments.command](arguments)
+    except HarnessError as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 1
+    return 0

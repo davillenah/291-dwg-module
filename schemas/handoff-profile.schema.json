@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Handover profile",
+  "type": "object",
+  "required": ["consumer", "outputs"],
+  "additionalProperties": false,
+  "properties": {
+    "consumer": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "description": {"type": "string"},
+    "outputs": {"type": "array", "items": {"type": "string"}}
+  }
+}

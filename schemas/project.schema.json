@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "project.json",
+  "type": "object",
+  "required": ["id", "discipline", "modules"],
+  "properties": {
+    "id": {"type": "string"},
+    "discipline": {"type": "string"},
+    "system_type": {"enum": ["on-grid", "off-grid", "hybrid"]},
+    "synthetic_data": {"type": "boolean"},
+    "template_prefix": {"type": "string"},
+    "installation": {"type": "object", "additionalProperties": false,
+      "required": ["mounting", "connection", "phases", "voltage", "inverter", "country"],
+      "properties": {"mounting": {"type": "string"}, "connection": {"type": "string"}, "phases": {"type": "integer"},
+        "voltage": {"type": "string"}, "inverter": {"type": "string"}, "country": {"type": "string"}}},
+    "modules": {"type": "array", "items": {"type": "string"}},
+    "imports": {"type": "array", "items": {"type": "string"}},
+    "plugin_directories": {"type": "array", "items": {"type": "string"}},
+    "publish": {"type": "object", "additionalProperties": {
+      "type": "object", "additionalProperties": false,
+      "properties": {"report": {"type": "string"}, "record": {"type": "string"}, "assets": {"type": "string"}}}}
+  }
+}

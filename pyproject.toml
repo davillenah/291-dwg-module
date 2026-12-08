@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drawingharness"
+version = "0.1.0"
+description = "2D drawing engineering harness: self-contained modules with a versioned communication contract"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "matplotlib>=3.8"]
+
+[project.scripts]
+drawingharness = "drawingharness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["manifest.json", "template*.md", "clauses.*.json", "phases.*.json", "notes.*.json", "words.*.json", "installation.*.json", "earthing.*.json", "example.*.json", "thermal_sets.json", "forms/*"]

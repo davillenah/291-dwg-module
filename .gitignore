@@ -1,0 +1,31 @@
+# private project data and anything produced from it
+projects/
+tests/golden/files/*
+!tests/golden/files/agents.json
+tests/golden/files-en/
+# local settings
+CLAUDE.local.md
+.claude/settings.local.json
+.env
+# documents, drawings and images never belong to the harness
+*.pdf
+*.doc*
+*.xls*
+*.dxf
+*.dwg
+*.png
+*.jpg
+*.jpeg
+*.zip
+# generated
+__pycache__/
+*.pyc
+*.tmp
+*.egg-info/
+build/
+# internal files and simulations of projects kept elsewhere in the tree
+.drawingharness/
+simulaciones/
+simulations/
+# private standards and documents for the experts, and what they learn from them
+/library/

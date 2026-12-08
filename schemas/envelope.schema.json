@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Communication contract 1.x envelope",
+  "description": "Structure only. Unique names and the revision hash are checked by contracts/envelope.py.",
+  "type": "object",
+  "required": ["contract_version", "discipline", "project", "module", "revision", "outputs"],
+  "additionalProperties": false,
+  "properties": {
+    "contract_version": {"type": "string", "pattern": "^1\\."},
+    "discipline": {"type": "string"},
+    "project": {"type": "string"},
+    "module": {"type": "object", "required": ["id", "version"], "additionalProperties": false,
+               "properties": {"id": {"type": "string"}, "version": {"type": "string"}}},
+    "revision": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "outputs": {"type": "array", "items": {
+      "type": "object", "required": ["name", "value", "unit"], "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$"},
+        "value": {"type": ["number", "string", "boolean", "object", "array"]},
+        "unit": {"type": "string", "pattern": "."},
+        "origin": {"enum": ["input", "calculated", "declared"]},
+        "status": {"enum": ["preliminary", "verified"]}
+      }}},
+    "requests": {"type": "array", "items": {
+      "type": "object", "required": ["name", "from_discipline", "reason"], "additionalProperties": false,
+      "properties": {"name": {"type": "string"}, "from_discipline": {"type": "string"}, "reason": {"type": "string"}}}}
+  }
+}
