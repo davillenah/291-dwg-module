@@ -1,0 +1,12 @@
+{
+  "title": "Single-line diagram",
+  "not_to_scale": "N.T.S.",
+  "revision": "Rev.",
+  "unprotected": "Circuit {circuit} has no protection device in the data received: it is drawn without one.",
+  "none": "none",
+  "board": "Board",
+  "page": "Page",
+  "circuits": "Circuits",
+  "all_protected": "Every circuit has a protection device in the data received.",
+  "sheet": "Sheet"
+}

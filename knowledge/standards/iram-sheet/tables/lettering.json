@@ -1,0 +1,24 @@
+{
+ "id": "lettering",
+ "title": "Lettering: capital height to font size ratio",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "lettering"
+ ],
+ "unit": "ratio",
+ "value": {
+  "cap_height_ratio": 0.72
+ },
+ "source": {
+  "standard": "IRAM 4504 / IRAM 4508",
+  "edition": "Manual IRAM Ed. XXVII (as cited in the EPC-291 code)",
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 (docstring and constants of its sheet generator) without a page; locate the page in the private library before approval.",
+  "clause": "IRAM 4503"
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

@@ -1,0 +1,277 @@
+{
+ "contract_version": "1.0",
+ "discipline": "low-voltage",
+ "project": "example-office-building",
+ "module": {
+  "id": "example-import",
+  "version": "1.0.0"
+ },
+ "revision": "d76714dc275294ef8b83e03978ce1439d7f545ea2b1d8bf5dc548699034da0fb",
+ "outputs": [
+  {
+   "name": "feeders.sections",
+   "value": [
+    {
+     "circuit": "TG-01",
+     "section_mm2": 1.5,
+     "material": "Cu",
+     "insulation": "PVC",
+     "parallel": 1,
+     "length_m": 25
+    },
+    {
+     "circuit": "TG-02",
+     "section_mm2": 2.5,
+     "material": "Cu",
+     "insulation": "PVC",
+     "parallel": 1,
+     "length_m": 25
+    },
+    {
+     "circuit": "TG-03",
+     "section_mm2": 2.5,
+     "material": "Cu",
+     "insulation": "PVC",
+     "parallel": 1,
+     "length_m": 25
+    },
+    {
+     "circuit": "TG-04",
+     "section_mm2": 1.5,
+     "material": "Cu",
+     "insulation": "PVC",
+     "parallel": 1,
+     "length_m": 25
+    },
+    {
+     "circuit": "TG-05",
+     "section_mm2": 4,
+     "material": "Cu",
+     "insulation": "PVC",
+     "parallel": 1,
+     "length_m": 25
+    },
+    {
+     "circuit": "TS1-01",
+     "section_mm2": 1.5,
+     "material": "Cu",
+     "insulation": "PVC",
+     "parallel": 1,
+     "length_m": 25
+    },
+    {
+     "circuit": "TS1-02",
+     "section_mm2": 2.5,
+     "material": "Cu",
+     "insulation": "PVC",
+     "parallel": 1,
+     "length_m": 25
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "loads.boards",
+   "value": [
+    {
+     "id": "TG",
+     "name": "Tablero general",
+     "simultaneity": 0.8
+    },
+    {
+     "id": "TS1",
+     "name": "Tablero seccional 1",
+     "simultaneity": 0.7
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "loads.circuits",
+   "value": [
+    {
+     "board": "TG",
+     "id": "TG-01",
+     "description": "Iluminación planta baja",
+     "kind": "lighting",
+     "phases": 1,
+     "phase": "L1",
+     "power_w": 1800,
+     "power_factor": 0.9,
+     "utilization": 1.0,
+     "ib_a": 8.7
+    },
+    {
+     "board": "TG",
+     "id": "TG-02",
+     "description": "Tomacorrientes oficinas",
+     "kind": "sockets",
+     "phases": 1,
+     "phase": "L1",
+     "power_w": 3000,
+     "power_factor": 0.9,
+     "utilization": 1.0,
+     "ib_a": 14.5
+    },
+    {
+     "board": "TG",
+     "id": "TG-03",
+     "description": "Aire acondicionado",
+     "kind": "hvac",
+     "phases": 3,
+     "phase": "L123",
+     "power_w": 5500,
+     "power_factor": 0.9,
+     "utilization": 1.0,
+     "ib_a": 8.8
+    },
+    {
+     "board": "TG",
+     "id": "TG-04",
+     "description": "Bomba de agua",
+     "kind": "motor",
+     "phases": 3,
+     "phase": "L123",
+     "power_w": 2200,
+     "power_factor": 0.9,
+     "utilization": 1.0,
+     "ib_a": 3.9
+    },
+    {
+     "board": "TG",
+     "id": "TG-05",
+     "description": "Tablero seccional 1",
+     "kind": "power",
+     "phases": 3,
+     "phase": "L123",
+     "power_w": 9000,
+     "power_factor": 0.9,
+     "utilization": 1.0,
+     "ib_a": 14.4
+    },
+    {
+     "board": "TS1",
+     "id": "TS1-01",
+     "description": "Iluminación primer piso",
+     "kind": "lighting",
+     "phases": 1,
+     "phase": "L1",
+     "power_w": 1500,
+     "power_factor": 0.9,
+     "utilization": 1.0,
+     "ib_a": 7.2
+    },
+    {
+     "board": "TS1",
+     "id": "TS1-02",
+     "description": "Tomacorrientes primer piso",
+     "kind": "sockets",
+     "phases": 1,
+     "phase": "L1",
+     "power_w": 2500,
+     "power_factor": 0.9,
+     "utilization": 1.0,
+     "ib_a": 12.1
+    }
+   ],
+   "unit": "-",
+   "origin": "input",
+   "status": "preliminary"
+  },
+  {
+   "name": "protection.devices",
+   "value": [
+    {
+     "id": "Q-TG-01",
+     "circuit": "TG-01",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 10,
+     "icu_ka": 6,
+     "rcd_ma": 0,
+     "upstream": ""
+    },
+    {
+     "id": "Q-TG-02",
+     "circuit": "TG-02",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 16,
+     "icu_ka": 6,
+     "rcd_ma": 30,
+     "upstream": ""
+    },
+    {
+     "id": "Q-TG-03",
+     "circuit": "TG-03",
+     "type": "mccb",
+     "curve": "",
+     "in_a": 16,
+     "icu_ka": 10,
+     "rcd_ma": 0,
+     "upstream": ""
+    },
+    {
+     "id": "Q-TG-04",
+     "circuit": "TG-04",
+     "type": "mccb",
+     "curve": "",
+     "in_a": 10,
+     "icu_ka": 10,
+     "rcd_ma": 0,
+     "upstream": ""
+    },
+    {
+     "id": "Q-TG-05",
+     "circuit": "TG-05",
+     "type": "mccb",
+     "curve": "",
+     "in_a": 20,
+     "icu_ka": 10,
+     "rcd_ma": 0,
+     "upstream": ""
+    },
+    {
+     "id": "Q-TS1-01",
+     "circuit": "TS1-01",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 10,
+     "icu_ka": 6,
+     "rcd_ma": 0,
+     "upstream": ""
+    },
+    {
+     "id": "Q-TS1-02",
+     "circuit": "TS1-02",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 16,
+     "icu_ka": 6,
+     "rcd_ma": 30,
+     "upstream": ""
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "supply.system",
+   "value": {
+    "nominal_voltage_v": 400,
+    "phase_voltage_v": 230,
+    "phases": 3,
+    "frequency_hz": 50
+   },
+   "unit": "-",
+   "origin": "input",
+   "status": "preliminary"
+  }
+ ],
+ "requests": []
+}

@@ -1,0 +1,38 @@
+{
+ "id": "sheet-marks",
+ "title": "Sheet marks: coordinate letters, comparison scale, orientation arrow",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "sheet",
+  "marks"
+ ],
+ "unit": "mm",
+ "value": {
+  "coordinate_letters": "MLKJHGFEDCBA",
+  "comparison_scale": {
+   "length": 200,
+   "tick_pitch": 10,
+   "offset_from_edge": 10,
+   "tick_length": 5
+  },
+  "orientation_arrow": {
+   "half_width": 3,
+   "lift": 1,
+   "stem": 4,
+   "head_depth": 3,
+   "head_half_width": 1
+  }
+ },
+ "source": {
+  "standard": "IRAM 4504 / IRAM 4508",
+  "edition": "Manual IRAM Ed. XXVII (as cited in the EPC-291 code)",
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 (docstring and constants of its sheet generator) without a page; locate the page in the private library before approval.",
+  "clause": "IRAM 4504 2.3.3, 2.3.4, 2.5, fig. 6, fig. 7"
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

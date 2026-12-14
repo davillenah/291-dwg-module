@@ -1,0 +1,27 @@
+{
+ "id": "coordinate-strip-width",
+ "title": "Coordinate strip width",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "coordinate",
+  "strip",
+  "width"
+ ],
+ "unit": "mm",
+ "value": {
+  "with_coordinates": 5,
+  "without": 0
+ },
+ "source": {
+  "standard": "IRAM 4504",
+  "edition": "Manual IRAM Ed. XXVII (as cited in code docstring)",
+  "clause": "fig. 6 (not cited at the line)",
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 without its page; locate the page in the private library before approval."
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

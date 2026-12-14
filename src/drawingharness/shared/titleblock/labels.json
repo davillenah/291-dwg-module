@@ -1,0 +1,6 @@
+{
+ "es": {"date": "Fecha", "name": "Nombre", "drawn_by": "Dibujado por:", "checked_by": "Revisado por:", "approved_by": "Aprobado por:",
+        "scale": "Escala:", "tolerance": "Toler.", "roughness": "Rug.", "sheet_title": "Lámina {format} {width} x {height} IRAM 4504 / 4508"},
+ "en": {"date": "Date", "name": "Name", "drawn_by": "Drawn by:", "checked_by": "Checked by:", "approved_by": "Approved by:",
+        "scale": "Scale:", "tolerance": "Tol.", "roughness": "Rough.", "sheet_title": "Sheet {format} {width} x {height} IRAM 4504 / 4508"}
+}

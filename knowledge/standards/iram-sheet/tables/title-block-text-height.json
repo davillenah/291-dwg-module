@@ -1,0 +1,25 @@
+{
+ "id": "title-block-text-height",
+ "title": "Title block text height (2.5)",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "title",
+  "block",
+  "text",
+  "height"
+ ],
+ "unit": "mm",
+ "value": 2.5,
+ "source": {
+  "standard": "IRAM 4503",
+  "edition": "Manual IRAM Ed. XXVII (as cited in code docstring)",
+  "clause": null,
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 without its page; locate the page in the private library before approval."
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

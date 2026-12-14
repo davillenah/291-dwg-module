@@ -1,0 +1,5744 @@
+{
+ "library": "SLD_LV",
+ "category": "LV",
+ "diagram_type": "SLD",
+ "version": "2.4.0",
+ "units": "mm",
+ "symbols": [
+  {
+   "id": "lv_acb_basic",
+   "file": "291_E_LV_SLD_IEC60617_acb.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 50.5,
+    "h": 43.85
+   },
+   "viewBox": {
+    "x": -38.525,
+    "y": -1.6,
+    "w": 50.5,
+    "h": 43.85
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "ACB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -14.461,
+     "y": 18.454,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_acb_basic_1p_mld",
+    "lv_acb_basic_2p_mld",
+    "lv_acb_basic_3p_mld",
+    "lv_acb_basic_4p_mld"
+   ],
+   "title": {
+    "en": "Air circuit breaker (ACB), legend symbol",
+    "es": "Interruptor de aire ACB (símbolo de leyenda)"
+   }
+  },
+  {
+   "id": "lv_acb_drawout",
+   "file": "291_E_LV_SLD_IEC60617_acb_drawout.svg",
+   "origin": "generated",
+   "size": {
+    "w": 50.5,
+    "h": 43.85
+   },
+   "viewBox": {
+    "x": -38.525,
+    "y": -1.6,
+    "w": 50.5,
+    "h": 43.85
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "ACB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -14.525,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_acb_drawout_1p_mld",
+    "lv_acb_drawout_2p_mld",
+    "lv_acb_drawout_3p_mld",
+    "lv_acb_drawout_4p_mld"
+   ],
+   "title": {
+    "en": "Air circuit breaker (ACB), drawout",
+    "es": "Interruptor de aire ACB extraíble"
+   }
+  },
+  {
+   "id": "lv_acb_lsig",
+   "file": "291_E_LV_SLD_IEC60617_acb_lsig.svg",
+   "origin": "generated",
+   "size": {
+    "w": 50.5,
+    "h": 43.85
+   },
+   "viewBox": {
+    "x": -38.525,
+    "y": -1.6,
+    "w": 50.5,
+    "h": 43.85
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "I>>>",
+    "I>>",
+    "ACB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -14.525,
+     "y": 3.47273,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 10.2727,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 13.2727,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 16.2727,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 19.2727,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_acb_lsig_1p_mld",
+    "lv_acb_lsig_2p_mld",
+    "lv_acb_lsig_3p_mld",
+    "lv_acb_lsig_4p_mld"
+   ],
+   "title": {
+    "en": "Air circuit breaker (ACB), with LSIG trip unit",
+    "es": "Interruptor de aire ACB con unidad LSIG"
+   }
+  },
+  {
+   "id": "lv_acb_lsig_drawout",
+   "file": "291_E_LV_SLD_IEC60617_acb_lsig_drawout.svg",
+   "origin": "generated",
+   "size": {
+    "w": 50.5,
+    "h": 43.85
+   },
+   "viewBox": {
+    "x": -38.525,
+    "y": -1.6,
+    "w": 50.5,
+    "h": 43.85
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "I>>>",
+    "I>>",
+    "ACB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -14.525,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_acb_lsig_drawout_1p_mld",
+    "lv_acb_lsig_drawout_2p_mld",
+    "lv_acb_lsig_drawout_3p_mld",
+    "lv_acb_lsig_drawout_4p_mld"
+   ],
+   "title": {
+    "en": "Air circuit breaker (ACB), with LSIG trip unit, drawout",
+    "es": "Interruptor de aire ACB con unidad LSIG extraíble"
+   }
+  },
+  {
+   "id": "lv_acb_lsig_motorized",
+   "file": "291_E_LV_SLD_IEC60617_acb_lsig_motorized.svg",
+   "origin": "generated",
+   "size": {
+    "w": 78.56,
+    "h": 53.8
+   },
+   "viewBox": {
+    "x": -68.08,
+    "y": -4.5,
+    "w": 78.56,
+    "h": 53.8
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 48.03,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "M",
+    "I>>>",
+    "I>>",
+    "ACB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -26.485,
+     "y": 3.832,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "2000 A",
+     "x": -26.485,
+     "y": 10.632,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "66 kA",
+     "x": -26.485,
+     "y": 13.632,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -26.485,
+     "y": 16.632,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -26.485,
+     "y": 19.632,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_acb_lsig_motorized_1p_mld",
+    "lv_acb_lsig_motorized_2p_mld",
+    "lv_acb_lsig_motorized_3p_mld",
+    "lv_acb_lsig_motorized_4p_mld"
+   ],
+   "title": {
+    "en": "Air circuit breaker (ACB), with LSIG trip unit, motor-operated",
+    "es": "Interruptor de aire ACB con unidad LSIG motorizado"
+   }
+  },
+  {
+   "id": "lv_acb_lsig_motorized_drawout",
+   "file": "291_E_LV_SLD_IEC60617_acb_lsig_motorized_drawout.svg",
+   "origin": "generated",
+   "size": {
+    "w": 78.56,
+    "h": 53.8
+   },
+   "viewBox": {
+    "x": -68.08,
+    "y": -4.5,
+    "w": 78.56,
+    "h": 53.8
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 48.03,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "M",
+    "I>>>",
+    "I>>",
+    "ACB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -26.485,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "2000 A",
+     "x": -26.485,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "66 kA",
+     "x": -26.485,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -26.485,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -26.485,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_acb_lsig_motorized_drawout_1p_mld",
+    "lv_acb_lsig_motorized_drawout_2p_mld",
+    "lv_acb_lsig_motorized_drawout_3p_mld",
+    "lv_acb_lsig_motorized_drawout_4p_mld"
+   ],
+   "title": {
+    "en": "Air circuit breaker (ACB), with LSIG trip unit, motor-operated, drawout",
+    "es": "Interruptor de aire ACB con unidad LSIG motorizado extraíble"
+   }
+  },
+  {
+   "id": "lv_acb_motorized",
+   "file": "291_E_LV_SLD_IEC60617_acb_motorized.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 78.56,
+    "h": 41.1
+   },
+   "viewBox": {
+    "x": -68.08,
+    "y": -4.5,
+    "w": 78.56,
+    "h": 41.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "M",
+    "ACB"
+   ],
+   "label_slots": [
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -19.593,
+     "y": 13.265,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "2000 A",
+     "x": -19.598,
+     "y": 23.456,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "66 kA",
+     "x": -19.608,
+     "y": 28.206,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_acb_motorized_1p_mld",
+    "lv_acb_motorized_2p_mld",
+    "lv_acb_motorized_3p_mld",
+    "lv_acb_motorized_4p_mld"
+   ],
+   "title": {
+    "en": "Air circuit breaker (ACB), motor-operated",
+    "es": "Interruptor de aire ACB con motorización"
+   }
+  },
+  {
+   "id": "lv_acb_motorized_drawout",
+   "file": "291_E_LV_SLD_IEC60617_acb_motorized_drawout.svg",
+   "origin": "generated",
+   "size": {
+    "w": 78.56,
+    "h": 41.1
+   },
+   "viewBox": {
+    "x": -68.08,
+    "y": -4.5,
+    "w": 78.56,
+    "h": 41.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "M",
+    "ACB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -26.485,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "2000 A",
+     "x": -26.485,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "66 kA",
+     "x": -26.485,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -26.485,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -26.485,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_acb_motorized_drawout_1p_mld",
+    "lv_acb_motorized_drawout_2p_mld",
+    "lv_acb_motorized_drawout_3p_mld",
+    "lv_acb_motorized_drawout_4p_mld"
+   ],
+   "title": {
+    "en": "Air circuit breaker (ACB), motor-operated, drawout",
+    "es": "Interruptor de aire ACB motorizado extraíble"
+   }
+  },
+  {
+   "id": "lv_ammeter",
+   "file": "291_E_LV_SLD_IEC60617_ammeter.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 43.616,
+    "h": 27.095
+   },
+   "viewBox": {
+    "x": -35.028,
+    "y": -1.6,
+    "w": 43.616,
+    "h": 27.095
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "A",
+    "A"
+   ],
+   "label_slots": [
+    {
+     "key": "scale_range",
+     "placeholder": "{scale_range}",
+     "example": "0–800 A",
+     "x": -6.373,
+     "y": 8.941,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ct_ratio",
+     "placeholder": "{ct_ratio}",
+     "example": "800/5 A",
+     "x": -6.373,
+     "y": 13.471,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-P2",
+     "x": -6.373,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00910",
+    "S01426"
+   ],
+   "title": {
+    "en": "Ammeter",
+    "es": "Amperímetro"
+   }
+  },
+  {
+   "id": "lv_ats",
+   "file": "291_E_LV_SLD_IEC60617_ats.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 62.071,
+    "h": 31.43
+   },
+   "viewBox": {
+    "x": -48.11,
+    "y": -4.83,
+    "w": 62.071,
+    "h": 31.43
+   },
+   "ports": [
+    {
+     "id": "top_1",
+     "x": -10.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "top_2",
+     "x": 10.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 25.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "ATS",
+    "1",
+    "2",
+    "ATS"
+   ],
+   "label_slots": [
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "630 A",
+     "x": -15.882,
+     "y": 9.431,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "4P",
+     "x": -15.882,
+     "y": 13.961,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -15.882,
+     "y": 18.49,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q0",
+     "x": -15.882,
+     "y": 23.02,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00290",
+    "S00295"
+   ],
+   "title": {
+    "en": "Automatic transfer switch (ATS)",
+    "es": "Transferencia automática (ATS)"
+   }
+  },
+  {
+   "id": "lv_autotransformer",
+   "file": "291_E_LV_SLD_IEC60617_autotransformer.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 40.5,
+    "h": 34.71
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 40.5,
+    "h": 34.71
+   },
+   "ports": [
+    {
+     "id": "tap",
+     "x": 7.5,
+     "y": 7.5,
+     "dir": "right"
+    },
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "AT"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-T1",
+     "x": -6.5,
+     "y": 17.0,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ratio",
+     "placeholder": "{ratio}",
+     "example": "400/0–400 V",
+     "x": -6.5,
+     "y": 21.41,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power",
+     "placeholder": "{power}",
+     "example": "10 kVA",
+     "x": -6.5,
+     "y": 25.82,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00328"
+   ],
+   "title": {
+    "en": "Autotransformer",
+    "es": "Autotransformador"
+   }
+  },
+  {
+   "id": "lv_battery",
+   "file": "291_E_LV_SLD_IEC60617_battery.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.0,
+    "h": 36.62
+   },
+   "viewBox": {
+    "x": -29.75,
+    "y": -1.6,
+    "w": 38.0,
+    "h": 36.62
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 12.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "+",
+    "−",
+    "BAT"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-GB1",
+     "x": -5.5,
+     "y": 14.5,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "48 V DC",
+     "x": -5.5,
+     "y": 18.91,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "capacity",
+     "placeholder": "{capacity}",
+     "example": "100 Ah",
+     "x": -5.5,
+     "y": 23.32,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "cells",
+     "placeholder": "{cells}",
+     "example": "2×12 V",
+     "x": -5.5,
+     "y": 27.73,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00257"
+   ],
+   "title": {
+    "en": "Battery / accumulator",
+    "es": "Batería / acumulador"
+   }
+  },
+  {
+   "id": "lv_battery_storage",
+   "file": "291_E_LV_SLD_IEC60617_battery_storage.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 49.82,
+    "h": 31.92
+   },
+   "viewBox": {
+    "x": -38.82,
+    "y": -1.6,
+    "w": 49.82,
+    "h": 31.92
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 23.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "BESS"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-GB1",
+     "x": -10.5,
+     "y": 9.8,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power_kw",
+     "placeholder": "{power_kw}",
+     "example": "100 kW",
+     "x": -10.5,
+     "y": 14.21,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "capacity_kwh",
+     "placeholder": "{capacity_kwh}",
+     "example": "200 kWh",
+     "x": -10.5,
+     "y": 18.62,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V AC",
+     "x": -10.5,
+     "y": 23.03,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "Battery energy storage system (BESS)",
+    "es": "Sistema de almacenamiento en baterías (BESS)"
+   }
+  },
+  {
+   "id": "lv_busbar_coupler",
+   "file": "291_E_LV_SLD_IEC60617_busbar_coupler.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 58.0,
+    "h": 23.1
+   },
+   "viewBox": {
+    "x": -41.0,
+    "y": -11.1,
+    "w": 58.0,
+    "h": 23.1
+   },
+   "ports": [
+    {
+     "id": "left",
+     "x": -15.0,
+     "y": 0.0,
+     "dir": "left"
+    },
+    {
+     "id": "right",
+     "x": 15.0,
+     "y": 0.0,
+     "dir": "right"
+    }
+   ],
+   "fixed_texts": [
+    "BUS"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q7",
+     "x": 0.0,
+     "y": -2.59,
+     "anchor": "middle",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "Busbar coupler / bus tie",
+    "es": "Acoplador de barras"
+   }
+  },
+  {
+   "id": "lv_busbar_node",
+   "file": "291_E_LV_SLD_IEC60617_busbar_node.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 39.882,
+    "h": 20.7
+   },
+   "viewBox": {
+    "x": -31.882,
+    "y": -3.7,
+    "w": 39.882,
+    "h": 20.7
+   },
+   "ports": [
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 5.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "BUS"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -7.843,
+     "y": 4.314,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "BUS",
+    "es": "Derivacion desde barra",
+    "en": "Tap from the busbar"
+   },
+   "title": {
+    "en": "Busbar tap node",
+    "es": "Nodo de barra (derivación)"
+   }
+  },
+  {
+   "id": "lv_bypass_ups",
+   "file": "291_E_LV_SLD_IEC60617_bypass_ups.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 95.559,
+    "h": 28.75
+   },
+   "viewBox": {
+    "x": -60.324,
+    "y": -1.0,
+    "w": 95.559,
+    "h": 28.75
+   },
+   "ports": [],
+   "fixed_texts": [
+    "BYPASS"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -36.275,
+     "y": 12.206,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "title": {
+    "en": "UPS bypass selector",
+    "es": "Conmutador by-pass para UPS"
+   }
+  },
+  {
+   "id": "lv_cable_arrow_in",
+   "file": "291_E_LV_SLD_IEC60617_cable_arrow_in.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 35.25,
+    "h": 20.5
+   },
+   "viewBox": {
+    "x": -27.25,
+    "y": -1.0,
+    "w": 35.25,
+    "h": 20.5
+   },
+   "ports": [],
+   "fixed_texts": [],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -3.235,
+     "y": 3.971,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "ACOM.",
+    "es": "Cable de acometida",
+    "en": "Incoming feeder cable"
+   },
+   "title": {
+    "en": "Incoming cable arrow",
+    "es": "Flecha de acometida (cable que ingresa)"
+   }
+  },
+  {
+   "id": "lv_cable_arrow_out",
+   "file": "291_E_LV_SLD_IEC60617_cable_arrow_out.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 35.235,
+    "h": 20.5
+   },
+   "viewBox": {
+    "x": -27.235,
+    "y": -1.0,
+    "w": 35.235,
+    "h": 20.5
+   },
+   "ports": [],
+   "fixed_texts": [],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -3.186,
+     "y": 3.971,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "SAL.",
+    "es": "Cable de salida hacia la carga",
+    "en": "Outgoing cable to the load"
+   },
+   "title": {
+    "en": "Outgoing cable arrow",
+    "es": "Flecha de carga (cable que sale)"
+   }
+  },
+  {
+   "id": "lv_cable_run",
+   "file": "291_E_LV_SLD_IEC60617_cable_run.svg",
+   "origin": "generated",
+   "size": {
+    "w": 16.0,
+    "h": 67.0
+   },
+   "viewBox": {
+    "x": -8.0,
+    "y": -1.0,
+    "w": 16.0,
+    "h": 67.0
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 60.07,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "LD-02 / 28 m",
+     "x": 0.0,
+     "y": 0.0,
+     "anchor": "start",
+     "size": 2.5
+    },
+    {
+     "key": "cable_spec",
+     "placeholder": "{cable_spec}",
+     "example": "3x2.5/2.5 mm² + PE 2.5 mm²",
+     "x": 0.0,
+     "y": 0.0,
+     "anchor": "start",
+     "size": 1.7
+    },
+    {
+     "key": "cable_insulation",
+     "placeholder": "{cable_insulation}",
+     "example": "XLPE/Cu IRAM 2178",
+     "x": 0.0,
+     "y": 0.0,
+     "anchor": "start",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": 0.0,
+     "y": 64.0,
+     "anchor": "middle",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [],
+   "title": {
+    "en": "Cable run with identification",
+    "es": "Tramo de cable con identificación"
+   }
+  },
+  {
+   "id": "lv_capacitor",
+   "file": "291_E_LV_SLD_IEC60617_capacitor.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 37.088,
+    "h": 20.7
+   },
+   "viewBox": {
+    "x": -29.75,
+    "y": -1.6,
+    "w": 37.088,
+    "h": 20.7
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 12.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "CAP"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -6.373,
+     "y": 7.108,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "title": {
+    "en": "Capacitor (PFC bank)",
+    "es": "Condensador / banco de compensación"
+   }
+  },
+  {
+   "id": "lv_capacitor_bank",
+   "file": "291_E_LV_SLD_IEC60617_capacitor_bank.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 45.5,
+    "h": 40.113
+   },
+   "viewBox": {
+    "x": -34.75,
+    "y": -1.6,
+    "w": 45.5,
+    "h": 40.113
+   },
+   "ports": [
+    {
+     "id": "in",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "CAP"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -9.624,
+     "y": 18.132,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "load",
+     "placeholder": "{load}",
+     "example": "Banco FP",
+     "x": -9.624,
+     "y": 22.542,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "kvar",
+     "placeholder": "{kvar}",
+     "example": "100 kVAr",
+     "x": -9.624,
+     "y": 26.952,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -9.624,
+     "y": 31.362,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": "lv_capacitor_3p_mld",
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00459"
+   ],
+   "title": {
+    "en": "Capacitor bank (power factor correction)",
+    "es": "Banco de capacitores (corrección FP)"
+   }
+  },
+  {
+   "id": "lv_contact_nc",
+   "file": "291_E_LV_SLD_IEC60617_contact_nc.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 37.922,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -29.922,
+    "y": -1.6,
+    "w": 37.922,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "NC"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-K1:11-12",
+     "x": -6.0,
+     "y": 8.41,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00182"
+   ],
+   "title": {
+    "en": "Break contact, normally closed (NC)",
+    "es": "Contacto normalmente cerrado (NC)"
+   }
+  },
+  {
+   "id": "lv_contact_no",
+   "file": "291_E_LV_SLD_IEC60617_contact_no.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 37.922,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -29.922,
+    "y": -1.6,
+    "w": 37.922,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "NO"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-K1:13-14",
+     "x": -6.0,
+     "y": 8.41,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00180"
+   ],
+   "title": {
+    "en": "Make contact, normally open (NO)",
+    "es": "Contacto normalmente abierto (NA)"
+   }
+  },
+  {
+   "id": "lv_contactor",
+   "file": "291_E_LV_SLD_IEC60617_contactor.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.412,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -30.412,
+    "y": -1.6,
+    "w": 38.412,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "CONTACTOR"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -6.373,
+     "y": 9.314,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_contactor_1p_mld",
+    "lv_contactor_2p_mld",
+    "lv_contactor_3p_mld",
+    "lv_contactor_4p_mld"
+   ],
+   "legend": {
+    "abbr": "KM",
+    "es": "Contactor",
+    "en": "Contactor"
+   },
+   "title": {
+    "en": "Power contactor",
+    "es": "Contactor de potencia"
+   }
+  },
+  {
+   "id": "lv_ct",
+   "file": "291_E_LV_SLD_IEC60617_ct.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 44.213,
+    "h": 23.2
+   },
+   "viewBox": {
+    "x": -29.713,
+    "y": -1.6,
+    "w": 44.213,
+    "h": 23.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    },
+    {
+     "id": "secondary",
+     "x": 12.5,
+     "y": 7.5,
+     "dir": "right"
+    }
+   ],
+   "fixed_texts": [
+    "CT"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -5.098,
+     "y": 8.387,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "title": {
+    "en": "Current transformer (CT)",
+    "es": "Transformador de corriente (TI)"
+   }
+  },
+  {
+   "id": "lv_dc_disconnect",
+   "file": "291_E_LV_SLD_IEC60617_dc_disconnect.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.412,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -30.412,
+    "y": -1.6,
+    "w": 38.412,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "DC"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-QS1",
+     "x": -7.0,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "1000 V DC",
+     "x": -7.0,
+     "y": 13.41,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "current",
+     "placeholder": "{current}",
+     "example": "32 A",
+     "x": -7.0,
+     "y": 17.82,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "DC disconnect switch",
+    "es": "Seccionador DC"
+   }
+  },
+  {
+   "id": "lv_dimmer",
+   "file": "291_E_LV_SLD_IEC60617_dimmer.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 45.5,
+    "h": 34.87
+   },
+   "viewBox": {
+    "x": -34.75,
+    "y": -1.6,
+    "w": 45.5,
+    "h": 34.87
+   },
+   "ports": [
+    {
+     "id": "in",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "out",
+     "x": 0.0,
+     "y": 22.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "DIM"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-DIM1",
+     "x": -9.624,
+     "y": 17.152,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "load",
+     "placeholder": "{load}",
+     "example": "Alumbrado",
+     "x": -9.624,
+     "y": 21.562,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power",
+     "placeholder": "{power}",
+     "example": "2.5 kW",
+     "x": -9.624,
+     "y": 25.972,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00513"
+   ],
+   "title": {
+    "en": "Lighting dimmer / phase controller",
+    "es": "Regulador de alumbrado (dimmer)"
+   }
+  },
+  {
+   "id": "lv_earth_bar",
+   "file": "291_E_LV_SLD_IEC60617_earth_bar.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 58.91,
+    "h": 18.7
+   },
+   "viewBox": {
+    "x": -38.5,
+    "y": 0.9,
+    "w": 58.91,
+    "h": 18.7
+   },
+   "ports": [
+    {
+     "id": "top_1",
+     "x": -7.5,
+     "y": 2.5,
+     "dir": "up"
+    },
+    {
+     "id": "top_2",
+     "x": 0.0,
+     "y": 2.5,
+     "dir": "up"
+    },
+    {
+     "id": "top_3",
+     "x": 7.5,
+     "y": 2.5,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "PE"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-PE",
+     "x": -14.0,
+     "y": 5.5,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "Earth bar (PE busbar)",
+    "es": "Barra de tierra (barra PE)"
+   }
+  },
+  {
+   "id": "lv_earth_pe",
+   "file": "291_E_LV_SLD_IEC60617_earth_pe.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 41.922,
+    "h": 25.48
+   },
+   "viewBox": {
+    "x": -33.01,
+    "y": -1.6,
+    "w": 41.922,
+    "h": 25.48
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "PE"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -8.971,
+     "y": 10.392,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "PE",
+    "es": "Puesta a tierra / PE",
+    "en": "Earthing / PE"
+   },
+   "title": {
+    "en": "Earth connection (PE)",
+    "es": "Puesta a tierra (PE)"
+   }
+  },
+  {
+   "id": "lv_emergency_stop",
+   "file": "291_E_LV_SLD_IEC60617_emergency_stop.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.5,
+    "h": 33.2
+   },
+   "viewBox": {
+    "x": -30.5,
+    "y": -1.6,
+    "w": 38.5,
+    "h": 33.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 25.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "S"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-S0",
+     "x": -6.5,
+     "y": 7.5,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "circuit",
+     "placeholder": "{circuit}",
+     "example": "STOP",
+     "x": -6.5,
+     "y": 11.91,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00332"
+   ],
+   "title": {
+    "en": "Emergency stop pushbutton (mushroom head)",
+    "es": "Pulsador de paro de emergencia (seta)"
+   }
+  },
+  {
+   "id": "lv_energy_meter_kwh",
+   "file": "291_E_LV_SLD_IEC60617_energy_meter_kwh.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 49.27,
+    "h": 31.429
+   },
+   "viewBox": {
+    "x": -41.27,
+    "y": -1.6,
+    "w": 49.27,
+    "h": 31.429
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "kWh",
+    "kWh"
+   ],
+   "label_slots": [
+    {
+     "key": "model",
+     "placeholder": "{model}",
+     "example": "PM5560",
+     "x": -6.961,
+     "y": 9.922,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "accuracy_class",
+     "placeholder": "{accuracy_class}",
+     "example": "Cl. 0.5S",
+     "x": -6.961,
+     "y": 14.451,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ct_ratio",
+     "placeholder": "{ct_ratio}",
+     "example": "800/5 A",
+     "x": -6.961,
+     "y": 18.98,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-P1",
+     "x": -6.961,
+     "y": 23.51,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00933"
+   ],
+   "title": {
+    "en": "Watt-hour meter",
+    "es": "Medidor de energía (kWh)"
+   }
+  },
+  {
+   "id": "lv_ev_charger",
+   "file": "291_E_LV_SLD_IEC60617_ev_charger.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 45.5,
+    "h": 39.133
+   },
+   "viewBox": {
+    "x": -34.75,
+    "y": -1.6,
+    "w": 45.5,
+    "h": 39.133
+   },
+   "ports": [
+    {
+     "id": "in",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "EV",
+    "EV"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-EV1",
+     "x": -9.624,
+     "y": 17.152,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "load",
+     "placeholder": "{load}",
+     "example": "Cargador EV",
+     "x": -9.624,
+     "y": 21.562,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power",
+     "placeholder": "{power}",
+     "example": "22 kW",
+     "x": -9.624,
+     "y": 25.972,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V 3F",
+     "x": -9.624,
+     "y": 30.382,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "EV charging point (EVSE)",
+    "es": "Cargador vehículo eléctrico (EVSE)"
+   }
+  },
+  {
+   "id": "lv_frequency_meter",
+   "file": "291_E_LV_SLD_IEC60617_frequency_meter.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 41.956,
+    "h": 27.305
+   },
+   "viewBox": {
+    "x": -33.368,
+    "y": -1.6,
+    "w": 41.956,
+    "h": 27.305
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "f",
+    "Hz"
+   ],
+   "label_slots": [
+    {
+     "key": "scale_range",
+     "placeholder": "{scale_range}",
+     "example": "45–55 Hz",
+     "x": -6.373,
+     "y": 13.265,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-P1",
+     "x": -6.373,
+     "y": 17.675,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00910"
+   ],
+   "title": {
+    "en": "Frequency meter",
+    "es": "Frecuencímetro"
+   }
+  },
+  {
+   "id": "lv_fuse",
+   "file": "291_E_LV_SLD_IEC60617_fuse.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 35.716,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -27.716,
+    "y": -1.6,
+    "w": 35.716,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "FUSE"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -3.676,
+     "y": 9.314,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_fuse_1p_mld",
+    "lv_fuse_2p_mld",
+    "lv_fuse_3p_mld",
+    "lv_fuse_4p_mld"
+   ],
+   "title": {
+    "en": "Fuse",
+    "es": "Fusible"
+   }
+  },
+  {
+   "id": "lv_fuse_disconnector_nh00",
+   "file": "291_E_LV_SLD_IEC60617_fuse_disconnector_nh00.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 71.76,
+    "h": 28.6
+   },
+   "viewBox": {
+    "x": -63.76,
+    "y": -4.5,
+    "w": 71.76,
+    "h": 28.6
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 22.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "NH00"
+   ],
+   "label_slots": [
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -15.284,
+     "y": 3.615,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "50 A",
+     "x": -15.304,
+     "y": 15.32,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "100 kA",
+     "x": -15.294,
+     "y": 21.81,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_fuse_disconnector_nh00_1p_mld",
+    "lv_fuse_disconnector_nh00_2p_mld",
+    "lv_fuse_disconnector_nh00_3p_mld",
+    "lv_fuse_disconnector_nh00_4p_mld"
+   ],
+   "title": {
+    "en": "NH00 fuse disconnector",
+    "es": "Fusible seccionable NH00"
+   }
+  },
+  {
+   "id": "lv_fuse_spd_fu",
+   "file": "291_E_LV_SLD_IEC60617_fuse_spd_fu.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 36.647,
+    "h": 48.2
+   },
+   "viewBox": {
+    "x": -28.647,
+    "y": -1.6,
+    "w": 36.647,
+    "h": 48.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 40.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "FU+SPD"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -4.608,
+     "y": 21.324,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_fuse_spd_fu_1p_mld",
+    "lv_fuse_spd_fu_2p_mld",
+    "lv_fuse_spd_fu_3p_mld",
+    "lv_fuse_spd_fu_4p_mld"
+   ],
+   "title": {
+    "en": "Fuse + SPD (FU+SPD)",
+    "es": "Fusible + descargador de sobretensión (FU+SPD)"
+   }
+  },
+  {
+   "id": "lv_fuse_switch_fs",
+   "file": "291_E_LV_SLD_IEC60617_fuse_switch_fs.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 39.025,
+    "h": 45.7
+   },
+   "viewBox": {
+    "x": -31.025,
+    "y": -1.6,
+    "w": 39.025,
+    "h": 45.7
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 37.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "FS"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -6.961,
+     "y": 19.608,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_fuse_switch_fs_1p_mld",
+    "lv_fuse_switch_fs_2p_mld",
+    "lv_fuse_switch_fs_3p_mld",
+    "lv_fuse_switch_fs_4p_mld"
+   ],
+   "title": {
+    "en": "Fuse-switch disconnector (FS)",
+    "es": "Fusible seccionador (FS)"
+   }
+  },
+  {
+   "id": "lv_generator",
+   "file": "291_E_LV_SLD_IEC60617_generator.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.608,
+    "h": 20.374
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 38.608,
+    "h": 20.374
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "G",
+    "3~",
+    "GEN"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -7.353,
+     "y": 8.922,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "title": {
+    "en": "Three-phase generator",
+    "es": "Generador trifásico"
+   }
+  },
+  {
+   "id": "lv_generic_load",
+   "file": "291_E_LV_SLD_IEC60617_generic_load.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 40.0,
+    "h": 28.21
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 40.0,
+    "h": 28.21
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "Z"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Z1",
+     "x": -5.5,
+     "y": 8.5,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power_kva",
+     "placeholder": "{power_kva}",
+     "example": "10 kVA",
+     "x": -5.5,
+     "y": 12.91,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -5.5,
+     "y": 17.32,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "Generic load",
+    "es": "Carga genérica"
+   }
+  },
+  {
+   "id": "lv_heating_load",
+   "file": "291_E_LV_SLD_IEC60617_heating_load.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 40.0,
+    "h": 27.21
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 40.0,
+    "h": 27.21
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "EH"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-EH1",
+     "x": -5.5,
+     "y": 9.5,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power_kw",
+     "placeholder": "{power_kw}",
+     "example": "3 kW",
+     "x": -5.5,
+     "y": 13.91,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -5.5,
+     "y": 18.32,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00785"
+   ],
+   "title": {
+    "en": "Resistive heating load",
+    "es": "Carga resistiva / calefacción"
+   }
+  },
+  {
+   "id": "lv_inverter",
+   "file": "291_E_LV_SLD_IEC60617_inverter.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.5,
+    "h": 32.87
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 38.5,
+    "h": 32.87
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 17.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "INV"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-UF1",
+     "x": -7.0,
+     "y": 10.75,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "dc_input",
+     "placeholder": "{dc_input}",
+     "example": "750 V DC",
+     "x": -7.0,
+     "y": 15.16,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ac_output",
+     "placeholder": "{ac_output}",
+     "example": "400 V / 50 Hz",
+     "x": -7.0,
+     "y": 19.57,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power",
+     "placeholder": "{power}",
+     "example": "10 kW",
+     "x": -7.0,
+     "y": 23.98,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00451"
+   ],
+   "title": {
+    "en": "DC/AC inverter",
+    "es": "Inversor DC/AC"
+   }
+  },
+  {
+   "id": "lv_isolating_transformer",
+   "file": "291_E_LV_SLD_IEC60617_isolating_transformer.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 39.0,
+    "h": 42.21
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 39.0,
+    "h": 42.21
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 25.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "TI"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-T1",
+     "x": -6.5,
+     "y": 24.5,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ratio",
+     "placeholder": "{ratio}",
+     "example": "230/230 V",
+     "x": -6.5,
+     "y": 28.91,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power",
+     "placeholder": "{power}",
+     "example": "1 kVA",
+     "x": -6.5,
+     "y": 33.32,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00323"
+   ],
+   "title": {
+    "en": "Isolating transformer",
+    "es": "Transformador de aislamiento"
+   }
+  },
+  {
+   "id": "lv_lighting_load",
+   "file": "291_E_LV_SLD_IEC60617_lighting_load.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 40.0,
+    "h": 26.71
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 40.0,
+    "h": 26.71
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "EL"
+   ],
+   "label_slots": [
+    {
+     "key": "power_w",
+     "placeholder": "{power_w}",
+     "example": "60 W",
+     "x": 5.5,
+     "y": 7.0,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "230 V",
+     "x": 5.5,
+     "y": 11.41,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-EL1",
+     "x": 5.5,
+     "y": 15.82,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00869"
+   ],
+   "title": {
+    "en": "Lighting load (lamp)",
+    "es": "Carga de alumbrado (lámpara)"
+   }
+  },
+  {
+   "id": "lv_load_box_kw",
+   "file": "291_E_LV_SLD_IEC60617_load_box_kw.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.608,
+    "h": 20.104
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 38.608,
+    "h": 20.104
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "kW",
+    "LOAD"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -7.353,
+     "y": 8.824,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "LOAD",
+    "es": "Carga generica (kW)",
+    "en": "Generic load (kW)"
+   },
+   "title": {
+    "en": "Generic load (kW box)",
+    "es": "Carga genérica (caja kW)"
+   }
+  },
+  {
+   "id": "lv_manual_transfer_switch",
+   "file": "291_E_LV_SLD_IEC60617_manual_transfer_switch.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 47.608,
+    "h": 37.89
+   },
+   "viewBox": {
+    "x": -35.804,
+    "y": -4.62,
+    "w": 47.608,
+    "h": 37.89
+   },
+   "ports": [
+    {
+     "id": "in_a",
+     "x": -6.25,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "in_b",
+     "x": 6.25,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "out",
+     "x": 0.0,
+     "y": 22.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "A",
+    "B",
+    "MTS"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q0",
+     "x": -10.604,
+     "y": 17.152,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "load",
+     "placeholder": "{load}",
+     "example": "Panel B",
+     "x": -10.604,
+     "y": 21.562,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "current",
+     "placeholder": "{current}",
+     "example": "630 A",
+     "x": -10.604,
+     "y": 25.972,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": "lv_ats_3p_mld",
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00335"
+   ],
+   "title": {
+    "en": "Manual transfer switch (MTS)",
+    "es": "Interruptor de transferencia manual (MTS)"
+   }
+  },
+  {
+   "id": "lv_mcb",
+   "file": "291_E_LV_SLD_IEC60617_mcb.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 67.78,
+    "h": 43.6
+   },
+   "viewBox": {
+    "x": -59.78,
+    "y": -4.5,
+    "w": 67.78,
+    "h": 43.6
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 32.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "MCB"
+   ],
+   "label_slots": [
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "2P",
+     "x": -11.314,
+     "y": 8.162,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "curve_rating",
+     "placeholder": "{curve_rating}",
+     "example": "C32",
+     "x": -11.304,
+     "y": 12.691,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "6kA",
+     "x": -11.314,
+     "y": 17.235,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_mcb_1p_mld",
+    "lv_mcb_2p_mld",
+    "lv_mcb_3p_mld",
+    "lv_mcb_4p_mld"
+   ],
+   "legend": {
+    "abbr": "MCB",
+    "es": "Interruptor termomagnetico / guardamotor (MPCB)",
+    "en": "Miniature circuit breaker / motor protection breaker (MPCB)"
+   },
+   "title": {
+    "en": "Miniature circuit breaker (MCB)",
+    "es": "Interruptor termomagnético (MCB)"
+   }
+  },
+  {
+   "id": "lv_mccb_basic",
+   "file": "291_E_LV_SLD_IEC60617_mccb_basic.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 50.5,
+    "h": 43.85
+   },
+   "viewBox": {
+    "x": -38.525,
+    "y": -1.6,
+    "w": 50.5,
+    "h": 43.85
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "MCCB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -14.461,
+     "y": 18.824,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_mccb_basic_1p_mld",
+    "lv_mccb_basic_2p_mld",
+    "lv_mccb_basic_3p_mld",
+    "lv_mccb_basic_4p_mld"
+   ],
+   "legend": {
+    "abbr": "MCCB",
+    "es": "Interruptor automatico en caja moldeada",
+    "en": "Moulded-case circuit breaker"
+   },
+   "title": {
+    "en": "MCCB, legend symbol",
+    "es": "Interruptor de caja moldeada MCCB (símbolo de leyenda)"
+   }
+  },
+  {
+   "id": "lv_mccb_drawout",
+   "file": "291_E_LV_SLD_IEC60617_mccb_drawout.svg",
+   "origin": "generated",
+   "size": {
+    "w": 50.5,
+    "h": 43.85
+   },
+   "viewBox": {
+    "x": -38.525,
+    "y": -1.6,
+    "w": 50.5,
+    "h": 43.85
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>",
+    "MCCB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -14.525,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_mccb_drawout_1p_mld",
+    "lv_mccb_drawout_2p_mld",
+    "lv_mccb_drawout_3p_mld",
+    "lv_mccb_drawout_4p_mld"
+   ],
+   "title": {
+    "en": "Moulded-case circuit breaker (MCCB), drawout",
+    "es": "Interruptor de caja moldeada MCCB extraíble"
+   }
+  },
+  {
+   "id": "lv_mccb_lsig_drawout",
+   "file": "291_E_LV_SLD_IEC60617_mccb_lsig_drawout.svg",
+   "origin": "generated",
+   "size": {
+    "w": 50.5,
+    "h": 43.85
+   },
+   "viewBox": {
+    "x": -38.525,
+    "y": -1.6,
+    "w": 50.5,
+    "h": 43.85
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 35.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "MCCB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -14.525,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [],
+   "title": {
+    "en": "Moulded-case circuit breaker (MCCB), with LSIG trip unit, drawout",
+    "es": "Interruptor de caja moldeada MCCB con unidad LSIG extraíble"
+   }
+  },
+  {
+   "id": "lv_mccb_motorized",
+   "file": "291_E_LV_SLD_IEC60617_mccb_motorized.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 79.442,
+    "h": 53.6
+   },
+   "viewBox": {
+    "x": -68.03,
+    "y": -4.5,
+    "w": 79.442,
+    "h": 53.6
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 47.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "M",
+    "MCCB"
+   ],
+   "label_slots": [
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -19.559,
+     "y": 13.265,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "800 A",
+     "x": -19.569,
+     "y": 24.471,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "50 kA",
+     "x": -19.559,
+     "y": 30.706,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_mccb_motorized_1p_mld",
+    "lv_mccb_motorized_2p_mld",
+    "lv_mccb_motorized_3p_mld",
+    "lv_mccb_motorized_4p_mld"
+   ],
+   "legend": {
+    "abbr": "MCCB M",
+    "es": "Interruptor en caja moldeada motorizado",
+    "en": "Motorized moulded-case circuit breaker"
+   },
+   "title": {
+    "en": "Moulded-case circuit breaker (MCCB), motor-operated",
+    "es": "Interruptor de caja moldeada MCCB (LSIG, motorizado)"
+   }
+  },
+  {
+   "id": "lv_mccb_motorized_drawout",
+   "file": "291_E_LV_SLD_IEC60617_mccb_motorized_drawout.svg",
+   "origin": "generated",
+   "size": {
+    "w": 79.442,
+    "h": 53.6
+   },
+   "viewBox": {
+    "x": -68.03,
+    "y": -4.5,
+    "w": 79.442,
+    "h": 53.6
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 47.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "M",
+    "MCCB"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -26.451,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "800 A",
+     "x": -26.451,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "50 kA",
+     "x": -26.451,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -26.451,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -26.451,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_mccb_motorized_drawout_1p_mld",
+    "lv_mccb_motorized_drawout_2p_mld",
+    "lv_mccb_motorized_drawout_3p_mld",
+    "lv_mccb_motorized_drawout_4p_mld"
+   ],
+   "title": {
+    "en": "Moulded-case circuit breaker (MCCB), motor-operated, drawout",
+    "es": "Interruptor de caja moldeada MCCB motorizado extraíble"
+   }
+  },
+  {
+   "id": "lv_motor_1ph",
+   "file": "291_E_LV_SLD_IEC60617_motor_1ph.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 39.108,
+    "h": 27.514
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 39.108,
+    "h": 27.514
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "M",
+    "1~",
+    "M"
+   ],
+   "label_slots": [
+    {
+     "key": "power_kw",
+     "placeholder": "{power_kw}",
+     "example": "2.2 kW",
+     "x": 6.892,
+     "y": 12.01,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "current",
+     "placeholder": "{current}",
+     "example": "10 A",
+     "x": 6.892,
+     "y": 16.42,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-M1",
+     "x": 6.892,
+     "y": 20.83,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "Single-phase motor",
+    "es": "Motor monofásico"
+   }
+  },
+  {
+   "id": "lv_motor_3ph",
+   "file": "291_E_LV_SLD_IEC60617_motor_3ph.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 59.788,
+    "h": 26.744
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 59.788,
+    "h": 26.744
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "M",
+    "3~"
+   ],
+   "label_slots": [
+    {
+     "key": "power_kw",
+     "placeholder": "{power_kw}",
+     "example": "30 KW",
+     "x": 7.353,
+     "y": 8.333,
+     "anchor": "start",
+     "size": 3.47
+    },
+    {
+     "key": "current",
+     "placeholder": "{current}",
+     "example": "49.1A",
+     "x": 7.353,
+     "y": 12.745,
+     "anchor": "start",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "620-035",
+     "x": 0.0,
+     "y": 20.588,
+     "anchor": "middle",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "M 3~",
+    "es": "Motor trifasico",
+    "en": "Three-phase motor"
+   },
+   "title": {
+    "en": "Three-phase motor",
+    "es": "Motor trifásico"
+   }
+  },
+  {
+   "id": "lv_motor_starter_dol",
+   "file": "291_E_LV_SLD_IEC60617_motor_starter_dol.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 49.73,
+    "h": 31.62
+   },
+   "viewBox": {
+    "x": -39.73,
+    "y": -1.6,
+    "w": 49.73,
+    "h": 31.62
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 20.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "DOL"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -9.5,
+     "y": 9.5,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "motor_kw",
+     "placeholder": "{motor_kw}",
+     "example": "7.5 kW",
+     "x": -9.5,
+     "y": 13.91,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "16 A",
+     "x": -9.5,
+     "y": 18.32,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "setting",
+     "placeholder": "{setting}",
+     "example": "13-16 A",
+     "x": -9.5,
+     "y": 22.73,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "Direct on-line starter (DOL)",
+    "es": "Arrancador directo (DOL)"
+   }
+  },
+  {
+   "id": "lv_network_analyzer_ar",
+   "file": "291_E_LV_SLD_IEC60617_network_analyzer_ar.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 39.142,
+    "h": 19.5
+   },
+   "viewBox": {
+    "x": -31.142,
+    "y": -1.0,
+    "w": 39.142,
+    "h": 19.5
+   },
+   "ports": [],
+   "fixed_texts": [
+    "AR",
+    "AR"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -7.108,
+     "y": 7.745,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "title": {
+    "en": "Network analyzer (AR)",
+    "es": "Analizador de red (AR)"
+   }
+  },
+  {
+   "id": "lv_neutral_link",
+   "file": "291_E_LV_SLD_IEC60617_neutral_link.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 37.0,
+    "h": 23.2
+   },
+   "viewBox": {
+    "x": -29.0,
+    "y": -1.6,
+    "w": 37.0,
+    "h": 23.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "N"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-N1",
+     "x": -5.0,
+     "y": 9.5,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "Neutral link",
+    "es": "Enlace de neutro"
+   }
+  },
+  {
+   "id": "lv_pf_meter",
+   "file": "291_E_LV_SLD_IEC60617_pf_meter.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 41.956,
+    "h": 27.305
+   },
+   "viewBox": {
+    "x": -33.368,
+    "y": -1.6,
+    "w": 41.956,
+    "h": 27.305
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "cos",
+    "φ",
+    "cosφ"
+   ],
+   "label_slots": [
+    {
+     "key": "scale_range",
+     "placeholder": "{scale_range}",
+     "example": "0.5 ind–0.5 cap",
+     "x": -6.373,
+     "y": 13.265,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-P1",
+     "x": -6.373,
+     "y": 17.675,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00910"
+   ],
+   "title": {
+    "en": "Power factor meter",
+    "es": "Medidor de factor de potencia"
+   }
+  },
+  {
+   "id": "lv_pilot_lamp",
+   "file": "291_E_LV_SLD_IEC60617_pilot_lamp.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 40.569,
+    "h": 28.62
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 40.569,
+    "h": 28.62
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "H"
+   ],
+   "label_slots": [
+    {
+     "key": "color",
+     "placeholder": "{color}",
+     "example": "RD",
+     "x": -5.392,
+     "y": 8.769,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "230 V",
+     "x": -5.392,
+     "y": 13.225,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-H1",
+     "x": -5.392,
+     "y": 17.755,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00965"
+   ],
+   "title": {
+    "en": "Pilot lamp / voltage presence indicator",
+    "es": "Lámpara piloto / presencia de tensión"
+   }
+  },
+  {
+   "id": "lv_protection_relay",
+   "file": "291_E_LV_SLD_IEC60617_protection_relay.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 64.105,
+    "h": 22.637
+   },
+   "viewBox": {
+    "x": -45.218,
+    "y": -1.6,
+    "w": 64.105,
+    "h": 22.637
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.074,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "trip",
+     "x": 16.887,
+     "y": 9.444,
+     "dir": "right"
+    }
+   ],
+   "fixed_texts": [
+    "RELAY"
+   ],
+   "label_slots": [
+    {
+     "key": "ansi_functions",
+     "placeholder": "{ansi_functions}",
+     "example": "50/51 50N/51N",
+     "x": 0.0,
+     "y": 11.225,
+     "anchor": "middle",
+     "size": 3.47
+    },
+    {
+     "key": "model",
+     "placeholder": "{model}",
+     "example": "VIP 40",
+     "x": -15.686,
+     "y": 11.098,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -15.686,
+     "y": 15.627,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-F11",
+     "x": -15.686,
+     "y": 20.157,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00327",
+    "S00342"
+   ],
+   "title": {
+    "en": "Protection relay",
+    "es": "Relé de protección"
+   }
+  },
+  {
+   "id": "lv_pushbutton_nc",
+   "file": "291_E_LV_SLD_IEC60617_pushbutton_nc.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 37.922,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -29.922,
+    "y": -1.6,
+    "w": 37.922,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "NC"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-S1",
+     "x": -6.373,
+     "y": 9.312,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00202"
+   ],
+   "title": {
+    "en": "Pushbutton, normally closed (NC)",
+    "es": "Pulsador normalmente cerrado (NC)"
+   }
+  },
+  {
+   "id": "lv_pushbutton_no",
+   "file": "291_E_LV_SLD_IEC60617_pushbutton_no.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 37.922,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -29.922,
+    "y": -1.6,
+    "w": 37.922,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "NO"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-S1",
+     "x": -6.373,
+     "y": 9.312,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00201"
+   ],
+   "title": {
+    "en": "Pushbutton, normally open (NO)",
+    "es": "Pulsador normalmente abierto (NA)"
+   }
+  },
+  {
+   "id": "lv_pv_module",
+   "file": "291_E_LV_SLD_IEC60617_pv_module.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 43.0,
+    "h": 30.52
+   },
+   "viewBox": {
+    "x": -32.5,
+    "y": -1.6,
+    "w": 43.0,
+    "h": 30.52
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": -0.071,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": -0.071,
+     "y": 12.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "PV"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-PV1",
+     "x": -7.5,
+     "y": 8.9,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power_wp",
+     "placeholder": "{power_wp}",
+     "example": "400 Wp",
+     "x": -7.5,
+     "y": 13.31,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "voc",
+     "placeholder": "{voc}",
+     "example": "48 V",
+     "x": -7.5,
+     "y": 17.72,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "isc",
+     "placeholder": "{isc}",
+     "example": "10 A",
+     "x": -7.5,
+     "y": 22.13,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [],
+   "title": {
+    "en": "Photovoltaic module (solar panel)",
+    "es": "Módulo fotovoltaico (panel solar)"
+   }
+  },
+  {
+   "id": "lv_rcbo",
+   "file": "291_E_LV_SLD_IEC60617_rcbo.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 66.37,
+    "h": 40.7
+   },
+   "viewBox": {
+    "x": -51.87,
+    "y": -1.6,
+    "w": 66.37,
+    "h": 40.7
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 32.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "I",
+    "Δ",
+    "RCBO"
+   ],
+   "label_slots": [
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "2P",
+     "x": -11.314,
+     "y": 8.162,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "curve_rating",
+     "placeholder": "{curve_rating}",
+     "example": "C32",
+     "x": -11.314,
+     "y": 12.691,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "sensitivity",
+     "placeholder": "{sensitivity}",
+     "example": "30mA",
+     "x": -11.314,
+     "y": 17.221,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "6kA",
+     "x": -11.314,
+     "y": 21.75,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -11.314,
+     "y": 26.279,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_rcbo_1p_mld",
+    "lv_rcbo_2p_mld",
+    "lv_rcbo_4p_mld"
+   ],
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00287",
+    "S00120",
+    "S00121",
+    "S00327"
+   ],
+   "legend": {
+    "abbr": "RCBO",
+    "es": "Interruptor termomagnetico diferencial",
+    "en": "Residual-current circuit breaker with overcurrent protection"
+   },
+   "title": {
+    "en": "Residual current breaker with overcurrent protection (RCBO)",
+    "es": "Interruptor termomagnético diferencial (RCBO)"
+   }
+  },
+  {
+   "id": "lv_rccb",
+   "file": "291_E_LV_SLD_IEC60617_rccb.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 64.28,
+    "h": 43.6
+   },
+   "viewBox": {
+    "x": -49.78,
+    "y": -4.5,
+    "w": 64.28,
+    "h": 43.6
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 32.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "Δ",
+    "I",
+    "RCCB"
+   ],
+   "label_slots": [
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "2P",
+     "x": -11.294,
+     "y": 8.324,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "25A",
+     "x": -11.309,
+     "y": 12.853,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "sensitivity",
+     "placeholder": "{sensitivity}",
+     "example": "30mA",
+     "x": -11.304,
+     "y": 17.382,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_rccb_1p_mld",
+    "lv_rccb_2p_mld",
+    "lv_rccb_4p_mld"
+   ],
+   "legend": {
+    "abbr": "RCCB",
+    "es": "Interruptor diferencial",
+    "en": "Residual-current circuit breaker"
+   },
+   "title": {
+    "en": "Residual-current circuit breaker (RCCB)",
+    "es": "Interruptor diferencial (RCCB)"
+   }
+  },
+  {
+   "id": "lv_rcd_relay_toroid",
+   "file": "291_E_LV_SLD_IEC60617_rcd_relay_toroid.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 53.959,
+    "h": 33.2
+   },
+   "viewBox": {
+    "x": -34.93,
+    "y": -1.6,
+    "w": 53.959,
+    "h": 33.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 25.0,
+     "dir": "down"
+    },
+    {
+     "id": "trip",
+     "x": 12.5,
+     "y": 5.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "I",
+    "Δ",
+    "RCD"
+   ],
+   "label_slots": [
+    {
+     "key": "sensitivity",
+     "placeholder": "{sensitivity}",
+     "example": "0.03…30 A",
+     "x": -6.863,
+     "y": 10.02,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "time_delay",
+     "placeholder": "{time_delay}",
+     "example": "0…1 s",
+     "x": -6.863,
+     "y": 14.549,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "model",
+     "placeholder": "{model}",
+     "example": "RH99M",
+     "x": -6.863,
+     "y": 19.078,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-F1",
+     "x": -6.863,
+     "y": 23.608,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00327",
+    "S00333"
+   ],
+   "title": {
+    "en": "Residual current relay with core-balance toroid",
+    "es": "Relé diferencial con toroide"
+   }
+  },
+  {
+   "id": "lv_reactor",
+   "file": "291_E_LV_SLD_IEC60617_reactor.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 35.09,
+    "h": 37.21
+   },
+   "viewBox": {
+    "x": -27.09,
+    "y": -1.6,
+    "w": 35.09,
+    "h": 37.21
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 17.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "L"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-L1",
+     "x": -4.5,
+     "y": 19.0,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "impedance",
+     "placeholder": "{impedance}",
+     "example": "4%",
+     "x": -4.5,
+     "y": 23.41,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power",
+     "placeholder": "{power}",
+     "example": "30 kVA",
+     "x": -4.5,
+     "y": 27.82,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00310"
+   ],
+   "title": {
+    "en": "Reactor / inductor",
+    "es": "Reactor / inductancia"
+   }
+  },
+  {
+   "id": "lv_rectifier",
+   "file": "291_E_LV_SLD_IEC60617_rectifier.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 39.0,
+    "h": 32.87
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 39.0,
+    "h": 32.87
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 17.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "~",
+    "RECT"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-UF1",
+     "x": -6.5,
+     "y": 10.75,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ac_input",
+     "placeholder": "{ac_input}",
+     "example": "400 V AC",
+     "x": -6.5,
+     "y": 15.16,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "dc_output",
+     "placeholder": "{dc_output}",
+     "example": "48 V DC",
+     "x": -6.5,
+     "y": 19.57,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power",
+     "placeholder": "{power}",
+     "example": "5 kW",
+     "x": -6.5,
+     "y": 23.98,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00449"
+   ],
+   "title": {
+    "en": "Rectifier (AC/DC)",
+    "es": "Rectificador (AC/DC)"
+   }
+  },
+  {
+   "id": "lv_selector_switch",
+   "file": "291_E_LV_SLD_IEC60617_selector_switch.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.412,
+    "h": 25.7
+   },
+   "viewBox": {
+    "x": -30.412,
+    "y": -1.6,
+    "w": 38.412,
+    "h": 25.7
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 17.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "SA"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-S1",
+     "x": -6.373,
+     "y": 9.8,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "positions",
+     "placeholder": "{positions}",
+     "example": "MAN/0/AUTO",
+     "x": -6.373,
+     "y": 14.21,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00085"
+   ],
+   "title": {
+    "en": "Rotary selector switch",
+    "es": "Interruptor selector rotativo"
+   }
+  },
+  {
+   "id": "lv_socket_outlet",
+   "file": "291_E_LV_SLD_IEC60617_socket_outlet.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.0,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -30.0,
+    "y": -1.6,
+    "w": 38.0,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "XS"
+   ],
+   "label_slots": [
+    {
+     "key": "rating",
+     "placeholder": "{rating}",
+     "example": "16 A / 230 V",
+     "x": 5.5,
+     "y": 7.0,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ip_rating",
+     "placeholder": "{ip_rating}",
+     "example": "IP44",
+     "x": 5.5,
+     "y": 11.41,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-XS1",
+     "x": 5.5,
+     "y": 15.82,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00842"
+   ],
+   "title": {
+    "en": "Socket outlet",
+    "es": "Toma de corriente (base enchufe)"
+   }
+  },
+  {
+   "id": "lv_soft_starter",
+   "file": "291_E_LV_SLD_IEC60617_soft_starter.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 45.5,
+    "h": 30.7
+   },
+   "viewBox": {
+    "x": -34.751,
+    "y": -1.6,
+    "w": 45.5,
+    "h": 30.7
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 22.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "SS"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -10.784,
+     "y": 13.235,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "SS",
+    "es": "Arrancador suave",
+    "en": "Soft starter"
+   },
+   "title": {
+    "en": "Soft starter",
+    "es": "Arrancador suave"
+   }
+  },
+  {
+   "id": "lv_spd_varistor",
+   "file": "291_E_LV_SLD_IEC60617_spd_varistor.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 66.77,
+    "h": 33.6
+   },
+   "viewBox": {
+    "x": -58.77,
+    "y": -4.5,
+    "w": 66.77,
+    "h": 33.6
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 22.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "SPD"
+   ],
+   "label_slots": [
+    {
+     "key": "class",
+     "placeholder": "{class}",
+     "example": "Type II",
+     "x": -15.289,
+     "y": 11.961,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "impulse_current",
+     "placeholder": "{impulse_current}",
+     "example": "65 kA",
+     "x": -15.299,
+     "y": 18.196,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_spd_varistor_1p_mld",
+    "lv_spd_varistor_2p_mld",
+    "lv_spd_varistor_3p_mld",
+    "lv_spd_varistor_4p_mld"
+   ],
+   "title": {
+    "en": "Surge protective device (SPD)",
+    "es": "Descargador de sobretensión (SPD) con varistor"
+   }
+  },
+  {
+   "id": "lv_switch_3way",
+   "file": "291_E_LV_SLD_IEC60617_switch_3way.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 55.304,
+    "h": 20.7
+   },
+   "viewBox": {
+    "x": -47.304,
+    "y": -1.6,
+    "w": 55.304,
+    "h": 20.7
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 12.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "SW"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -23.284,
+     "y": 7.255,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "title": {
+    "en": "Three-way changeover switch (SW)",
+    "es": "Conmutador de 3 vías (SW)"
+   }
+  },
+  {
+   "id": "lv_switch_disconnector",
+   "file": "291_E_LV_SLD_IEC60617_switch_disconnector.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 38.412,
+    "h": 18.1
+   },
+   "viewBox": {
+    "x": -30.412,
+    "y": -1.6,
+    "w": 38.412,
+    "h": 18.1
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 15.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "SW"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -6.373,
+     "y": 9.804,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_switch_disconnector_1p_mld",
+    "lv_switch_disconnector_2p_mld",
+    "lv_switch_disconnector_3p_mld",
+    "lv_switch_disconnector_4p_mld"
+   ],
+   "title": {
+    "en": "Switch disconnector",
+    "es": "Seccionador (corte visible)"
+   }
+  },
+  {
+   "id": "lv_thermal_overload",
+   "file": "291_E_LV_SLD_IEC60617_thermal_overload.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 36.451,
+    "h": 20.7
+   },
+   "viewBox": {
+    "x": -28.451,
+    "y": -1.6,
+    "w": 36.451,
+    "h": 20.7
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 12.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "OL"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -4.412,
+     "y": 8.333,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": [
+    "lv_thermal_overload_1p_mld",
+    "lv_thermal_overload_2p_mld",
+    "lv_thermal_overload_3p_mld",
+    "lv_thermal_overload_4p_mld"
+   ],
+   "legend": {
+    "abbr": "OL",
+    "es": "Rele termico de sobrecarga",
+    "en": "Thermal overload relay"
+   },
+   "title": {
+    "en": "Thermal overload relay",
+    "es": "Relé térmico de sobrecarga"
+   }
+  },
+  {
+   "id": "lv_three_phase_marker",
+   "file": "291_E_LV_SLD_IEC60617_three_phase_marker.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 37.377,
+    "h": 18.27
+   },
+   "viewBox": {
+    "x": -29.377,
+    "y": -1.0,
+    "w": 37.377,
+    "h": 18.27
+   },
+   "ports": [],
+   "fixed_texts": [],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -5.343,
+     "y": 7.108,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "title": {
+    "en": "Three-phase + neutral marker",
+    "es": "Marcador 3 fases + neutro"
+   }
+  },
+  {
+   "id": "lv_transformer_2w",
+   "file": "291_E_LV_SLD_IEC60617_transformer_2w.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 39.0,
+    "h": 42.21
+   },
+   "viewBox": {
+    "x": -31.0,
+    "y": -1.6,
+    "w": 39.0,
+    "h": 42.21
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 25.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "T"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-T1",
+     "x": -6.5,
+     "y": 24.5,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ratio",
+     "placeholder": "{ratio}",
+     "example": "400/230 V",
+     "x": -6.5,
+     "y": 28.91,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "power",
+     "placeholder": "{power}",
+     "example": "5 kVA",
+     "x": -6.5,
+     "y": 33.32,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00321"
+   ],
+   "title": {
+    "en": "Two-winding transformer",
+    "es": "Transformador de dos devanados"
+   }
+  },
+  {
+   "id": "lv_ups",
+   "file": "291_E_LV_SLD_IEC60617_ups.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 50.5,
+    "h": 30.7
+   },
+   "viewBox": {
+    "x": -37.25,
+    "y": -1.6,
+    "w": 50.5,
+    "h": 30.7
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 22.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "UPS",
+    "UPS"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -12.745,
+     "y": 13.235,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "UPS",
+    "es": "Sistema de alimentacion ininterrumpida",
+    "en": "Uninterruptible power supply"
+   },
+   "title": {
+    "en": "Uninterruptible power supply (UPS)",
+    "es": "UPS"
+   }
+  },
+  {
+   "id": "lv_varimeter",
+   "file": "291_E_LV_SLD_IEC60617_varimeter.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 41.956,
+    "h": 36.125
+   },
+   "viewBox": {
+    "x": -33.368,
+    "y": -1.6,
+    "w": 41.956,
+    "h": 36.125
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "var",
+    "var"
+   ],
+   "label_slots": [
+    {
+     "key": "scale_range",
+     "placeholder": "{scale_range}",
+     "example": "0–800 kvar",
+     "x": -6.373,
+     "y": 13.265,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ct_ratio",
+     "placeholder": "{ct_ratio}",
+     "example": "800/5 A",
+     "x": -6.373,
+     "y": 17.675,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "vt_ratio",
+     "placeholder": "{vt_ratio}",
+     "example": "20000/100 V",
+     "x": -6.373,
+     "y": 22.085,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-P1",
+     "x": -6.373,
+     "y": 26.495,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00910"
+   ],
+   "title": {
+    "en": "Varimeter (reactive power)",
+    "es": "Varímetro (potencia reactiva)"
+   }
+  },
+  {
+   "id": "lv_vfd",
+   "file": "291_E_LV_SLD_IEC60617_vfd.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 52.316,
+    "h": 33.6
+   },
+   "viewBox": {
+    "x": -36.0,
+    "y": -4.5,
+    "w": 52.316,
+    "h": 33.6
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 22.5,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "VFD"
+   ],
+   "label_slots": [
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "6.0A",
+     "x": 0.0,
+     "y": 15.931,
+     "anchor": "middle",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "legend": {
+    "abbr": "VFD",
+    "es": "Variador de frecuencia",
+    "en": "Variable frequency drive"
+   },
+   "title": {
+    "en": "Variable frequency drive (VFD)",
+    "es": "Variador de frecuencia (VFD)"
+   }
+  },
+  {
+   "id": "lv_voltmeter",
+   "file": "291_E_LV_SLD_IEC60617_voltmeter.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 43.616,
+    "h": 20.104
+   },
+   "viewBox": {
+    "x": -35.028,
+    "y": -1.6,
+    "w": 43.616,
+    "h": 20.104
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "V",
+    "V"
+   ],
+   "label_slots": [
+    {
+     "key": "scale_range",
+     "placeholder": "{scale_range}",
+     "example": "0–500 V",
+     "x": -6.373,
+     "y": 8.941,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-P3",
+     "x": -6.373,
+     "y": 13.471,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00913",
+    "S00271"
+   ],
+   "title": {
+    "en": "Voltmeter with selector switch",
+    "es": "Voltímetro con conmutador voltimétrico"
+   }
+  },
+  {
+   "id": "lv_vt",
+   "file": "291_E_LV_SLD_IEC60617_vt.svg",
+   "origin": "extracted",
+   "size": {
+    "w": 48.0,
+    "h": 24.5
+   },
+   "viewBox": {
+    "x": -36.0,
+    "y": -3.45,
+    "w": 48.0,
+    "h": 24.5
+   },
+   "ports": [
+    {
+     "id": "primary",
+     "x": -10.0,
+     "y": 5.0,
+     "dir": "left"
+    },
+    {
+     "id": "secondary",
+     "x": 10.0,
+     "y": 5.0,
+     "dir": "right"
+    }
+   ],
+   "fixed_texts": [
+    "VT"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -11.961,
+     "y": 3.951,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "title": {
+    "en": "Voltage transformer (VT)",
+    "es": "Transformador de tensión (TT)"
+   }
+  },
+  {
+   "id": "lv_wattmeter",
+   "file": "291_E_LV_SLD_IEC60617_wattmeter.svg",
+   "origin": "drawn",
+   "size": {
+    "w": 41.956,
+    "h": 36.125
+   },
+   "viewBox": {
+    "x": -33.368,
+    "y": -1.6,
+    "w": 41.956,
+    "h": 36.125
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    }
+   ],
+   "fixed_texts": [
+    "W",
+    "W"
+   ],
+   "label_slots": [
+    {
+     "key": "scale_range",
+     "placeholder": "{scale_range}",
+     "example": "0–1500 kW",
+     "x": -6.373,
+     "y": 13.265,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "ct_ratio",
+     "placeholder": "{ct_ratio}",
+     "example": "800/5 A",
+     "x": -6.373,
+     "y": 17.675,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "vt_ratio",
+     "placeholder": "{vt_ratio}",
+     "example": "20000/100 V",
+     "x": -6.373,
+     "y": 22.085,
+     "anchor": "end",
+     "size": 3.47
+    },
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-P1",
+     "x": -6.373,
+     "y": 26.495,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "diagram_type": "SLD",
+   "mld_equivalent": null,
+   "sld_equivalent": null,
+   "iec_60617": [
+    "S00910"
+   ],
+   "title": {
+    "en": "Wattmeter (active power)",
+    "es": "Vatímetro (potencia activa)"
+   }
+  },
+  {
+   "id": "lv_imd",
+   "file": "291_E_LV_SLD_IEC60617_imd.svg",
+   "origin": "placeholder",
+   "size": {
+    "w": 52.0,
+    "h": 23.2
+   },
+   "viewBox": {
+    "x": -26.0,
+    "y": -1.6,
+    "w": 52.0,
+    "h": 23.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 20.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "IMD"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-X1",
+     "x": -14.0,
+     "y": 10.0,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "title": {
+    "en": "Insulation monitoring device (IMD)",
+    "es": "Monitor de aislación (IMD)"
+   }
+  },
+  {
+   "id": "lv_pv_blocking_diode",
+   "file": "291_E_LV_SLD_IEC60617_pv_blocking_diode.svg",
+   "origin": "placeholder",
+   "size": {
+    "w": 52.0,
+    "h": 23.2
+   },
+   "viewBox": {
+    "x": -26.0,
+    "y": -1.6,
+    "w": 52.0,
+    "h": 23.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 20.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "DIODO"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-X1",
+     "x": -14.0,
+     "y": 10.0,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "title": {
+    "en": "PV blocking diode",
+    "es": "Diodo de bloqueo FV"
+   }
+  },
+  {
+   "id": "lv_pv_power_optimizer",
+   "file": "291_E_LV_SLD_IEC60617_pv_power_optimizer.svg",
+   "origin": "placeholder",
+   "size": {
+    "w": 52.0,
+    "h": 23.2
+   },
+   "viewBox": {
+    "x": -26.0,
+    "y": -1.6,
+    "w": 52.0,
+    "h": 23.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 20.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "OPTIM"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-X1",
+     "x": -14.0,
+     "y": 10.0,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "title": {
+    "en": "PV power optimizer",
+    "es": "Optimizador de potencia FV"
+   }
+  },
+  {
+   "id": "lv_pv_rapid_shutdown",
+   "file": "291_E_LV_SLD_IEC60617_pv_rapid_shutdown.svg",
+   "origin": "placeholder",
+   "size": {
+    "w": 52.0,
+    "h": 23.2
+   },
+   "viewBox": {
+    "x": -26.0,
+    "y": -1.6,
+    "w": 52.0,
+    "h": 23.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 20.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "RSD"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-X1",
+     "x": -14.0,
+     "y": 10.0,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "title": {
+    "en": "PV rapid shutdown device",
+    "es": "Dispositivo de corte rápido FV"
+   }
+  },
+  {
+   "id": "lv_pv_rcmu",
+   "file": "291_E_LV_SLD_IEC60617_pv_rcmu.svg",
+   "origin": "placeholder",
+   "size": {
+    "w": 52.0,
+    "h": 23.2
+   },
+   "viewBox": {
+    "x": -26.0,
+    "y": -1.6,
+    "w": 52.0,
+    "h": 23.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 20.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "RCMU"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-X1",
+     "x": -14.0,
+     "y": 10.0,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "title": {
+    "en": "Residual current monitoring unit (RCMU)",
+    "es": "Monitor de corriente residual (RCMU)"
+   }
+  },
+  {
+   "id": "lv_pv_combiner_box",
+   "file": "291_E_LV_SLD_IEC60617_pv_combiner_box.svg",
+   "origin": "placeholder",
+   "size": {
+    "w": 52.0,
+    "h": 23.2
+   },
+   "viewBox": {
+    "x": -26.0,
+    "y": -1.6,
+    "w": 52.0,
+    "h": 23.2
+   },
+   "ports": [
+    {
+     "id": "top",
+     "x": 0.0,
+     "y": 0.0,
+     "dir": "up"
+    },
+    {
+     "id": "bottom",
+     "x": 0.0,
+     "y": 20.0,
+     "dir": "down"
+    }
+   ],
+   "fixed_texts": [
+    "CAJA STR"
+   ],
+   "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-X1",
+     "x": -14.0,
+     "y": 10.0,
+     "anchor": "end",
+     "size": 3.47
+    }
+   ],
+   "title": {
+    "en": "PV string combiner box",
+    "es": "Caja combinadora de strings FV"
+   }
+  }
+ ]
+}

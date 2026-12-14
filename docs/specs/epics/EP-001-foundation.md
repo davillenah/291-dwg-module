@@ -15,9 +15,9 @@ What belongs to another harness: it is reached only through the communication co
 
 ## Stories
 - [x] Skeleton copied from `291-lv-module` and renamed (done).
-- [ ] `design-basis` module: the facts every study shares, with a first fictitious example.
+- [x] `design-basis` module (drawing basis: sheet, scale, units, disciplines, title block) with the fictitious example `examples/office-building`.
 - [ ] Standards data in `knowledge/standards`, with file and page, every value `pending review`.
-- [ ] Engine tests restored on the first module and its example.
+- [x] Engine tests restored on the first module and its example (`tests/integration/test_examples.py`).
 
 ## Source in EPC-291
 norm records under `config/normative` of EPC-291, where the discipline has them. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

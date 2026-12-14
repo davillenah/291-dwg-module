@@ -1,0 +1,30 @@
+{
+ "id": "default-pens",
+ "title": "Default sheet pens",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "default",
+  "pens"
+ ],
+ "unit": "mm",
+ "value": {
+  "cut": 0.1,
+  "frame": 1.0,
+  "zone": 0.5,
+  "outline": 0.8,
+  "cell": 0.4,
+  "fine": 0.2
+ },
+ "source": {
+  "standard": "IRAM 4502 / 4508",
+  "edition": null,
+  "clause": null,
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 without its page; locate the page in the private library before approval."
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

@@ -13,9 +13,9 @@ One drawing standard for every discipline.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] Symbol schema and library.
-- [ ] Style and layer catalogue.
-- [ ] Title block generator.
+- [x] Symbol schema and library (SLD/MLD, LV/MV: 227 symbols, `shared/symbols`; plan and architecture symbols: CHG-004).
+- [x] Style and layer catalogue (108 roles, `shared/styles`).
+- [x] Title block generator (`shared/titleblock`, standard IRAM sheet; logos and editable layout: CHG-009).
 
 ## Source in EPC-291
 cad/symbols, cad/titleblock, cad/arch. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

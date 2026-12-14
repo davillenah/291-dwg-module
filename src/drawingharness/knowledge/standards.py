@@ -7,6 +7,8 @@ from pathlib import Path
 from drawingharness.core.errors import KnowledgeError
 from drawingharness.core.storage import read_json
 
+DEFAULT_ROOT = Path(__file__).resolve().parents[3] / "knowledge" / "standards"
+
 
 class Standards:
     def __init__(self, root):
@@ -41,3 +43,8 @@ class Standards:
                 if all(w in text for w in wanted):
                     found.append((name, table))
         return found
+
+
+def default_standards():
+    """The standards data shipped with the harness."""
+    return Standards(DEFAULT_ROOT)

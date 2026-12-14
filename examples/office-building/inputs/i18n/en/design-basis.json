@@ -1,0 +1,14 @@
+{
+ "project": {
+  "client": "Example Client",
+  "site": "Example Office Building",
+  "locality": "Example City"
+ },
+ "title_block": {
+  "company": "Example Company",
+  "drawn_by": "Example Drafter",
+  "checked_by": "Example Reviewer",
+  "approved_by": "Example Lead",
+  "status": "For review"
+ }
+}

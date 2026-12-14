@@ -1,0 +1,14 @@
+{
+  "id": "multi-line-diagram",
+  "version": "1.0.0",
+  "title": "Multi-line diagram (DWG-MC-02)",
+  "question": "How are the conductors of each circuit, from the busbars to the load, drawn on the project sheets?",
+  "entry_point": "drawingharness.modules.multi_line_diagram.module:MultiLineDiagramModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["02_Multifilar", "DWG-MC-02_Multifilar"],
+    "en": ["02_Multi_Line_Diagram", "DWG-MC-02_Multi_Line_Diagram"]
+  },
+  "requires": ["drawing.sheet_format", "drawing.title_block", "drawing.free_zone", "drawing.identity", "drawing.modifications_list", "supply.system", "loads.boards", "loads.circuits", "protection.devices", "feeders.sections"],
+  "publishes": ["multiline.sheets"]
+}

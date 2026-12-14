@@ -10,6 +10,19 @@ project data are never copied. Norm values keep the status `pending review` unti
 ## Origins
 | Module | Source in EPC-291 (`harness/src/engines/` unless stated) | Ported |
 |---|---|---|
-| symbols, style, title block | cad/symbols, cad/titleblock, cad/arch | not yet |
-| diagrams | cad/sld, cad/mld | not yet |
+| symbols | `cad/draw/.../symbols` (SVG library and catalogues; the DXF blocks, the Excel catalogue, previews and PNGs are not copied) | 2026-12-08, `shared/symbols` |
+| layers, text style, disciplines | `config/dxf/layers.json`, `config/dxf/text.json`, `cad/draw/.../core/data/disciplines.json` | 2026-12-08, `shared/styles` |
+| IRAM sheet values | `cad/draw/.../norm_register/iram_sheet.json` | 2026-12-08, `knowledge/standards/iram-sheet` |
+| title block | `cad/draw/.../titleblock` (standard IRAM sheet, rewritten in English with short functions) | 2026-12-08, `shared/titleblock` |
+| DXF writer | `cad/draw/.../core` and `plan/dxfout.py` (rewritten without `ezdxf`, ADR 0007) | 2026-12-08, `shared/dxf` |
+| arch | cad/arch | not yet |
+| diagrams | cad/sld (single-line: rewritten as a generic module fed by the contract, not by the board workbook of EPC-291), cad/mld | single-line 2026-12-08, `modules/single_line_diagram`; multi-line 2026-12-08, `modules/multi_line_diagram` (shared scene and rendering in `shared/diagrams`) |
 | plans and DXF | cad/plan, cad/draw, cad/drawing, cad/dxf | not yet |
+
+## Adaptations made in the first port (2026-12-08)
+- Symbol catalogues: English keys only (`title.en` / `title.es`); the fields `description`, `tags`, `notes` and `source` (Spanish
+  prose and references to sheets of a real project) were dropped; SVG comments and `<desc>` elements were removed for the same reason.
+  The first draft of this port reported project sheet codes in the SVG text: they were scrubbed and a test now forbids them.
+- Layer roles: Spanish role ids became English (`plan.ELEC-CABLE` is `plan.electrical-cable`); the layer names (`291-E-POWR-CABL-N`) are unchanged.
+  Roles `pv.*` and `pv3d.*` were not copied: photovoltaic drawings belong to another harness.
+- IRAM values: one table per record in `knowledge/standards/iram-sheet/tables`, every one `pending review`; EPC-291 kept no page for them.

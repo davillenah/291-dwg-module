@@ -1,0 +1,17 @@
+{
+ "id": "example-office-building",
+ "discipline": "drawing",
+ "system_type": "commercial",
+ "modules": [
+  "design-basis",
+  "single-line-diagram",
+  "multi-line-diagram",
+  "sheet-list",
+  "transmittal"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": [
+  "imports/low-voltage.json"
+ ]
+}

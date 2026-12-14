@@ -1,0 +1,6 @@
+{
+ "id": "iram-sheet",
+ "title": "IRAM 4502, 4503, 4504 and 4508: drawing sheets and title block",
+ "status": "pending review",
+ "origin": "EPC-291, see docs/adr/0006-port-from-epc-291.md"
+}

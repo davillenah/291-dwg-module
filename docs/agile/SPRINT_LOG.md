@@ -3,3 +3,11 @@
 ## 2026-12-07
 - Harness created from the skeleton of `291-lv-module` (EP-001).
 - Epics and their PRDs written from the structure of EPC-291.
+
+## 2026-12-08
+- First port from EPC-291 (ADR 0006): symbol library, layer catalogue and IRAM sheet values (EP-002, two of three stories).
+- Title block of the standard IRAM sheet rewritten in `shared/titleblock` (CHG-001 done).
+- DXF R12 writer on the standard library in `shared/dxf` (ADR 0007), read back with ezdxf in tests.
+- Open items CHG-001 to CHG-008 recorded; FND-001 and FND-002.
+- Modules `design-basis` and `single-line-diagram` with example `examples/office-building`; DXF blocks from SVG symbols (CHG-003 done); EP-001 stories done.
+- Modules `multi-line-diagram`, `sheet-list`, `transmittal`; shared `diagrams` package (scene, labels, render); CHG-015 opened.

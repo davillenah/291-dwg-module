@@ -1,0 +1,1626 @@
+{
+ "schema_version": "1.0",
+ "status": "pending review",
+ "layers": {
+  "sld.diagram": {
+   "name": "291-E-DIAG",
+   "color": 5,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Símbolos y conductores del unifilar y el multifilar",
+    "en": "Symbols and conductors of the single-line and multi-line"
+   },
+   "ncs_match": "official_combination"
+  },
+  "sld.text": {
+   "name": "291-E-DIAG-TEXT",
+   "color": 7,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Textos del diagrama, referencias y cálculos",
+    "en": "Diagram texts, references and calculations"
+   },
+   "ncs_match": "official_combination"
+  },
+  "sld.titleblock": {
+   "name": "0-Titleblock",
+   "color": 7,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Rótulo IRAM y logos",
+    "en": "IRAM title block and logos"
+   },
+   "ncs_match": "outside_standard"
+  },
+  "sld.sheet": {
+   "name": "0-Titleblock",
+   "color": 7,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Marco y zona útil de la lámina",
+    "en": "Sheet frame and drawing area"
+   },
+   "ncs_match": "outside_standard"
+  },
+  "plan.electrical-cable": {
+   "name": "291-E-POWR-CABL-N",
+   "color": 1,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cables (plano)",
+    "en": "Cables (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-conduit": {
+   "name": "291-E-POWR-CNDT-N",
+   "color": 2,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Canales y cañerías (plano)",
+    "en": "Conduits (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-tray": {
+   "name": "291-E-CABL-TRAY-N",
+   "color": 3,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Bandejas (plano)",
+    "en": "Trays (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-crossing": {
+   "name": "291-E-ANNO-MARK",
+   "color": 4,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cruces (plano)",
+    "en": "Crossings (plan)"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.electrical-chamber": {
+   "name": "291-E-POWR-MHOL-N",
+   "color": 5,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cámaras eléctricas (plano)",
+    "en": "Electrical chambers (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.electrical-box": {
+   "name": "291-E-POWR-JBOX-N",
+   "color": 6,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cajas (plano)",
+    "en": "Boxes (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-board": {
+   "name": "291-E-POWR-PANL-N",
+   "color": 7,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Tableros (plano)",
+    "en": "Boards (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-luminaire": {
+   "name": "291-E-LITE-EQPM-N",
+   "color": 40,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Luminarias (plano)",
+    "en": "Luminaires (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-socket-general": {
+   "name": "291-E-POWR-WALL-N",
+   "color": 30,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Tomacorrientes de uso general (plano)",
+    "en": "General-use sockets (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.electrical-socket-special": {
+   "name": "291-E-POWR-DEVC-N",
+   "color": 50,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Tomacorrientes de uso especial (plano)",
+    "en": "Special-use sockets (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.electrical-hvac": {
+   "name": "291-E-POWR-EQPM-N",
+   "color": 150,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Climatización (plano)",
+    "en": "HVAC (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.sewer-pipe": {
+   "name": "291-P-SSWR-PIPE-N",
+   "color": 3,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías cloacales (plano)",
+    "en": "Sewer pipes (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.sewer-chamber": {
+   "name": "291-P-SSWR-MHOL-N",
+   "color": 5,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cámaras de inspección (plano)",
+    "en": "Inspection chambers (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.sewer-manhole": {
+   "name": "291-P-SSWR-FLDR-N",
+   "color": 4,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Bocas de registro (plano)",
+    "en": "Manholes (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.plan-tag": {
+   "name": "291-E-ANNO-IDEN",
+   "color": 7,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Etiquetas del plano",
+    "en": "Plan tags"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.plan-node": {
+   "name": "291-E-ANNO-NPLT",
+   "color": 8,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Nodos de unión del plano",
+    "en": "Plan junction nodes"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.electrical-plenum": {
+   "name": "291-E-POWR-FEED-N",
+   "color": 6,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Plenos entre niveles (plano)",
+    "en": "Plenums between levels (plan)"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.architecture-background": {
+   "name": "291-A-ANNO-REFR",
+   "color": 9,
+   "lineweight": 0.13,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Fondo del plano de arquitectura",
+    "en": "Architecture plan background"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.architecture-walls": {
+   "name": "291-A-WALL-FULL-N",
+   "color": 7,
+   "lineweight": 0.5,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Muros reconocidos",
+    "en": "Recognized walls"
+   },
+   "ncs_match": "official"
+  },
+  "plan.architecture-doors": {
+   "name": "291-A-DOOR-N",
+   "color": 250,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Puertas reconocidas",
+    "en": "Recognized doors"
+   },
+   "ncs_match": "official"
+  },
+  "plan.architecture-windows": {
+   "name": "291-A-GLAZ-N",
+   "color": 250,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Ventanas reconocidas",
+    "en": "Recognized windows"
+   },
+   "ncs_match": "official"
+  },
+  "plan.architecture-openings": {
+   "name": "291-A-WALL-JAMB-N",
+   "color": 252,
+   "lineweight": 0.18,
+   "linetype": "HIDDEN",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Huecos reconocidos",
+    "en": "Recognized openings"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.architecture-grid": {
+   "name": "291-A-GRID",
+   "color": 8,
+   "lineweight": 0.13,
+   "linetype": "CENTER",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Ejes de la grilla con sus burbujas",
+    "en": "Grid axes with their bubbles"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.architecture-dimensions": {
+   "name": "291-A-ANNO-DIMS",
+   "color": 251,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cotas: líneas, marcas y cifras",
+    "en": "Dimensions: lines, ticks and figures"
+   },
+   "ncs_match": "official"
+  },
+  "plan.architecture-labels": {
+   "name": "291-A-ANNO-IDEN",
+   "color": 5,
+   "lineweight": null,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Etiquetas de locales, puertas, ventanas y muros",
+    "en": "Labels of rooms, doors, windows and walls"
+   },
+   "ncs_match": "official"
+  },
+  "plan.hvac-duct": {
+   "name": "291-M-HVAC-DUCT-N",
+   "color": 140,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Conductos de aire (plano)",
+    "en": "Air ducts (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.hvac-grille": {
+   "name": "291-M-HVAC-GRIL-N",
+   "color": 130,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Rejillas y difusores (plano)",
+    "en": "Grilles and diffusers (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.hvac-equipment": {
+   "name": "291-M-HVAC-EQPM-N",
+   "color": 160,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Equipos de climatización (plano)",
+    "en": "HVAC equipment (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.hvac-pipe": {
+   "name": "291-M-HVAC-PIPE-N",
+   "color": 120,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías de refrigerante y agua (plano)",
+    "en": "Refrigerant and water pipes (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.fire-sprinkler": {
+   "name": "291-F-SPKL-N",
+   "color": 1,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Rociadores (plano)",
+    "en": "Sprinklers (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.fire-pipe": {
+   "name": "291-F-SPKL-PIPE-N",
+   "color": 10,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías de incendio (plano)",
+    "en": "Fire pipes (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.fire-detector": {
+   "name": "291-F-PROT-SMOK-N",
+   "color": 6,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Detectores y pulsadores (plano)",
+    "en": "Detectors and call points (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.fire-hydrant": {
+   "name": "291-F-PROT-HYDT-N",
+   "color": 12,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Hidrantes y bocas de incendio (plano)",
+    "en": "Hydrants and hose cabinets (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.fire-extinguisher": {
+   "name": "291-F-PROT-EXTI-N",
+   "color": 14,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Extintores (plano)",
+    "en": "Extinguishers (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.communications-cable": {
+   "name": "291-T-COMM-CABL-N",
+   "color": 4,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cables de datos y voz (plano)",
+    "en": "Data and voice cables (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.communications-tray": {
+   "name": "291-T-CABL-TRAY-N",
+   "color": 3,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Bandejas de comunicaciones (plano)",
+    "en": "Communications trays (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.communications-rack": {
+   "name": "291-T-COMM-EQPM-N",
+   "color": 5,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Racks y gabinetes (plano)",
+    "en": "Racks and cabinets (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.communications-outlet": {
+   "name": "291-T-COMM-WALL-N",
+   "color": 6,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Bocas de datos y voz (plano)",
+    "en": "Data and voice outlets (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.civil-structure": {
+   "name": "291-S-STRC-N",
+   "color": 30,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Estructura: columnas y vigas (plano)",
+    "en": "Structure: columns and beams (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.civil-foundation": {
+   "name": "291-S-FNDN-N",
+   "color": 34,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Fundaciones (plano)",
+    "en": "Foundations (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.civil-trench": {
+   "name": "291-C-DTCH-N",
+   "color": 52,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Zanjas y canalizaciones de obra civil (plano)",
+    "en": "Trenches and civil conduits (plan)"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.mechanical-equipment": {
+   "name": "291-Q-MAJQ-N",
+   "color": 150,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Equipos mecánicos (plano)",
+    "en": "Mechanical equipment (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.mechanical-pipe": {
+   "name": "291-M-MPIP-PIPE-N",
+   "color": 170,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías de proceso (plano)",
+    "en": "Process piping (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.mechanical-support": {
+   "name": "291-S-FSTN-N",
+   "color": 190,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Soportes y apoyos (plano)",
+    "en": "Supports (plan)"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.instrumentation-instrument": {
+   "name": "291-E-INST-N",
+   "color": 200,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Instrumentos de campo (plano)",
+    "en": "Field instruments (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.instrumentation-cable": {
+   "name": "291-E-INST-CABL-N",
+   "color": 210,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cables de señal (plano)",
+    "en": "Signal cables (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.instrumentation-tray": {
+   "name": "291-E-INST-CABL-TRAY-N",
+   "color": 220,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Bandejas de instrumentación (plano)",
+    "en": "Instrumentation trays (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.electrical-switch": {
+   "name": "291-E-LITE-SWCH-N",
+   "color": 40,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Interruptores (plano)",
+    "en": "Switches (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-transformer": {
+   "name": "291-E-POWR-XFMR-N",
+   "color": 6,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Transformadores y celdas de media tensión (plano)",
+    "en": "Transformers and MV cells (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.electrical-mv": {
+   "name": "291-E-POWR-SWBD-N",
+   "color": 1,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cables y canalizaciones de media tensión (plano)",
+    "en": "Medium-voltage cables and conduits (plan)"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.fire-pull-station": {
+   "name": "291-F-PROT-ALRM-N",
+   "color": 10,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Pulsadores y sirenas (plano)",
+    "en": "Pull stations and sirens (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.communications-cctv": {
+   "name": "291-T-CCTV-N",
+   "color": 30,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cámaras y puntos de acceso (plano)",
+    "en": "Cameras and access points (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-motor": {
+   "name": "291-Q-POWR-N",
+   "color": 30,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Motores (plano)",
+    "en": "Motors (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.electrical-air-terminal": {
+   "name": "291-E-LTNG-EQPM-N",
+   "color": 10,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Captores de pararrayos (plano)",
+    "en": "Air terminals (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-earthing": {
+   "name": "291-E-GRND-N",
+   "color": 94,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Puestas a tierra (plano)",
+    "en": "Earthing electrodes (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.electrical-lightning": {
+   "name": "291-E-LTNG-N",
+   "color": 12,
+   "lineweight": 0.25,
+   "linetype": "DASHED",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Conductores de bajada y equipotenciales (plano)",
+    "en": "Down and bonding conductors (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.storm-pipe": {
+   "name": "291-P-STRM-PIPE-N",
+   "color": 4,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías y bajadas pluviales (plano)",
+    "en": "Storm pipes and downpipes (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.storm-gutter": {
+   "name": "291-P-ROOF-N",
+   "color": 4,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Canaletas (plano)",
+    "en": "Gutters (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.storm-drain": {
+   "name": "291-P-STRM-RFDR-N",
+   "color": 5,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Embudos, bocas y rejillas pluviales (plano)",
+    "en": "Roof drains, yard drains and gratings (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.storm-chamber": {
+   "name": "291-P-STRM-MHOL-N",
+   "color": 5,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cámaras pluviales (plano)",
+    "en": "Storm chambers (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.water-pipe": {
+   "name": "291-P-DOMW-CPIP-N",
+   "color": 5,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías y montantes de agua fría (plano)",
+    "en": "Cold water pipes and risers (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.water-pipe-hot": {
+   "name": "291-P-DOMW-HPIP-N",
+   "color": 1,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías de agua caliente (plano)",
+    "en": "Hot water pipes (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.water-equipment": {
+   "name": "291-P-DOMW-EQPM-N",
+   "color": 5,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Tanques, bombas y termotanques (plano)",
+    "en": "Tanks, pumps and heaters (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.water-valve": {
+   "name": "291-P-DOMW-VALV-N",
+   "color": 5,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Válvulas de agua (plano)",
+    "en": "Water valves (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.water-fixture": {
+   "name": "291-P-DOMW-FIXT-N",
+   "color": 8,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Artefactos sanitarios (plano)",
+    "en": "Sanitary fixtures (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.gas-pipe": {
+   "name": "291-M-NGAS-PIPE-N",
+   "color": 2,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías y montantes de gas (plano)",
+    "en": "Gas pipes and risers (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.gas-equipment": {
+   "name": "291-M-NGAS-EQPM-N",
+   "color": 2,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Medidores y reguladores de gas (plano)",
+    "en": "Gas meters and regulators (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.gas-valve": {
+   "name": "291-M-NGAS-VALV-N",
+   "color": 2,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Llaves de paso de gas (plano)",
+    "en": "Gas shut-off valves (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.gas-fixture": {
+   "name": "291-M-NGAS-FIXT-N",
+   "color": 30,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Artefactos a gas (plano)",
+    "en": "Gas appliances (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.sewer-vent": {
+   "name": "291-P-SSWR-VENT-N",
+   "color": 3,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Ventilaciones cloacales (plano)",
+    "en": "Sewer vents (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.fire-equipment": {
+   "name": "291-F-PROT-EQPM-N",
+   "color": 1,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Bombas y tanques de incendio (plano)",
+    "en": "Fire pumps and tanks (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.fire-valve": {
+   "name": "291-F-PROT-VALV-N",
+   "color": 1,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Válvulas y estaciones de control de incendio (plano)",
+    "en": "Fire valves and control stations (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.fire-panel": {
+   "name": "291-F-PROT-ALRM-PANL-N",
+   "color": 6,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Central de incendio (plano)",
+    "en": "Fire alarm panel (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.hvac-duct-return": {
+   "name": "291-M-HVAC-RETN-DUCT-N",
+   "color": 4,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Conductos de retorno (plano)",
+    "en": "Return ducts (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.hvac-duct-exhaust": {
+   "name": "291-M-EXHS-DUCT-N",
+   "color": 30,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Conductos de extracción (plano)",
+    "en": "Exhaust ducts (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.hvac-pipe-water": {
+   "name": "291-M-CWTR-PIPE-N",
+   "color": 5,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cañerías de agua helada y caliente (plano)",
+    "en": "Chilled and hot water pipes (plan)"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.hvac-damper": {
+   "name": "291-M-HVAC-DUCT-EQPM-N",
+   "color": 1,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Compuertas cortafuego (plano)",
+    "en": "Fire dampers (plan)"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.mechanical-pipe-rack": {
+   "name": "291-S-FRAM-N",
+   "color": 8,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Parrales de cañerías (plano)",
+    "en": "Pipe racks (plan)"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.mechanical-valve": {
+   "name": "291-M-MPIP-VALV-N",
+   "color": 6,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Válvulas de proceso (plano)",
+    "en": "Process valves (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.mechanical-conveyor": {
+   "name": "291-A-CONV-N",
+   "color": 30,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cintas y puentes grúa (plano)",
+    "en": "Conveyors and cranes (plan)"
+   },
+   "ncs_match": "official"
+  },
+  "plan.mechanical-lift": {
+   "name": "291-A-FLOR-EVTR-N",
+   "color": 6,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Ascensores, montacargas y escaleras mecánicas (plano)",
+    "en": "Lifts and escalators (plan)"
+   },
+   "ncs_match": "official_combination"
+  },
+  "plan.electrical-lux-map": {
+   "name": "291-E-LITE-PATT-N",
+   "color": 3,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Mapa de lux: celdas de color según el nivel exigido",
+    "en": "Lux map: cells coloured by the required level"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.electrical-lux-curves": {
+   "name": "291-E-LITE-MARK-N",
+   "color": 7,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Mapa de lux: curvas de igual nivel",
+    "en": "Lux map: lines of equal level"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.electrical-lux-text": {
+   "name": "291-E-LITE-TEXT",
+   "color": 7,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Mapa de lux: valores de las curvas y lectura del ambiente",
+    "en": "Lux map: values of the lines and reading of the room"
+   },
+   "ncs_match": "official_combination"
+  },
+  "arch.background": {
+   "name": "291-A-ANNO-REFR",
+   "color": 9,
+   "lineweight": 0.13,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Fondo tenue: la línea original del plano leído",
+    "en": "Faint background: the original linework of the plan read"
+   },
+   "ncs_match": "official_combination"
+  },
+  "arch.room": {
+   "name": "291-A-AREA",
+   "color": 254,
+   "lineweight": null,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Relleno de los ambientes",
+    "en": "Room fill"
+   },
+   "ncs_match": "official"
+  },
+  "arch.wall-fill": {
+   "name": "291-A-WALL-PATT-N",
+   "color": 253,
+   "lineweight": 0.13,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Relleno de muros",
+    "en": "Wall fill"
+   },
+   "ncs_match": "official"
+  },
+  "arch.wall-cut": {
+   "name": "291-A-WALL-FULL-N",
+   "color": 7,
+   "lineweight": 0.5,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Muros cortados (contorno)",
+    "en": "Cut walls (outline)"
+   },
+   "ncs_match": "official"
+  },
+  "arch.elev": {
+   "name": "291-A-ELEV-N",
+   "color": 251,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Elevaciones y cortes: lo visto más allá del plano",
+    "en": "Elevations and sections: what is seen beyond the plane"
+   },
+   "ncs_match": "official"
+  },
+  "arch.opening": {
+   "name": "291-A-WALL-JAMB-N",
+   "color": 252,
+   "lineweight": 0.18,
+   "linetype": "HIDDEN",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Huecos sin hoja",
+    "en": "Openings without a leaf"
+   },
+   "ncs_match": "proposal"
+  },
+  "arch.door-swing": {
+   "name": "291-A-DOOR-FULL-N",
+   "color": 250,
+   "lineweight": 0.18,
+   "linetype": "DASHED",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Arco de giro de puertas",
+    "en": "Door swing arc"
+   },
+   "ncs_match": "official"
+  },
+  "arch.door": {
+   "name": "291-A-DOOR-N",
+   "color": 250,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Puertas",
+    "en": "Doors"
+   },
+   "ncs_match": "official"
+  },
+  "arch.window": {
+   "name": "291-A-GLAZ-N",
+   "color": 250,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Ventanas: marco",
+    "en": "Windows: frame"
+   },
+   "ncs_match": "official"
+  },
+  "arch.window-glass": {
+   "name": "291-A-GLAZ-FULL-N",
+   "color": 253,
+   "lineweight": 0.13,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Ventanas: vidrio",
+    "en": "Windows: glass"
+   },
+   "ncs_match": "official"
+  },
+  "arch.furn": {
+   "name": "291-A-FURN-N",
+   "color": 252,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Mobiliario",
+    "en": "Furniture"
+   },
+   "ncs_match": "official"
+  },
+  "arch.grid": {
+   "name": "291-A-GRID",
+   "color": 8,
+   "lineweight": 0.13,
+   "linetype": "CENTER",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Ejes y grilla",
+    "en": "Grid axes"
+   },
+   "ncs_match": "official_combination"
+  },
+  "arch.dim": {
+   "name": "291-A-ANNO-DIMS",
+   "color": 251,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cotas",
+    "en": "Dimensions"
+   },
+   "ncs_match": "official"
+  },
+  "arch.anno": {
+   "name": "291-A-ANNO",
+   "color": 251,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Anotaciones y etiquetas",
+    "en": "Annotations and labels"
+   },
+   "ncs_match": "official"
+  },
+  "arch.room-tag": {
+   "name": "291-A-AREA-IDEN",
+   "color": 7,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Código, nombre y área del ambiente",
+    "en": "Room code, name and area"
+   },
+   "ncs_match": "official_combination"
+  },
+  "arch.title": {
+   "name": "0-Titleblock",
+   "color": 7,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Rótulo IRAM de la lámina",
+    "en": "IRAM title block of the sheet"
+   },
+   "ncs_match": "outside_standard"
+  },
+  "arch.wipeout": {
+   "name": "291-A-ANNO-NPLT",
+   "color": 7,
+   "lineweight": null,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Máscara que limpia el muro detrás de puertas y ventanas",
+    "en": "Mask that cleans the wall behind doors and windows"
+   },
+   "ncs_match": "proposal"
+  },
+  "plan.architecture-rooms": {
+   "name": "291-A-AREA",
+   "color": 254,
+   "lineweight": null,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Contornos de los ambientes del edificio bajo los servicios",
+    "en": "Room outlines of the building behind the services"
+   },
+   "ncs_match": "official"
+  },
+  "plan.plan-dimension": {
+   "name": "291-E-ANNO-DIMS",
+   "color": 7,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cotas del plano",
+    "en": "Dimensions of the plan"
+   },
+   "ncs_match": "official_combination"
+  },
+  "sheet.viewport": {
+   "name": "0-Viewport",
+   "color": 7,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": false,
+   "description": {
+    "en": "Viewport frames of the sheet (not plotted)",
+    "es": "Marcos de ventanas gráficas de la lámina (no se imprimen)"
+   },
+   "ncs_match": "outside_standard"
+  }
+ }
+}

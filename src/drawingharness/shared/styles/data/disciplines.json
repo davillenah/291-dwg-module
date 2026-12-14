@@ -1,0 +1,147 @@
+{
+ "schema_version": "1.0",
+ "disciplines": [
+  {
+   "id": "architecture",
+   "name": {
+    "es": "Arquitectura",
+    "en": "Architecture"
+   },
+   "role_prefixes": [
+    "arch.",
+    "plan.architecture-"
+   ]
+  },
+  {
+   "id": "civil",
+   "name": {
+    "es": "Civil",
+    "en": "Civil"
+   },
+   "role_prefixes": [
+    "plan.civil-"
+   ]
+  },
+  {
+   "id": "mechanical",
+   "name": {
+    "es": "Mecánica",
+    "en": "Mechanical"
+   },
+   "role_prefixes": [
+    "plan.mechanical-"
+   ]
+  },
+  {
+   "id": "electrical",
+   "name": {
+    "es": "Electricidad",
+    "en": "Electrical"
+   },
+   "role_prefixes": [
+    "plan.electrical-"
+   ]
+  },
+  {
+   "id": "hvac",
+   "name": {
+    "es": "HVAC (climatización)",
+    "en": "HVAC"
+   },
+   "role_prefixes": [
+    "plan.hvac-"
+   ]
+  },
+  {
+   "id": "fire",
+   "name": {
+    "es": "Protección contra incendios",
+    "en": "Fire protection"
+   },
+   "role_prefixes": [
+    "plan.fire-"
+   ]
+  },
+  {
+   "id": "instrumentation",
+   "name": {
+    "es": "Instrumentación",
+    "en": "Instrumentation"
+   },
+   "role_prefixes": [
+    "plan.instrumentation-"
+   ]
+  },
+  {
+   "id": "communications",
+   "name": {
+    "es": "Comunicaciones",
+    "en": "Communications"
+   },
+   "role_prefixes": [
+    "plan.communications-"
+   ]
+  },
+  {
+   "id": "sewer",
+   "name": {
+    "es": "Sanitaria (cloacas)",
+    "en": "Plumbing (sewer)"
+   },
+   "role_prefixes": [
+    "plan.sewer-"
+   ]
+  },
+  {
+   "id": "storm",
+   "name": {
+    "es": "Sanitaria (pluviales)",
+    "en": "Plumbing (storm drainage)"
+   },
+   "role_prefixes": [
+    "plan.storm-"
+   ]
+  },
+  {
+   "id": "water",
+   "name": {
+    "es": "Sanitaria (agua fría y caliente)",
+    "en": "Plumbing (cold and hot water)"
+   },
+   "role_prefixes": [
+    "plan.water-"
+   ]
+  },
+  {
+   "id": "gas",
+   "name": {
+    "es": "Gas",
+    "en": "Gas"
+   },
+   "role_prefixes": [
+    "plan.gas-"
+   ]
+  },
+  {
+   "id": "plan",
+   "name": {
+    "es": "General del plano",
+    "en": "Plan (general)"
+   },
+   "role_prefixes": [
+    "plan.plan-"
+   ]
+  },
+  {
+   "id": "diagrams",
+   "name": {
+    "es": "Diagramas unifilares y multifilares",
+    "en": "Single-line and multi-line diagrams"
+   },
+   "role_prefixes": [
+    "sld.",
+    "sheet."
+   ]
+  }
+ ]
+}

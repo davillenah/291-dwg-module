@@ -16,14 +16,15 @@ project (data) ──► Pipeline ──► Module plugin ──► report.md / 
 | `domain` (pure model) | standard library, numpy |
 | `parameters`, `presenter`, `record` | domain, core helpers |
 | `module` (facade) | the layers above, contracts |
-| `shared` (domain knowledge used by several modules) | standard library |
+| `shared` (domain knowledge used by several modules) | standard library, `core.errors`, `core.storage`, `core.formatting` |
 | `core`, `contracts`, `knowledge`, `shared` | never on a concrete module |
 
 Modules never import each other: they exchange data only through published outputs.
 
 ## Shared packages
 `shared/` holds drawing domain knowledge used by several modules (cable and conductor data, short-circuit
-helpers, protection curves). It is pure code and depends on no module. It is empty until the first module that needs it.
+helpers, protection curves). It depends on no module. Pure code, except the loaders that read its own data files (`symbols/library`, `styles/data`).
+Holds so far: `symbols` (IEC 60617 SVG library with its catalogues), `styles` (layer catalogue, text style, linetypes, disciplines), `titleblock` (IRAM sheets) and `dxf` (R12 writer, ADR 0007) and `diagrams` (scene primitives, labels and page rendering shared by the diagram modules).
 
 ## Design patterns in use
 | Pattern | Where | Why |

@@ -1,0 +1,26 @@
+{
+ "id": "title-block-cell-7-edge",
+ "title": "Left edge of cell 7",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "title",
+  "block",
+  "cell",
+  "7",
+  "edge"
+ ],
+ "unit": "mm",
+ "value": 64,
+ "source": {
+  "standard": "IRAM 4508",
+  "edition": "Manual IRAM Ed. XXVII (as cited in code docstring)",
+  "clause": "fig. 2",
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 without its page; locate the page in the private library before approval."
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

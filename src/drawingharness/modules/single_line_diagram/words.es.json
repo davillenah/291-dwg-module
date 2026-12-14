@@ -1,0 +1,12 @@
+{
+  "title": "Diagrama unifilar",
+  "not_to_scale": "S/E",
+  "revision": "Rev.",
+  "unprotected": "El circuito {circuit} no tiene dispositivo de protección en los datos recibidos: se dibuja sin él.",
+  "none": "ninguno",
+  "board": "Tablero",
+  "page": "Página",
+  "circuits": "Circuitos",
+  "all_protected": "Todos los circuitos tienen dispositivo de protección en los datos recibidos.",
+  "sheet": "Lámina"
+}

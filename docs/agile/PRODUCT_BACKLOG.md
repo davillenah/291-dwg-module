@@ -10,9 +10,28 @@ Scope: 2d drawing engineering harness. One discipline is finished before the nex
 | ID | Epic | Goal | PRD | Priority | Status |
 |---|---|---|---|---|---|
 | EP-001 | Foundation | Engine ready and the shared facts of every drawing study in one design basis, fed by standards data. | `docs/specs/epics/EP-001-foundation.md` | 1 | in progress |
-| EP-002 | Symbols, layers and title block | One drawing standard for every discipline. | `docs/specs/epics/EP-002-symbols-layers-and-title-block.md` | 1 | open |
+| EP-002 | Symbols, layers and title block | One drawing standard for every discipline. | `docs/specs/epics/EP-002-symbols-layers-and-title-block.md` | 1 | in progress |
 | EP-003 | Diagrams | Draw single-line and multi-line diagrams from design data, never from hand input. | `docs/specs/epics/EP-003-diagrams.md` | 2 | open |
 | EP-004 | Plans | Draw layouts and routes over the architectural base. | `docs/specs/epics/EP-004-plans.md` | 2 | open |
 | EP-005 | Output and sheets | Issue DXF sheets with their list and transmittal. | `docs/specs/epics/EP-005-output-and-sheets.md` | 2 | open |
 | EP-006 | Deliverables | Issue the documents of the discipline in Spanish and English, rebuilt from templates on every run. | `docs/specs/epics/EP-006-deliverables.md` | 3 | open |
 | EP-007 | Contracts and integration | Exchange data with the other harnesses only through the versioned communication contract. | `docs/specs/epics/EP-007-contracts-and-integration.md` | 2 | open |
+
+## Changes left open
+| ID | Change | Impact | Affected paths | Priority | Status |
+|---|---|---|---|---|---|
+| CHG-001 | Title block generator (IRAM 4504 / 4508, A0 to A4): ported to `shared/titleblock`, values from `knowledge/standards/iram-sheet`. Not ported: the editable element configuration, the client reference title block and logo embedding (logos are project data). | Done for the standard IRAM sheet. | new package under `shared` | 1 | done |
+| CHG-002 | Find the page of each IRAM value in the private library and approve or correct it (a person approves). | The values stay `pending review`. | `knowledge/standards/iram-sheet` | 2 | open |
+| CHG-003 | Symbol DXF blocks: generated from the SVG library by `shared/dxf/svg_blocks.py` (all 227 symbols convert); the 227 `.dxf` files of EPC-291 are not copied. | Done. | `shared/symbols` | 2 | done |
+| CHG-004 | Plan symbols (31 unit symbols with Spanish ids) and architecture symbols (25, Spanish file names): translate ids and file names, then port. | EP-004. | `shared/symbols` | 2 | open |
+| CHG-005 | Symbol stand-in (provisional box) of `symbols/stand_in.py`: port with its size ratios as parameters, not constants. | Minor. | `shared/symbols` | 3 | open |
+| CHG-006 | MV multi-line (`mld-mv`) and MV SSD libraries are empty or without catalogue in EPC-291: nothing to port until drawn. | Coverage of MV diagrams. | `shared/symbols/library/mld-mv-symbol` | 3 | open |
+| CHG-007 | Multi-line diagram (`mld`), plan engine (`cad/draw/plan`, 5 000 lines, clash and footprint, EP-004), architecture reader (`cad/draw/arch`, 7 800 lines), DXF and sheet export (`core`, `drawing/export`, EP-005): not ported yet. Each needs an English adaptation, a module with manifest and templates, and an example. | The harness still draws nothing. | `src/drawingharness/modules` | 1 | open |
+| CHG-008 | Reading the DXF of architectural plans (EP-004) needs a DXF reader. The writer needs none (ADR 0007). Decide: reader on the standard library or an ADR for `ezdxf`. | Blocks the architecture reader of EP-004. | `pyproject.toml`, `docs/adr` | 1 | open |
+| CHG-009 | Logos in the title block (embed SVG/PNG given by the project, never stored here) and the organization-editable title block layout. | Needed when a real project brings its logos. | `shared/titleblock` | 3 | open |
+| CHG-010 | DXF lineweights and plot flag: write a newer DXF version (AC1015 or later) and open it in a CAD program. | R12 loses the lineweight of each layer. | `shared/dxf` | 2 | open |
+| CHG-011 | Open the generated DXF in a CAD program before the first delivery (only read back with `ezdxf` so far). | Quality gate. | `shared/dxf` | 2 | open |
+| CHG-012 | Title block text overflow: long company names and drawing codes exceed their cell (text heights come from IRAM 4508 fig. 2). Add a fit rule (shrink to the cell width) as a parameter. | Appearance of every sheet. | `shared/titleblock/block.py` | 2 | open |
+| CHG-013 | Single-line diagram: symbols are drawn at scale 1 and fill about a quarter of an A1 sheet. Decide with the drafter the pitch, sheet format and busbar annotations (feeder, bar rating, checks, notes of `board_figures` in EPC-291). | Readability of the delivered sheets. | `modules/single_line_diagram` | 2 | open |
+| CHG-014 | Single-line diagram: parent/child circuits (a residual-current device feeding several breakers), several incomers and the table of circuits of the board are not drawn. | Completeness against EPC-291. | `modules/single_line_diagram` | 2 | open |
+| CHG-015 | Multi-line diagram: busbar lines are drawn full width with no neutral/earth distinction, motor symbol is the only load symbol, no terminal marks or cable ties. Single-phase circuits need the `phase` row key (L1..L3) from the low-voltage contract. | Completeness. | `modules/multi_line_diagram` | 2 | open |

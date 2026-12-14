@@ -1,0 +1,13 @@
+{
+ "title": "Inputs of sheet-list",
+ "type": "object",
+ "properties": {
+  "first_number": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "first_number"
+ ],
+ "additionalProperties": false
+}

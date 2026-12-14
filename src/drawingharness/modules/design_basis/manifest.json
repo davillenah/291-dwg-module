@@ -1,0 +1,14 @@
+{
+  "id": "design-basis",
+  "version": "1.0.0",
+  "title": "Drawing basis (DWG-MC-00)",
+  "question": "Which sheet, scale, units, disciplines and title block data must every drawing of the project follow?",
+  "entry_point": "drawingharness.modules.design_basis.module:DesignBasisModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["00_Bases_de_Dibujo", "DWG-MC-00_Bases_de_Dibujo"],
+    "en": ["00_Drawing_Basis", "DWG-MC-00_Drawing_Basis"]
+  },
+  "requires": [],
+  "publishes": ["drawing.sheet_format", "drawing.scale_denominator", "drawing.units", "drawing.disciplines", "drawing.title_block", "drawing.free_zone", "drawing.identity", "drawing.modifications_list"]
+}

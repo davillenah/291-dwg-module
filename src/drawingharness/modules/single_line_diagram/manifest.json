@@ -1,0 +1,14 @@
+{
+  "id": "single-line-diagram",
+  "version": "1.0.0",
+  "title": "Single-line diagram (DWG-MC-01)",
+  "question": "How are the circuits of each board, with their protection, cable and load, drawn on the project sheets?",
+  "entry_point": "drawingharness.modules.single_line_diagram.module:SingleLineDiagramModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Unifilar", "DWG-MC-01_Unifilar"],
+    "en": ["01_Single_Line_Diagram", "DWG-MC-01_Single_Line_Diagram"]
+  },
+  "requires": ["drawing.sheet_format", "drawing.title_block", "drawing.free_zone", "drawing.identity", "drawing.modifications_list", "supply.system", "loads.boards", "loads.circuits", "protection.devices", "feeders.sections"],
+  "publishes": ["diagram.sheets"]
+}

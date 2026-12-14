@@ -1,0 +1,27 @@
+{
+ "id": "default-text-heights",
+ "title": "Default text heights",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "default",
+  "text",
+  "heights"
+ ],
+ "unit": "mm",
+ "value": {
+  "coordinates": 3.5,
+  "block": 2.0
+ },
+ "source": {
+  "standard": null,
+  "edition": null,
+  "clause": null,
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 without its page; locate the page in the private library before approval."
+ },
+ "provenance": "design-default",
+ "status": "pending review"
+}

@@ -40,3 +40,15 @@ Save one envelope as JSON, list it in `project.json` under `imports`, and requir
 - `imports` reads single envelopes, not a whole exchange file.
 - `requests` are transported and validated, but nothing answers them automatically yet.
 - The revision detects accidental edits; it is not a signature.
+
+## What this harness consumes and publishes
+| Module | Consumes (from `low-voltage`) | Publishes |
+|---|---|---|
+| `design-basis` | nothing | `drawing.sheet_format`, `drawing.scale_denominator`, `drawing.units`, `drawing.disciplines`, `drawing.title_block`, `drawing.free_zone`, `drawing.identity`, `drawing.modifications_list` |
+| `multi-line-diagram` | same as `single-line-diagram` | `multiline.sheets` |
+| `sheet-list` | `diagram.sheets`, optional `multiline.sheets`, `drawing.title_block` | `sheets.list` |
+| `transmittal` | `sheets.list`, sheets, `drawing.title_block` | `transmittal.document` |
+| `single-line-diagram` | `supply.system`, `loads.boards`, `loads.circuits`, `protection.devices`, `feeders.sections` | `diagram.sheets` |
+
+The consumed names and row keys are those of the `cad-bim` profile of the low-voltage harness. The example imports a fictitious
+envelope (`examples/office-building/imports/low-voltage.json`) built with the engine's own `Envelope` class.

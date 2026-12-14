@@ -1,0 +1,21 @@
+{
+ "title": "Inputs of transmittal",
+ "type": "object",
+ "properties": {
+  "number": {
+   "type": "string"
+  },
+  "purpose": {
+   "type": "string"
+  },
+  "recipient": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "number",
+  "purpose",
+  "recipient"
+ ],
+ "additionalProperties": false
+}

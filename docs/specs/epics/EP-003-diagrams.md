@@ -13,8 +13,8 @@ Draw single-line and multi-line diagrams from design data, never from hand input
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `single-line` module.
-- [ ] `multi-line` module.
+- [x] `single-line-diagram` module (SVG and DXF per page, consumes the low-voltage contract; see `docs/communication-contract.md`).
+- [x] `multi-line-diagram` module (conductor-level sheets, SVG and DXF; busbar lines, pole counts, symbol port pitch check).
 - [ ] `diagram-rules` module.
 
 ## Source in EPC-291

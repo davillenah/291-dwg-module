@@ -1,0 +1,7 @@
+{
+ "status": "pending review",
+ "note": "Which symbol of the library draws each protection type, the cable and each kind of load. Chosen by the drafter, not by a standard.",
+ "protection": {"mcb": "lv_mcb", "mccb": "lv_mccb_basic", "fusible_gg": "lv_fuse"},
+ "cable": "lv_cable_run",
+ "load": {"lighting": "lv_lighting_load", "sockets": "lv_socket_outlet", "power": "lv_generic_load", "motor": "lv_motor_3ph", "hvac": "lv_generic_load", "other": "lv_generic_load"}
+}

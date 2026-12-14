@@ -1,0 +1,15 @@
+{
+  "id": "transmittal",
+  "version": "1.0.0",
+  "title": "Transmittal (DWG-MC-99)",
+  "question": "Which drawings, in which files and revision, are sent to whom and for what purpose?",
+  "entry_point": "drawingharness.modules.transmittal.module:TransmittalModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["99_Transmital", "DWG-MC-99_Transmital"],
+    "en": ["99_Transmittal", "DWG-MC-99_Transmittal"]
+  },
+  "requires": ["sheets.list", "diagram.sheets", "drawing.title_block"],
+  "optional": ["multiline.sheets"],
+  "publishes": ["transmittal.document"]
+}

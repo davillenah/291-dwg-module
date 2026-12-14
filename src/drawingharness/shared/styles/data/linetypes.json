@@ -1,0 +1,11 @@
+{
+ "schema_version": "1.0",
+ "status": "pending review",
+ "source": "Standard CAD linetype patterns (acad.lin), in drawing units: positive is a dash, negative a gap, zero a dot",
+ "linetypes": {
+  "CONTINUOUS": {"description": "Solid line", "pattern": []},
+  "DASHED": {"description": "Dashed line", "pattern": [12.7, -6.35]},
+  "HIDDEN": {"description": "Hidden line", "pattern": [6.35, -3.175]},
+  "CENTER": {"description": "Center line", "pattern": [31.75, -6.35, 6.35, -6.35]}
+ }
+}

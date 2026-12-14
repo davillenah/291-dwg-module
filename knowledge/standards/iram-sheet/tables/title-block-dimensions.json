@@ -1,0 +1,28 @@
+{
+ "id": "title-block-dimensions",
+ "title": "Title block and modifications list dimensions",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "title",
+  "block",
+  "dimensions"
+ ],
+ "unit": "mm",
+ "value": {
+  "width": 175,
+  "height": 51,
+  "modifications_height": 21.5
+ },
+ "source": {
+  "standard": "IRAM 4508",
+  "edition": "Manual IRAM Ed. XXVII (as cited in code docstring)",
+  "clause": "fig. 2 (175 x 51), fig. 3 (175 x 21.5)",
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 without its page; locate the page in the private library before approval."
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

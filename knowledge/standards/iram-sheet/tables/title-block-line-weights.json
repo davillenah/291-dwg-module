@@ -1,0 +1,29 @@
+{
+ "id": "title-block-line-weights",
+ "title": "Title block line weights (0.8/0.4/0.2)",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "title",
+  "block",
+  "line",
+  "weights"
+ ],
+ "unit": "mm",
+ "value": {
+  "heavy": 0.8,
+  "medium": 0.4,
+  "fine": 0.2
+ },
+ "source": {
+  "standard": "IRAM 4508",
+  "edition": "Manual IRAM Ed. XXVII (as cited in code docstring)",
+  "clause": "fig. 2",
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 without its page; locate the page in the private library before approval."
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

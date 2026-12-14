@@ -1,0 +1,71 @@
+{
+ "title": "Inputs of multi-line-diagram",
+ "type": "object",
+ "properties": {
+  "drawing_code_prefix": {
+   "type": "string"
+  },
+  "layout": {
+   "type": "object",
+   "properties": {
+    "circuit_pitch_mm": {
+     "type": "number"
+    },
+    "conductor_length_mm": {
+     "type": "number"
+    },
+    "conductor_pitch_mm": {
+     "type": "number"
+    },
+    "curve_segments": {
+     "type": "number"
+    },
+    "label_gap_mm": {
+     "type": "number"
+    },
+    "margin_mm": {
+     "type": "number"
+    },
+    "tap_mm": {
+     "type": "number"
+    },
+    "text_height_mm": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "circuit_pitch_mm",
+    "conductor_length_mm",
+    "conductor_pitch_mm",
+    "curve_segments",
+    "label_gap_mm",
+    "margin_mm",
+    "tap_mm",
+    "text_height_mm"
+   ],
+   "additionalProperties": false
+  },
+  "poles": {
+   "type": "object",
+   "properties": {
+    "single_phase": {
+     "type": "number"
+    },
+    "three_phase": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "single_phase",
+    "three_phase"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "drawing_code_prefix",
+  "layout",
+  "poles"
+ ],
+ "additionalProperties": false
+}

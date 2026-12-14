@@ -1,0 +1,99 @@
+{
+ "title": "Inputs of design-basis",
+ "type": "object",
+ "properties": {
+  "disciplines": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "project": {
+   "type": "object",
+   "properties": {
+    "client": {
+     "type": "string"
+    },
+    "locality": {
+     "type": "string"
+    },
+    "site": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "client",
+    "locality",
+    "site"
+   ],
+   "additionalProperties": false
+  },
+  "scale_denominator": {
+   "type": "number"
+  },
+  "sheet": {
+   "type": "object",
+   "properties": {
+    "format": {
+     "type": "string"
+    },
+    "modifications_list": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "format",
+    "modifications_list"
+   ],
+   "additionalProperties": false
+  },
+  "title_block": {
+   "type": "object",
+   "properties": {
+    "approved_by": {
+     "type": "string"
+    },
+    "checked_by": {
+     "type": "string"
+    },
+    "company": {
+     "type": "string"
+    },
+    "drawn_by": {
+     "type": "string"
+    },
+    "issue_date": {
+     "type": "string"
+    },
+    "revision": {
+     "type": "string"
+    },
+    "status": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "approved_by",
+    "checked_by",
+    "company",
+    "drawn_by",
+    "issue_date",
+    "revision",
+    "status"
+   ],
+   "additionalProperties": false
+  },
+  "units": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "disciplines",
+  "project",
+  "scale_denominator",
+  "sheet",
+  "title_block",
+  "units"
+ ],
+ "additionalProperties": false
+}

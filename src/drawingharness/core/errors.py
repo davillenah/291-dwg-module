@@ -51,3 +51,23 @@ class ProjectError(HarnessError):
 
 class QuestionnaireError(HarnessError):
     """A question of the council or an answer of the user is invalid."""
+
+
+class SymbolError(HarnessError):
+    """A symbol is unknown, ambiguous or its library is malformed."""
+
+
+class StyleError(HarnessError):
+    """A drawing style (layer, text style, discipline) is unknown or its catalogue is malformed."""
+
+
+class SheetError(HarnessError):
+    """A drawing sheet cannot be built: unknown format or invalid field."""
+
+
+class DxfError(HarnessError):
+    """A DXF document cannot be written: unknown layer, block or linetype."""
+
+
+class DiagramError(HarnessError):
+    """A diagram cannot be laid out: missing symbol mapping or content that does not fit the sheet."""

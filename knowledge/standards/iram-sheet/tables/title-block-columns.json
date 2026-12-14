@@ -1,0 +1,32 @@
+{
+ "id": "title-block-columns",
+ "title": "Title block column positions",
+ "keywords": [
+  "iram",
+  "sheet",
+  "title block",
+  "title",
+  "block",
+  "columns"
+ ],
+ "unit": "mm",
+ "value": [
+  0,
+  26,
+  46,
+  56,
+  75,
+  120,
+  175
+ ],
+ "source": {
+  "standard": "IRAM 4508",
+  "edition": "Manual IRAM Ed. XXVII (as cited in code docstring)",
+  "clause": "fig. 2 (columns 26/20/10/19/45/55)",
+  "file": null,
+  "page": null,
+  "note": "Ported from EPC-291 without its page; locate the page in the private library before approval."
+ },
+ "provenance": "norm",
+ "status": "pending review"
+}

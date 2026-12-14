@@ -1,0 +1,5 @@
+{
+ "layout": {"circuit_pitch_mm": 110, "conductor_pitch_mm": 10, "margin_mm": 15, "tap_mm": 10, "conductor_length_mm": 20, "text_height_mm": 3.5, "label_gap_mm": 8, "curve_segments": 12},
+ "poles": {"single_phase": 2, "three_phase": 4},
+ "drawing_code_prefix": "DWG-MLD"
+}

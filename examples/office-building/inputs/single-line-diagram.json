@@ -1,0 +1,11 @@
+{
+ "layout": {
+  "circuit_pitch_mm": 75,
+  "margin_mm": 15,
+  "tap_mm": 10,
+  "text_height_mm": 3.5,
+  "label_gap_mm": 8,
+  "curve_segments": 12
+ },
+ "drawing_code_prefix": "DWG-SLD"
+}

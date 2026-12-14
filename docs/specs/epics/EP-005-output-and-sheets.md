@@ -5,7 +5,7 @@ Harness: `291-dwg-module` · Priority: 2 · Status: open
 Issue DXF sheets with their list and transmittal.
 
 ## Scope
-- DXF writer.
+- DXF writer (library done in `shared/dxf`, ADR 0007; the `dxf-output` module is still pending).
 - Sheet assembly and drawing list.
 - Transmittal.
 
