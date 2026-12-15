@@ -6,6 +6,7 @@
   "design-basis",
   "pv-single-line",
   "pv-ac-single-line",
+  "pv-earthing",
   "pv-string-plan"
  ],
  "publish": {},

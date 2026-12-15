@@ -30,3 +30,10 @@ sheet list and the transmittal (CHG-017 done). The recognition closes corners an
 close, with their area and the name written inside them (CHG-024, second slice). Clash detection between disciplines
 ported as `clash-detection` with project-declared separations (CHG-019, third slice). A commit was pushed with a test
 failing (the example gained a `rooms` section the test inherited) and fixed in the next one. Tests: 200 OK.
+
+## 2026-12-15: PV earthing diagram (CHG-022)
+New module `pv-earthing` (FV-DU-04): one column per inverter with the frames of its part of the generator and the
+inverter, the board, the equipotential bonding conductor and the electrode hanging from the board, labelled with the
+arrangement, the residual-current device, the bonding section and the largest earth resistance of the photovoltaic
+design. The example import was exported again from the photovoltaic example (only the five earthing values changed).
+Checked on the rendered sheet. Tests: `test_pv_earthing` (5).

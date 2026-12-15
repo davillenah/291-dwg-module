@@ -10,7 +10,7 @@ from drawingharness.core.registry import Registry
 from tests.support import EXAMPLES, MODULES
 
 NUMERIC = ("drawing.sheet_format", "drawing.scale_denominator", "drawing.units", "drawing.disciplines", "drawing.free_zone")  # wording differs by language, numbers do not
-EXPECTED = {"office-building": set(MODULES), "pv-plant": {"design-basis", "pv-single-line", "pv-ac-single-line", "pv-string-plan"}}  # example: modules calculated
+EXPECTED = {"office-building": set(MODULES), "pv-plant": {"design-basis", "pv-single-line", "pv-ac-single-line", "pv-earthing", "pv-string-plan"}}  # example: modules calculated
 
 
 def copy_example(name, directory):

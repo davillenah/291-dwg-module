@@ -1,0 +1,16 @@
+{
+  "id": "pv-earthing",
+  "version": "1.0.0",
+  "title": "PV earthing diagram (DWG-FV-04)",
+  "question": "How are the frames of the generator, the inverters and the board bonded to the earth electrode, with which conductor and which resistance?",
+  "entry_point": "drawingharness.modules.pv_earthing.module:PvEarthingModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["05_Fotovoltaica", "DWG-FV-04_Puesta_a_tierra"],
+    "en": ["05_Photovoltaic", "DWG-FV-04_Earthing_Diagram"]
+  },
+  "requires": ["inverter.units", "earthing.system", "drawing.sheet_format", "drawing.title_block", "drawing.free_zone",
+               "drawing.identity", "drawing.modifications_list"],
+  "optional": ["earthing.max_resistance", "protection.rcd_ma", "dc.bonding_section"],
+  "publishes": ["pv_earthing.sheets"]
+}

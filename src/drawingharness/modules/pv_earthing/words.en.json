@@ -1,0 +1,29 @@
+{
+ "title": "Photovoltaic earthing",
+ "header": "Earthing arrangement {system}",
+ "rcd": " · residual-current device of {ma} mA",
+ "frames": "G-{n}",
+ "electrode": "EE",
+ "board": "Board (PE bar)",
+ "bonding": "Equipotential bonding conductor {section}{material}",
+ "section": "{mm2} mm²",
+ "section_open": "of section to be defined",
+ "earthing": "Earthing conductor",
+ "limit": " · R ≤ {ohm} Ω",
+ "not_to_scale": "NTS",
+ "revision": "Rev.",
+ "item": "Item",
+ "value": "Value",
+ "system": "Earthing arrangement",
+ "rcd_row": "Residual-current device",
+ "limit_row": "Largest earth resistance",
+ "section_row": "Section of the equipotential bonding conductor",
+ "columns": "Inverters (each with the frames of its part of the generator)",
+ "none": "not defined",
+ "matters": {
+  "layout": "The earthing diagram does not fit the sheet: {problem}. Choose a larger sheet or a smaller column pitch.",
+  "no_section": "The design did not give the section of the bonding conductor: it stays to be defined on the sheet.",
+  "no_limit": "The design did not give the largest earth resistance: the sheet does not state it."
+ },
+ "no_matters": "No open matters."
+}

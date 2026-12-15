@@ -1,0 +1,11 @@
+{
+ "drawing_code": "FV-DU-04",
+ "conductor_material": "Cu verde-amarillo",
+ "layout": {
+  "column_pitch_mm": 120,
+  "margin_mm": 10,
+  "tap_mm": 12,
+  "text_height_mm": 5,
+  "curve_segments": 16
+ }
+}

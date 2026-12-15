@@ -1,0 +1,29 @@
+{
+ "title": "Puesta a tierra fotovoltaica",
+ "header": "Esquema de conexión a tierra {system}",
+ "rcd": " · diferencial de {ma} mA",
+ "frames": "G-{n}",
+ "electrode": "PAT",
+ "board": "Tablero (barra PE)",
+ "bonding": "Conductor de equipotencialidad {section}{material}",
+ "section": "{mm2} mm²",
+ "section_open": "de sección a definir",
+ "earthing": "Conductor de puesta a tierra",
+ "limit": " · R ≤ {ohm} Ω",
+ "not_to_scale": "S/E",
+ "revision": "Rev.",
+ "item": "Elemento",
+ "value": "Valor",
+ "system": "Esquema de conexión a tierra",
+ "rcd_row": "Diferencial",
+ "limit_row": "Resistencia de puesta a tierra máxima",
+ "section_row": "Sección del conductor de equipotencialidad",
+ "columns": "Inversores (cada uno con los marcos de su parte del generador)",
+ "none": "no definido",
+ "matters": {
+  "layout": "La puesta a tierra no entra en la lámina: {problem}. Hay que elegir una lámina mayor o reducir el paso entre columnas.",
+  "no_section": "El diseño no entregó la sección del conductor de equipotencialidad: queda a definir en la lámina.",
+  "no_limit": "El diseño no entregó la resistencia de puesta a tierra máxima: la lámina no la indica."
+ },
+ "no_matters": "Sin asuntos abiertos."
+}
