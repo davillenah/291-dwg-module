@@ -1,0 +1,14 @@
+{
+  "id": "cable-routing",
+  "version": "1.0.0",
+  "title": "Cable routing and raceway sizing (DWG-MC-03)",
+  "question": "Which way does every circuit take over the drawn trays and conduits, how long is it, and which size of each tray and conduit holds its cables?",
+  "entry_point": "drawingharness.modules.cable_routing.module:CableRoutingModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["04_Canalizaciones", "DWG-MC-03_Recorridos_y_Canalizaciones"],
+    "en": ["04_Raceways", "DWG-MC-03_Cable_Routes_and_Raceways"]
+  },
+  "requires": ["loads.circuits", "feeders.sections"],
+  "publishes": ["routes.circuits", "raceways.sized"]
+}

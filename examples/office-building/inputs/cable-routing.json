@@ -1,0 +1,210 @@
+{
+ "drawing_code": "E-PL-02",
+ "text_height_m": 0.15,
+ "nodes": [
+  {
+   "id": "TG",
+   "kind": "board",
+   "x_m": 0,
+   "y_m": 0
+  },
+  {
+   "id": "N1",
+   "kind": "point",
+   "x_m": 0,
+   "y_m": 6
+  },
+  {
+   "id": "N2",
+   "kind": "point",
+   "x_m": 12,
+   "y_m": 6
+  },
+  {
+   "id": "N3",
+   "kind": "point",
+   "x_m": 24,
+   "y_m": 6
+  },
+  {
+   "id": "PL1",
+   "kind": "plenum",
+   "x_m": 24,
+   "y_m": 9,
+   "rise_m": 3.5
+  },
+  {
+   "id": "TS1",
+   "kind": "board",
+   "x_m": 27,
+   "y_m": 9
+  },
+  {
+   "id": "C1",
+   "kind": "box",
+   "x_m": 12,
+   "y_m": 2
+  },
+  {
+   "id": "C2",
+   "kind": "box",
+   "x_m": 20,
+   "y_m": 2
+  },
+  {
+   "id": "M1",
+   "kind": "box",
+   "x_m": 24,
+   "y_m": 2
+  }
+ ],
+ "stretches": [
+  {
+   "id": "B1",
+   "from": "TG",
+   "to": "N1",
+   "kind": "tray"
+  },
+  {
+   "id": "B2",
+   "from": "N1",
+   "to": "N2",
+   "kind": "tray"
+  },
+  {
+   "id": "B3",
+   "from": "N2",
+   "to": "N3",
+   "kind": "tray"
+  },
+  {
+   "id": "B4",
+   "from": "N3",
+   "to": "PL1",
+   "kind": "tray"
+  },
+  {
+   "id": "K1",
+   "from": "PL1",
+   "to": "TS1",
+   "kind": "conduit"
+  },
+  {
+   "id": "K2",
+   "from": "N2",
+   "to": "C1",
+   "kind": "conduit"
+  },
+  {
+   "id": "K3",
+   "from": "N2",
+   "to": "C2",
+   "kind": "conduit"
+  },
+  {
+   "id": "K4",
+   "from": "N3",
+   "to": "M1",
+   "kind": "conduit"
+  },
+  {
+   "id": "K5",
+   "from": "N3",
+   "to": "C2",
+   "kind": "conduit"
+  }
+ ],
+ "routes": [
+  {
+   "circuit": "TG-01",
+   "from": "TG",
+   "to": "C1"
+  },
+  {
+   "circuit": "TG-02",
+   "from": "TG",
+   "to": "C2"
+  },
+  {
+   "circuit": "TG-03",
+   "from": "TG",
+   "to": "C2"
+  },
+  {
+   "circuit": "TG-04",
+   "from": "TG",
+   "to": "M1"
+  },
+  {
+   "circuit": "TG-05",
+   "from": "TG",
+   "to": "TS1"
+  }
+ ],
+ "sizing": {
+  "cable_mm_by_section": {
+   "1.5": 9.0,
+   "2.5": 10.5,
+   "4": 12.0,
+   "6": 13.5,
+   "10": 16.0,
+   "16": 19.0,
+   "25": 23.0,
+   "35": 26.0,
+   "50": 30.0,
+   "70": 34.0,
+   "95": 39.0,
+   "120": 43.0,
+   "150": 48.0,
+   "185": 53.0,
+   "240": 60.0
+  },
+  "default_cable_mm": 14.0,
+  "tray_sizes": [
+   {
+    "width_mm": 100,
+    "useful_height_mm": 40
+   },
+   {
+    "width_mm": 150,
+    "useful_height_mm": 40
+   },
+   {
+    "width_mm": 200,
+    "useful_height_mm": 40
+   },
+   {
+    "width_mm": 300,
+    "useful_height_mm": 40
+   },
+   {
+    "width_mm": 300,
+    "useful_height_mm": 80
+   },
+   {
+    "width_mm": 450,
+    "useful_height_mm": 80
+   },
+   {
+    "width_mm": 600,
+    "useful_height_mm": 80
+   }
+  ],
+  "conduit_mm": [
+   16,
+   20,
+   25,
+   32,
+   40,
+   50,
+   63
+  ],
+  "tray_fill_pct": 40,
+  "conduit_fill_pct": {
+   "1": 53,
+   "2": 31,
+   "many": 40
+  },
+  "near_ratio": 0.85
+ }
+}

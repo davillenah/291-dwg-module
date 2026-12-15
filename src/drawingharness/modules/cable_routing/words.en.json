@@ -1,0 +1,30 @@
+{
+ "circuit": "Circuit",
+ "length": "Length [m]",
+ "rise": "Rise through plenums [m]",
+ "stretches": "Stretches",
+ "no_way": "no route",
+ "stretch": "Stretch",
+ "kind": "Kind",
+ "circuits": "Circuits",
+ "size": "Size adopted",
+ "fill": "Fill / limit",
+ "state": "State",
+ "kinds": {
+  "tray": "Tray",
+  "conduit": "Conduit"
+ },
+ "status": {
+  "ok": "complies",
+  "near": "close to the limit",
+  "over": "does not fit the largest size"
+ },
+ "matters": {
+  "no_way": "Circuit {circuit} has no route over the drawn stretches, or only through conduits another circuit uses.",
+  "over": "The cables of stretch {stretch} do not fit the largest size available: split the stretch or add another raceway.",
+  "unknown": "Circuit {circuit} has a route but the low-voltage design does not have it.",
+  "unrouted": "Circuits of the low-voltage design without a declared route: {circuits}."
+ },
+ "no_matters": "No open matters.",
+ "figure_title": "Cable routes and raceway fill"
+}

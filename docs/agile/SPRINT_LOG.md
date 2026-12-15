@@ -14,3 +14,6 @@
 
 ## 2026-12-14: floor plan of luminaires and socket outlets (CHG-016)
 New module `room-plan`: the luminaire positions of the lighting harness and the outlet positions of the low-voltage harness, read through the contract, drawn on one DXF plan with the plan symbols ported from EPC-291. The office example imports both handoffs. Open: CHG-017, the plan on an IRAM sheet.
+
+## 2026-12-14: cable routing and raceway sizing (CHG-018)
+Port of the routing, sizing and occupancy of the EPC-291 plan engine as the module `cable-routing`. The office example routes five circuits over four trays, five conduits and a plenum; a conduit already used sends the next circuit another way. Open: CHG-019, the rest of the plan engine.

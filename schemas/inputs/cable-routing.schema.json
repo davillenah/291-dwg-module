@@ -1,0 +1,238 @@
+{
+ "title": "Inputs of cable-routing",
+ "type": "object",
+ "properties": {
+  "drawing_code": {
+   "type": "string"
+  },
+  "nodes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "rise_m": {
+      "type": "number"
+     },
+     "x_m": {
+      "type": "number"
+     },
+     "y_m": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "kind",
+     "x_m",
+     "y_m"
+    ]
+   }
+  },
+  "routes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "circuit": {
+      "type": "string"
+     },
+     "from": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "circuit",
+     "from",
+     "to"
+    ]
+   }
+  },
+  "sizing": {
+   "type": "object",
+   "properties": {
+    "cable_mm_by_section": {
+     "type": "object",
+     "properties": {
+      "1.5": {
+       "type": "number"
+      },
+      "10": {
+       "type": "number"
+      },
+      "120": {
+       "type": "number"
+      },
+      "150": {
+       "type": "number"
+      },
+      "16": {
+       "type": "number"
+      },
+      "185": {
+       "type": "number"
+      },
+      "2.5": {
+       "type": "number"
+      },
+      "240": {
+       "type": "number"
+      },
+      "25": {
+       "type": "number"
+      },
+      "35": {
+       "type": "number"
+      },
+      "4": {
+       "type": "number"
+      },
+      "50": {
+       "type": "number"
+      },
+      "6": {
+       "type": "number"
+      },
+      "70": {
+       "type": "number"
+      },
+      "95": {
+       "type": "number"
+      }
+     },
+     "required": [
+      "1.5",
+      "10",
+      "120",
+      "150",
+      "16",
+      "185",
+      "2.5",
+      "240",
+      "25",
+      "35",
+      "4",
+      "50",
+      "6",
+      "70",
+      "95"
+     ],
+     "additionalProperties": false
+    },
+    "conduit_fill_pct": {
+     "type": "object",
+     "properties": {
+      "1": {
+       "type": "number"
+      },
+      "2": {
+       "type": "number"
+      },
+      "many": {
+       "type": "number"
+      }
+     },
+     "required": [
+      "1",
+      "2",
+      "many"
+     ],
+     "additionalProperties": false
+    },
+    "conduit_mm": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     }
+    },
+    "default_cable_mm": {
+     "type": "number"
+    },
+    "near_ratio": {
+     "type": "number"
+    },
+    "tray_fill_pct": {
+     "type": "number"
+    },
+    "tray_sizes": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "useful_height_mm": {
+        "type": "number"
+       },
+       "width_mm": {
+        "type": "number"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "useful_height_mm",
+       "width_mm"
+      ]
+     }
+    }
+   },
+   "required": [
+    "cable_mm_by_section",
+    "conduit_fill_pct",
+    "conduit_mm",
+    "default_cable_mm",
+    "near_ratio",
+    "tray_fill_pct",
+    "tray_sizes"
+   ],
+   "additionalProperties": false
+  },
+  "stretches": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "from": {
+      "type": "string"
+     },
+     "id": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "from",
+     "id",
+     "kind",
+     "to"
+    ]
+   }
+  },
+  "text_height_m": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "drawing_code",
+  "nodes",
+  "routes",
+  "sizing",
+  "stretches",
+  "text_height_m"
+ ],
+ "additionalProperties": false
+}

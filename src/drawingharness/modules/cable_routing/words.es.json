@@ -1,0 +1,30 @@
+{
+ "circuit": "Circuito",
+ "length": "Longitud [m]",
+ "rise": "Subida por plenos [m]",
+ "stretches": "Tramos",
+ "no_way": "sin recorrido",
+ "stretch": "Tramo",
+ "kind": "Tipo",
+ "circuits": "Circuitos",
+ "size": "Medida adoptada",
+ "fill": "Ocupación / límite",
+ "state": "Estado",
+ "kinds": {
+  "tray": "Bandeja",
+  "conduit": "Caño"
+ },
+ "status": {
+  "ok": "cumple",
+  "near": "cerca del límite",
+  "over": "no entra en la mayor medida"
+ },
+ "matters": {
+  "no_way": "El circuito {circuit} no tiene recorrido sobre los tramos dibujados, o solo pasa por caños que usa otro circuito.",
+  "over": "Los cables del tramo {stretch} no entran en la mayor medida disponible: hay que dividir el tramo o agregar otra canalización.",
+  "unknown": "El circuito {circuit} tiene recorrido pero el diseño de baja tensión no lo tiene.",
+  "unrouted": "Circuitos del diseño de baja tensión sin recorrido declarado: {circuits}."
+ },
+ "no_matters": "Sin asuntos abiertos.",
+ "figure_title": "Recorridos y ocupación de canalizaciones"
+}
