@@ -15,7 +15,9 @@ from tests.integration.test_examples import copy_example
 LAYOUT = Layout(circuit_pitch_mm=75, margin_mm=15, tap_mm=10, text_height_mm=3.5, label_gap_mm=8, curve_segments=12)
 ZONE = {"x_mm": 25, "y_mm": 10, "width_mm": 400, "height_mm": 300}
 SYMBOLS = {"p": {"bottom": (0, 30), "height": 40}, "c": {"bottom": (0, 60), "height": 67}, "l": {"bottom": None, "height": 25}}
-MAPPING = {"protection": {"mcb": "p"}, "cable": "c", "load": {"lighting": "l"}}
+MAPPING = {"protection": {"mcb": "p", "mccb": "p"}, "with_residual_current": {"mcb": ["r"], "mccb": ["p", "d"]}, "cable": "c",
+           "load": {"lighting": "l"}}
+SYMBOLS = {**SYMBOLS, "r": {"bottom": (0, 35), "height": 40}, "d": {"bottom": (0, 32), "height": 40}}
 
 
 def circuit(i):
@@ -40,6 +42,15 @@ class LayoutTest(unittest.TestCase):
         places = [i for i in plan(1)[0].items if isinstance(i, domain.Place)]
         self.assertEqual([p.kind for p in places], ["protection", "cable", "load"])
         self.assertEqual([p.y for p in places], [places[0].y, places[0].y + 30, places[0].y + 90])
+
+    def test_a_residual_current_device_has_its_own_symbol(self):
+        def symbols(device):
+            board = domain.plan_board({"id": "B", "name": "Board"}, [circuit(0)], [{"id": "Q0", "circuit": "C0", **device}], [], SYMBOLS,
+                                      MAPPING, ZONE, LAYOUT)
+            return [i.symbol for i in board[0].items if isinstance(i, domain.Place) and i.kind == "protection"]
+        self.assertEqual(symbols({"type": "mcb"}), ["p"])
+        self.assertEqual(symbols({"type": "mcb", "rcd_ma": 30}), ["r"])
+        self.assertEqual(symbols({"type": "mccb", "rcd_ma": 300}), ["p", "d"])
 
     def test_a_circuit_without_protection_is_drawn_and_listed(self):
         page = plan(1, devices=False)[0]

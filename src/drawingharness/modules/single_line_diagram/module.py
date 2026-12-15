@@ -47,7 +47,8 @@ class SingleLineDiagramModule(Module):
 
     def _symbol_data(self):
         """Port data of every mapped symbol: where the chain continues and how tall a terminal one is."""
-        ids = {*self.mapping["protection"].values(), self.mapping["cable"], *self.mapping["load"].values()}
+        ids = {*self.mapping["protection"].values(), *(s for chain in self.mapping["with_residual_current"].values() for s in chain),
+               self.mapping["cable"], *self.mapping["load"].values()}
         data = {}
         for symbol in ids:
             ports = {p["id"]: (p["x"], p["y"]) for p in self.library.ports(symbol)}

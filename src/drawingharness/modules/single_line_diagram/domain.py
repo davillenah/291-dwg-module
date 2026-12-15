@@ -16,7 +16,9 @@ def _chain(circuit, device, feeder, mapping):
     try:
         chain = []
         if device:
-            chain.append(("protection", mapping["protection"][device["type"]], {**device, "phases": circuit["phases"]}))
+            values = {**device, "phases": circuit["phases"]}
+            residual = device.get("rcd_ma") and mapping["with_residual_current"][device["type"]]
+            chain += [("protection", symbol, values) for symbol in residual or [mapping["protection"][device["type"]]]]
         if feeder:
             chain.append(("cable", mapping["cable"], feeder))
         chain.append(("load", mapping["load"][circuit["kind"]], circuit))

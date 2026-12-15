@@ -42,11 +42,15 @@ def bus_lines(circuit, poles, bus_count):
 
 
 def _protection(circuit, device, poles, data, mapping, available, layout):
-    symbol = _symbol(mapping["protection"][device["type"]], poles, available)
-    if symbol is None:
+    """Symbols of the protection, in order: with a residual-current function an RCBO or the device and an RCCB, when the
+    library draws them for these poles; otherwise the device alone."""
+    residual = [_symbol(t, poles, available) for t in mapping["with_residual_current"][device["type"]]] if device.get("rcd_ma") else []
+    symbols = residual if residual and None not in residual else [_symbol(mapping["protection"][device["type"]], poles, available)]
+    if None in symbols:
         raise DiagramError(f"circuit {circuit['id']}: no multi-line symbol for {device['type']} with {poles} poles")
-    _check_pitch(symbol, data, layout)
-    return symbol
+    for symbol in symbols:
+        _check_pitch(symbol, data, layout)
+    return symbols
 
 
 def _column(circuit, x0, bus_y, taps, device, cable, data, mapping, available, layout, limit_y):
@@ -56,9 +60,9 @@ def _column(circuit, x0, bus_y, taps, device, cable, data, mapping, available, l
     items = [Line(x0 + j * pitch, bus_y + k * pitch, x0 + j * pitch, top) for j, k in enumerate(taps)]
     y = top
     if device:
-        symbol = _protection(circuit, device, poles, data, mapping, available, layout)
-        items.append(Place("protection", symbol, x0, y, {**device, "phases": circuit["phases"]}))
-        y += next(p[1] for n, p in data[symbol]["ports"].items() if n.startswith("bottom_"))
+        for symbol in _protection(circuit, device, poles, data, mapping, available, layout):
+            items.append(Place("protection", symbol, x0, y, {**device, "phases": circuit["phases"]}))
+            y += next(p[1] for n, p in data[symbol]["ports"].items() if n.startswith("bottom_"))
     end = y + layout.conductor_length_mm
     items += [Line(x0 + j * pitch, y, x0 + j * pitch, end) for j in range(poles)]
     load = _symbol(mapping["load"][circuit["kind"]], poles, available) if circuit["kind"] in mapping["load"] else None

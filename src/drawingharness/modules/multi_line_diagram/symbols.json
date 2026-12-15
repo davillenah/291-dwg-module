@@ -1,6 +1,8 @@
 {
  "status": "pending review",
- "note": "Which multi-line symbol draws each protection type and load kind; {poles} is replaced by the number of poles. A load kind without a symbol ends its conductors on the label only. Chosen by the drafter, not by a standard.",
+ "note": "Which multi-line symbol draws each protection type and load kind; {poles} is replaced by the number of poles. A load kind without a symbol ends its conductors on the label only. A device with a residual-current function is drawn as an RCBO, or followed by an RCCB, when the library has them for its poles. Chosen by the drafter, not by a standard.",
  "protection": {"mcb": "lv_mcb_{poles}p_mld", "mccb": "lv_mccb_basic_{poles}p_mld", "fusible_gg": "lv_fuse_{poles}p_mld"},
+ "with_residual_current": {"mcb": ["lv_rcbo_{poles}p_mld"], "mccb": ["lv_mccb_basic_{poles}p_mld", "lv_rccb_{poles}p_mld"],
+                           "fusible_gg": ["lv_fuse_{poles}p_mld", "lv_rccb_{poles}p_mld"]},
  "load": {"motor": "lv_motor_3ph_{poles}p_mld"}
 }
