@@ -1,0 +1,20 @@
+{
+ "kind": "Tipo",
+ "first": "Elemento",
+ "second": "Con",
+ "gap": "Separación [m]",
+ "asked": "Pedida [m]",
+ "at": "Punto (m)",
+ "pair": "Disciplinas",
+ "separation": "Separación mínima [m]",
+ "ignored": "no se verifica",
+ "kinds": {"hard": "Choque", "maintenance": "Espacio de mantenimiento", "clearance": "Separación insuficiente"},
+ "no_rules": "El proyecto no pide separaciones entre disciplinas: solo se verifican los choques y los espacios de mantenimiento.",
+ "no_clashes": "No se encontraron interferencias.",
+ "matters": {
+  "hard": "{a} y {b} ocupan el mismo espacio: hay que desplazar uno de los dos.",
+  "maintenance": "{a} y {b}: uno está dentro del espacio libre que el otro pide para su mantenimiento.",
+  "clearance": "{a} y {b} están más cerca que la separación pedida entre sus disciplinas."
+ },
+ "no_matters": "Sin asuntos abiertos."
+}

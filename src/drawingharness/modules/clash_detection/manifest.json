@@ -1,0 +1,14 @@
+{
+  "id": "clash-detection",
+  "version": "1.0.0",
+  "title": "Clash detection between disciplines (DWG-CO-01)",
+  "question": "Which elements of different disciplines occupy the same space, are closer than the separation asked for them, or sit in the free space an equipment needs around it?",
+  "entry_point": "drawingharness.modules.clash_detection.module:ClashDetectionModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["05_Coordinacion", "DWG-CO-01_Interferencias_entre_Disciplinas"],
+    "en": ["05_Coordination", "DWG-CO-01_Clashes_between_Disciplines"]
+  },
+  "requires": [],
+  "publishes": ["coordination.clashes"]
+}

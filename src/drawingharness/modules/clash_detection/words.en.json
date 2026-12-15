@@ -1,0 +1,20 @@
+{
+ "kind": "Kind",
+ "first": "Element",
+ "second": "With",
+ "gap": "Gap [m]",
+ "asked": "Asked [m]",
+ "at": "Point (m)",
+ "pair": "Disciplines",
+ "separation": "Least separation [m]",
+ "ignored": "not checked",
+ "kinds": {"hard": "Clash", "maintenance": "Maintenance space", "clearance": "Clearance short"},
+ "no_rules": "The project asks no separation between disciplines: only the clashes and the maintenance spaces are checked.",
+ "no_clashes": "No clash was found.",
+ "matters": {
+  "hard": "{a} and {b} occupy the same space: one of them must move.",
+  "maintenance": "{a} and {b}: one sits in the free space the other asks for its maintenance.",
+  "clearance": "{a} and {b} are closer than the separation asked between their disciplines."
+ },
+ "no_matters": "No open matters."
+}

@@ -1,0 +1,1 @@
+"""Clash detection between disciplines."""
