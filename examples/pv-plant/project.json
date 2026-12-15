@@ -1,0 +1,14 @@
+{
+ "id": "example-pv-plant",
+ "discipline": "drawing",
+ "system_type": "industrial",
+ "modules": [
+  "design-basis",
+  "pv-string-plan"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": [
+  "imports/photovoltaic.json"
+ ]
+}

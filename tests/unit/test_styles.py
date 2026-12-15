@@ -22,8 +22,9 @@ class StyleCatalogTest(unittest.TestCase):
             with self.subTest(role=role):
                 self.assertRegex(role, r"^[a-z0-9]+\.[a-z0-9-]+$")
 
-    def test_photovoltaic_roles_stay_with_their_own_harness(self):
-        self.assertEqual(self.catalog.roles("pv"), [])
+    def test_photovoltaic_roles_are_drawn_from_the_contract(self):
+        # the photovoltaic harness hands its design over (profile cad-bim) and this harness draws it (CHG-020)
+        self.assertIn("pv.module", self.catalog.roles("pv"))
 
     def test_every_role_belongs_to_a_discipline(self):
         for role in self.catalog.layers:

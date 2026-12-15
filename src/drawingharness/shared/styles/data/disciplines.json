@@ -142,6 +142,16 @@
     "sld.",
     "sheet."
    ]
+  },
+  {
+   "id": "photovoltaic",
+   "name": {
+    "es": "Fotovoltaica",
+    "en": "Photovoltaic"
+   },
+   "role_prefixes": [
+    "pv."
+   ]
   }
  ]
 }

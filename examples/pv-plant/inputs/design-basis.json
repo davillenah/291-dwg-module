@@ -1,0 +1,23 @@
+{
+ "project": {
+  "client": "Cliente de ejemplo",
+  "site": "Edificio de oficinas de ejemplo",
+  "locality": "Ciudad de ejemplo"
+ },
+ "sheet": {
+  "format": "A1",
+  "modifications_list": true
+ },
+ "scale_denominator": 50,
+ "units": "mm",
+ "disciplines": ["electrical", "architecture", "diagrams"],
+ "title_block": {
+  "company": "Empresa de ejemplo",
+  "drawn_by": "Dibujante de ejemplo",
+  "checked_by": "Revisor de ejemplo",
+  "approved_by": "Responsable de ejemplo",
+  "revision": "A",
+  "status": "Para revisión",
+  "issue_date": "2026-12-01"
+ }
+}

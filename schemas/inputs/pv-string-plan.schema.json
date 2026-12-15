@@ -1,0 +1,25 @@
+{
+ "title": "Inputs of pv-string-plan",
+ "type": "object",
+ "properties": {
+  "drawing_code": {
+   "type": "string"
+  },
+  "inverter_size_m": {
+   "type": "number"
+  },
+  "module_tags": {
+   "type": "boolean"
+  },
+  "text_height_m": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "drawing_code",
+  "inverter_size_m",
+  "module_tags",
+  "text_height_m"
+ ],
+ "additionalProperties": false
+}

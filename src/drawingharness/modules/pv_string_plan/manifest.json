@@ -1,0 +1,30 @@
+{
+  "id": "pv-string-plan",
+  "version": "1.0.0",
+  "title": "PV string wiring plan (DWG-FV-02)",
+  "question": "Where is every photovoltaic module, which string does it belong to, in which order is the string wired and where does it reach the inverter?",
+  "entry_point": "drawingharness.modules.pv_string_plan.module:PvStringPlanModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": [
+      "05_Fotovoltaica",
+      "DWG-FV-02_Conexionado_de_Strings"
+    ],
+    "en": [
+      "05_Photovoltaic",
+      "DWG-FV-02_String_Wiring"
+    ]
+  },
+  "requires": [
+    "layout.placements",
+    "dc.strings"
+  ],
+  "optional": [
+    "layout.frame",
+    "dc.inverter_position",
+    "pv_module.datasheet"
+  ],
+  "publishes": [
+    "pv.string_plan"
+  ]
+}

@@ -1621,6 +1621,141 @@
     "es": "Marcos de ventanas gráficas de la lámina (no se imprimen)"
    },
    "ncs_match": "outside_standard"
+  },
+  "pv.site": {
+   "name": "291-WC-PROP-N",
+   "color": 8,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Predio, cerco y retiros (planta fotovoltaica)",
+    "en": "Site, fence and setbacks (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.table": {
+   "name": "291-WS-MNTG-N",
+   "color": 5,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Mesas de módulos (planta fotovoltaica)",
+    "en": "Module tables (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.module": {
+   "name": "291-WP-PVMD-N",
+   "color": 5,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Módulos fotovoltaicos (planta fotovoltaica)",
+    "en": "PV modules (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.conduit": {
+   "name": "291-WP-POWR-CNDT-N",
+   "color": 4,
+   "lineweight": 0.25,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Canalizaciones de los strings, referenciales (planta fotovoltaica)",
+    "en": "String raceways, reference (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.inverter": {
+   "name": "291-WP-POWR-EQPM-N",
+   "color": 30,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Inversores (planta fotovoltaica)",
+    "en": "Inverters (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.dc": {
+   "name": "291-WP-POWR-CABL-DCCB-N",
+   "color": 1,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cables de corriente continua (planta fotovoltaica)",
+    "en": "DC cables (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.ac": {
+   "name": "291-WP-POWR-CABL-ACCB-N",
+   "color": 3,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cables de corriente alterna (planta fotovoltaica)",
+    "en": "AC cables (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.text": {
+   "name": "291-WP-ANNO-TEXT",
+   "color": 7,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Textos y etiquetas (planta fotovoltaica)",
+    "en": "Texts and tags (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.diagram": {
+   "name": "291-WP-DIAG",
+   "color": 5,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Símbolos y líneas del unifilar (planta fotovoltaica)",
+    "en": "Symbols and lines of the single-line (PV plant)"
+   },
+   "ncs_match": "proposal"
   }
  }
 }

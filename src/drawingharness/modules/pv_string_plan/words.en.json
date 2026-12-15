@@ -1,0 +1,18 @@
+{
+ "string": "String",
+ "inverter_col": "Inverter",
+ "mppt": "MPPT",
+ "modules": "Modules",
+ "length": "Circuit length [m]",
+ "inverter": "Inverter",
+ "east": "East (m)",
+ "north": "North (m)",
+ "figure_title": "String wiring",
+ "matters": {
+  "unplaced": "Modules of the strings with no place in the design: {modules}.",
+  "unwired": "Placed modules no string takes: {count}.",
+  "repeated": "Modules two strings take: {modules}.",
+  "no_inverter": "The design did not hand over the position of the inverter: it is not drawn."
+ },
+ "no_matters": "No open matters."
+}

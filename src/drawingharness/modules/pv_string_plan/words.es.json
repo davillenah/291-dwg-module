@@ -1,0 +1,18 @@
+{
+ "string": "String",
+ "inverter_col": "Inversor",
+ "mppt": "MPPT",
+ "modules": "Módulos",
+ "length": "Longitud del circuito [m]",
+ "inverter": "Inversor",
+ "east": "Este (m)",
+ "north": "Norte (m)",
+ "figure_title": "Conexionado de strings",
+ "matters": {
+  "unplaced": "Módulos de los strings sin ubicación en el diseño: {modules}.",
+  "unwired": "Módulos ubicados que ningún string toma: {count}.",
+  "repeated": "Módulos que toman dos strings: {modules}.",
+  "no_inverter": "El diseño no entregó la posición del inversor: no se dibuja."
+ },
+ "no_matters": "Sin asuntos abiertos."
+}

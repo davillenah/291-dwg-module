@@ -25,4 +25,8 @@ project data are never copied. Norm values keep the status `pending review` unti
   The first draft of this port reported project sheet codes in the SVG text: they were scrubbed and a test now forbids them.
 - Layer roles: Spanish role ids became English (`plan.ELEC-CABLE` is `plan.electrical-cable`); the layer names (`291-E-POWR-CABL-N`) are unchanged.
   Roles `pv.*` and `pv3d.*` were not copied: photovoltaic drawings belong to another harness.
+  Revised 2026-12-14 (CHG-020): the photovoltaic harness hands its design over with the profile `cad-bim`, written for
+  this harness, so the plan roles `pv.site`, `pv.table`, `pv.module`, `pv.conduit`, `pv.inverter`, `pv.dc`, `pv.ac`,
+  `pv.text` and `pv.diagram` were copied with their layer names, as `proposal`, under a new discipline `photovoltaic`.
+  The detail, disk and abacus roles stay out: those figures are calculations of the photovoltaic harness.
 - IRAM values: one table per record in `knowledge/standards/iram-sheet/tables`, every one `pending review`; EPC-291 kept no page for them.
