@@ -156,6 +156,23 @@
     0,
     90
    ]
+  ],
+  "texts": [
+   [
+    1.5,
+    3.2,
+    "Recepción"
+   ],
+   [
+    7.0,
+    3.2,
+    "Oficina"
+   ],
+   [
+    7.0,
+    2.6,
+    "24,5 m²"
+   ]
   ]
  },
  "recognition": {
@@ -179,5 +196,11 @@
    0.6,
    3.0
   ]
+ },
+ "rooms": {
+  "join_reach_factor": 1.5,
+  "cells_per_wall": 2,
+  "max_cells": 400,
+  "min_area_m2": 1.0
  }
 }

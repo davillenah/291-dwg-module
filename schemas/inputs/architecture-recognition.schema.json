@@ -66,6 +66,30 @@
    ],
    "additionalProperties": false
   },
+  "rooms": {
+   "type": "object",
+   "properties": {
+    "cells_per_wall": {
+     "type": "number"
+    },
+    "join_reach_factor": {
+     "type": "number"
+    },
+    "max_cells": {
+     "type": "number"
+    },
+    "min_area_m2": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "cells_per_wall",
+    "join_reach_factor",
+    "max_cells",
+    "min_area_m2"
+   ],
+   "additionalProperties": false
+  },
   "source": {
    "type": "object",
    "properties": {
@@ -86,11 +110,19 @@
        "type": "number"
       }
      }
+    },
+    "texts": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {}
+     }
     }
    },
    "required": [
     "arcs",
-    "lines"
+    "lines",
+    "texts"
    ],
    "additionalProperties": false
   },
@@ -101,6 +133,7 @@
  "required": [
   "drawing_code",
   "recognition",
+  "rooms",
   "source",
   "text_height_m"
  ],

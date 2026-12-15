@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from drawingharness.core.errors import ParameterError
 from drawingharness.core.parameters import ParameterReader
 from drawingharness.modules.architecture_recognition.domain import Arc, Settings, Stroke
+from drawingharness.modules.architecture_recognition.rooms import RoomSettings, Text
 
 
 @dataclass(frozen=True)
@@ -13,6 +14,7 @@ class Source:
     strokes: tuple
     arcs: tuple
     inserts: int = 0  # blocks of the DXF that were not read
+    texts: tuple = ()  # rooms.Text written on the plan
 
 
 @dataclass(frozen=True)
@@ -21,6 +23,7 @@ class Parameters:
     source: Source
     settings: Settings
     text_height_m: float
+    rooms: object = None  # RoomSettings, or None: corners are left as found and rooms are not sought
 
 
 def _pair(reader, key):
@@ -37,7 +40,8 @@ def _source(reader):
     arcs = tuple(Arc((float(x[0]), float(x[1])), float(x[2]), float(x[3]), float(x[4]), "") for x in reader.raw("arcs", []))
     if bool(dxf) == bool(strokes):
         raise ParameterError("architecture-recognition.source: give either the DXF of the plan or its lines")
-    return Source(dxf, float(reader.raw("units_per_metre", 0) or 0), strokes, arcs)
+    texts = tuple(Text((float(x[0]), float(x[1])), str(x[2])) for x in reader.raw("texts", []))
+    return Source(dxf, float(reader.raw("units_per_metre", 0) or 0), strokes, arcs, 0, texts)
 
 
 def parse(raw):
@@ -48,4 +52,12 @@ def parse(raw):
                         r.integer("bins", minimum=5), r.integer("min_votes", minimum=1), r.number("touch_factor", minimum=0),
                         r.number("stray_share", minimum=0, maximum=1), _pair(r, "opening_m"))
     return Parameters(reader.text("drawing_code"), _source(ParameterReader(reader.raw("source"), "architecture-recognition.source")), settings,
-                      reader.number("text_height_m", minimum=0.01))
+                      reader.number("text_height_m", minimum=0.01), _rooms(reader))
+
+
+def _rooms(reader):
+    if reader.raw("rooms", None) is None:
+        return None
+    r = ParameterReader(reader.raw("rooms"), "architecture-recognition.rooms")
+    return RoomSettings(r.number("join_reach_factor", minimum=0), r.integer("cells_per_wall", minimum=1),
+                        r.integer("max_cells", minimum=50), r.number("min_area_m2", minimum=0))

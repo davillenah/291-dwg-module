@@ -10,5 +10,5 @@
     "en": ["01_Architecture", "DWG-AR-01_Architecture_Recognition"]
   },
   "requires": [],
-  "publishes": ["architecture.walls", "architecture.openings"]
+  "publishes": ["architecture.walls", "architecture.openings", "architecture.rooms"]
 }

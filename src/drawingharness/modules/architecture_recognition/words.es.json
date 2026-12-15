@@ -19,7 +19,16 @@
  "matters": {
   "no_walls": "No se reconoció ningún muro: ningún espesor se destaca entre los trazos. Los muros se leen dibujados como dos líneas paralelas o como una banda gruesa.",
   "inserts": "La fuente tiene {count} bloques insertados que no se leen: si contienen muros, hay que descomponerlos.",
+  "unnamed": "Locales sin texto dentro en el plano: {rooms}. Hay que nombrarlos a mano.",
   "check": "El reconocimiento es automático: un profesional debe verificar los muros y aberturas contra el plano de arquitectura antes de usarlos."
  },
- "no_matters": "Sin asuntos abiertos."
+ "no_matters": "Sin asuntos abiertos.",
+ "room": "Local",
+ "name": "Nombre",
+ "area": "Superficie [m²]",
+ "label": "Punto interior (m)",
+ "unnamed": "(sin nombre)",
+ "rooms_text": "Los muros cierran {count} locales. Antes de buscarlos, cada extremo de muro que no llega a otro muro transversal, o que lo pasa, se lleva a su eje para cerrar las esquinas y las uniones en T; las aberturas se cierran a través. Cada local se nombra con el texto escrito dentro de él en el plano.",
+ "no_rooms": "Los muros no cierran ningún local.",
+ "rooms_not_sought": "El proyecto no pide los locales: las esquinas quedan como se leyeron."
 }

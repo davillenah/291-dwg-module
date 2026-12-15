@@ -3,9 +3,11 @@
 Blocks are not exploded: the inserts are counted so the report can say that part of the plan was not read.
 """
 import math
+import re
 
 from drawingharness.core.errors import ParameterError
 from drawingharness.modules.architecture_recognition.domain import Arc, Stroke
+from drawingharness.modules.architecture_recognition.rooms import Text
 
 
 def _pairs(text):
@@ -75,6 +77,18 @@ def read(text, scale):
     return strokes, arcs, inserts
 
 
+def texts(text, scale):
+    """The TEXT and MTEXT of a DXF as rooms.Text, at their insertion point, coordinates divided by ``scale``."""
+    found = []
+    for kind, fields in _entities(text):
+        if kind in ("TEXT", "MTEXT"):
+            value = "".join(v for c, v in fields if c in ("3", "1"))
+            value = re.sub(r"\\[A-Za-z][^;\\]*;|\\P|[{}]", " ", value).strip() if kind == "MTEXT" else value.strip()
+            if value:
+                found.append(Text((float(_first(fields, "10")) / scale, float(_first(fields, "20")) / scale), " ".join(value.split())))
+    return found
+
+
 def _chain(points, closed, width, layer):
     ring = points + ([points[0]] if closed and points else [])
     return [Stroke(a, b, width, layer) for a, b in zip(ring, ring[1:]) if a != b]
@@ -101,4 +115,4 @@ def load(path, declared):
     scale = declared or units_per_metre(text)
     if not scale:
         raise ParameterError("architecture-recognition.source: the DXF does not say its units: declare units_per_metre")
-    return read(text, scale)
+    return read(text, scale) + (texts(text, scale),)

@@ -22,6 +22,10 @@ Un hueco entre dos tramos de una misma línea de muro, del ancho de una abertura
 
 @@TABLE_OPENINGS@@
 
+## Locales
+
+@@ROOMS@@
+
 # Resultados
 
 Se reconocieron @@WALL_COUNT@@ tramos de muro de @@THICKNESS@@ m de espesor y @@OPENING_COUNT@@ aberturas. El plano @@DRAWING@@ los reúne en escala real y en milímetros.

@@ -22,6 +22,10 @@ A gap between two stretches of one line of wall, as wide as an opening, is a doo
 
 @@TABLE_OPENINGS@@
 
+## Rooms
+
+@@ROOMS@@
+
 # Results
 
 @@WALL_COUNT@@ stretches of wall @@THICKNESS@@ m thick and @@OPENING_COUNT@@ openings were recognized. The drawing @@DRAWING@@ holds them at real size and in millimetres.

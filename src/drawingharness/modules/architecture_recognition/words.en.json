@@ -19,7 +19,16 @@
  "matters": {
   "no_walls": "No wall was recognized: no thickness stands out among the strokes. Walls are read when drawn as two parallel lines or as a thick band.",
   "inserts": "The source has {count} inserted blocks that are not read: if they hold walls, explode them.",
+  "unnamed": "Rooms with no text inside them on the plan: {rooms}. They must be named by hand.",
   "check": "The recognition is automatic: a professional must check the walls and openings against the architectural plan before using them."
  },
- "no_matters": "No open matters."
+ "no_matters": "No open matters.",
+ "room": "Room",
+ "name": "Name",
+ "area": "Area [m²]",
+ "label": "Point inside (m)",
+ "unnamed": "(no name)",
+ "rooms_text": "The walls close {count} rooms. Before they are sought, each end of a wall that stops short of a wall across it, or runs past it, is brought to that wall's axis to close the corners and the T joins; the openings are shut across. Each room is named by the text written inside it on the plan.",
+ "no_rooms": "The walls close no room.",
+ "rooms_not_sought": "The project does not ask for the rooms: the corners stay as they were read."
 }
