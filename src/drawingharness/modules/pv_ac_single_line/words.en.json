@@ -1,0 +1,22 @@
+{
+ "title": "PV AC single-line diagram",
+ "board": "Connection board",
+ "export_limit": "export limit {kw} kW",
+ "ac": "ac",
+ "not_to_scale": "NTS",
+ "revision": "Rev.",
+ "item": "Item",
+ "value": "Value",
+ "inverters": "Inverters",
+ "breaker": "Breaker of each inverter",
+ "cable": "Output cable of each inverter",
+ "main": "General breaker and residual-current device",
+ "ct": "Current transformer of the meter",
+ "export": "Export limit",
+ "none": "not defined",
+ "matters": {
+  "layout": "The AC single-line does not fit the sheet: {problem}. Choose a larger sheet or a smaller pitch between columns.",
+  "no_meter": "The design did not hand over the current transformer ratio: the meter is not drawn."
+ },
+ "no_matters": "No open matters."
+}

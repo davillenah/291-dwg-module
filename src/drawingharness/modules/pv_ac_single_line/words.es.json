@@ -1,0 +1,22 @@
+{
+ "title": "Unifilar de CA fotovoltaico",
+ "board": "Tablero de conexión",
+ "export_limit": "límite de inyección {kw} kW",
+ "ac": "ca",
+ "not_to_scale": "S/E",
+ "revision": "Rev.",
+ "item": "Elemento",
+ "value": "Valor",
+ "inverters": "Inversores",
+ "breaker": "Interruptor de cada inversor",
+ "cable": "Cable de salida de cada inversor",
+ "main": "Interruptor general y diferencial",
+ "ct": "Transformador de corriente del medidor",
+ "export": "Límite de inyección",
+ "none": "no definido",
+ "matters": {
+  "layout": "El unifilar de CA no entra en la lámina: {problem}. Hay que elegir una lámina mayor o reducir el paso entre columnas.",
+  "no_meter": "El diseño no entregó la relación del transformador de corriente: el medidor no se dibuja."
+ },
+ "no_matters": "Sin asuntos abiertos."
+}

@@ -1,0 +1,46 @@
+{
+ "title": "Inputs of pv-ac-single-line",
+ "type": "object",
+ "properties": {
+  "drawing_code": {
+   "type": "string"
+  },
+  "layout": {
+   "type": "object",
+   "properties": {
+    "column_pitch_mm": {
+     "type": "number"
+    },
+    "curve_segments": {
+     "type": "number"
+    },
+    "margin_mm": {
+     "type": "number"
+    },
+    "tap_mm": {
+     "type": "number"
+    },
+    "text_height_mm": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "column_pitch_mm",
+    "curve_segments",
+    "margin_mm",
+    "tap_mm",
+    "text_height_mm"
+   ],
+   "additionalProperties": false
+  },
+  "meter_accuracy_class": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "drawing_code",
+  "layout",
+  "meter_accuracy_class"
+ ],
+ "additionalProperties": false
+}

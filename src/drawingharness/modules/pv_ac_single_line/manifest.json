@@ -1,0 +1,16 @@
+{
+  "id": "pv-ac-single-line",
+  "version": "1.0.0",
+  "title": "PV AC single-line diagram (DWG-FV-03)",
+  "question": "How do the AC outputs of the inverters join and reach the board, with which protection, metering and export limit?",
+  "entry_point": "drawingharness.modules.pv_ac_single_line.module:PvAcSingleLineModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["05_Fotovoltaica", "DWG-FV-03_Unifilar_de_CA"],
+    "en": ["05_Photovoltaic", "DWG-FV-03_AC_Single_Line_Diagram"]
+  },
+  "requires": ["ac.feeder", "inverter.units", "inverter.unit", "drawing.sheet_format", "drawing.title_block",
+               "drawing.free_zone", "drawing.identity", "drawing.modifications_list"],
+  "optional": ["ac.ct_ratio", "grid.profile"],
+  "publishes": ["pv_ac_diagram.sheets"]
+}
