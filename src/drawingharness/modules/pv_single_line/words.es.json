@@ -1,0 +1,14 @@
+{
+ "title": "Unifilar fotovoltaico",
+ "sheet": "Lámina",
+ "inverter": "Inversor",
+ "strings": "Strings",
+ "not_to_scale": "S/E",
+ "revision": "Rev.",
+ "matters": {
+  "layout": "El unifilar no entra en la lámina: {problem}. Hay que elegir una lámina mayor o reducir el paso entre strings.",
+  "no_ac": "El diseño no entregó el alimentador de CA: la salida del inversor no se dibuja.",
+  "no_section": "El diseño no entregó la sección de los cables de CC: no se rotula."
+ },
+ "no_matters": "Sin asuntos abiertos."
+}

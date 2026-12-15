@@ -1,0 +1,14 @@
+{
+ "title": "PV single-line diagram",
+ "sheet": "Sheet",
+ "inverter": "Inverter",
+ "strings": "Strings",
+ "not_to_scale": "NTS",
+ "revision": "Rev.",
+ "matters": {
+  "layout": "The single-line does not fit the sheet: {problem}. Choose a larger sheet or a smaller pitch between strings.",
+  "no_ac": "The design did not hand over the AC feeder: the inverter output is not drawn.",
+  "no_section": "The design did not hand over the section of the DC cables: it is not labelled."
+ },
+ "no_matters": "No open matters."
+}

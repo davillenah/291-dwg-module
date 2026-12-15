@@ -4,6 +4,7 @@
  "system_type": "industrial",
  "modules": [
   "design-basis",
+  "pv-single-line",
   "pv-string-plan"
  ],
  "publish": {},

@@ -17,3 +17,6 @@ New module `room-plan`: the luminaire positions of the lighting harness and the 
 
 ## 2026-12-14: cable routing and raceway sizing (CHG-018)
 Port of the routing, sizing and occupancy of the EPC-291 plan engine as the module `cable-routing`. The office example routes five circuits over four trays, five conduits and a plenum; a conduit already used sends the next circuit another way. Open: CHG-019, the rest of the plan engine.
+
+## 2026-12-14: photovoltaic drawings from the contract (CHG-020, CHG-021)
+The photovoltaic harness hands its design over and this harness now draws it: the string wiring plan and the single-line diagram of the generator, with the PV layer roles of EPC-291. New example `pv-plant` from the ground-mounted example of the photovoltaic harness. Open: CHG-022, the other five drawings of the reference delivery.

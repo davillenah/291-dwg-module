@@ -1,0 +1,59 @@
+{
+ "title": "Inputs of pv-single-line",
+ "type": "object",
+ "properties": {
+  "dc_surge_protection": {
+   "type": "object",
+   "properties": {
+    "class": {
+     "type": "string"
+    },
+    "impulse_current_ka": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "class",
+    "impulse_current_ka"
+   ],
+   "additionalProperties": false
+  },
+  "drawing_code_prefix": {
+   "type": "string"
+  },
+  "layout": {
+   "type": "object",
+   "properties": {
+    "curve_segments": {
+     "type": "number"
+    },
+    "margin_mm": {
+     "type": "number"
+    },
+    "string_pitch_mm": {
+     "type": "number"
+    },
+    "tap_mm": {
+     "type": "number"
+    },
+    "text_height_mm": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "curve_segments",
+    "margin_mm",
+    "string_pitch_mm",
+    "tap_mm",
+    "text_height_mm"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "dc_surge_protection",
+  "drawing_code_prefix",
+  "layout"
+ ],
+ "additionalProperties": false
+}

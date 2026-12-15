@@ -25,6 +25,6 @@
     "pv_module.datasheet"
   ],
   "publishes": [
-    "pv.string_plan"
+    "pv_plan.strings"
   ]
 }

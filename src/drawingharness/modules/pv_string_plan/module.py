@@ -31,7 +31,7 @@ class PvStringPlanModule(Module):
                            position.get("along_m"))
 
     def outputs(self, p, r):
-        return [Output("pv.string_plan", dict(drawing=f"{p.drawing_code}.dxf", modules=len(r.modules), strings=len(r.strings),
+        return [Output("pv_plan.strings", dict(drawing=f"{p.drawing_code}.dxf", modules=len(r.modules), strings=len(r.strings),
                                                wired=sum(bool(m.string) for m in r.modules)), "-", "calculated")]
 
     def markers(self, p, r):

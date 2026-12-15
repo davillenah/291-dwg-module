@@ -1,0 +1,14 @@
+{
+ "drawing_code_prefix": "FV-DU-01",
+ "layout": {
+  "string_pitch_mm": 85,
+  "margin_mm": 10,
+  "tap_mm": 25,
+  "text_height_mm": 5,
+  "curve_segments": 16
+ },
+ "dc_surge_protection": {
+  "class": "T2",
+  "impulse_current_ka": 20
+ }
+}

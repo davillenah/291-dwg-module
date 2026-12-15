@@ -1,0 +1,16 @@
+{
+  "id": "pv-single-line",
+  "version": "1.0.0",
+  "title": "PV single-line diagram (DWG-FV-01)",
+  "question": "How are the strings grouped on each MPPT input, which DC switching and surge protection does each inverter have, and how does its AC output leave?",
+  "entry_point": "drawingharness.modules.pv_single_line.module:PvSingleLineModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["05_Fotovoltaica", "DWG-FV-01_Unifilar_Fotovoltaico"],
+    "en": ["05_Photovoltaic", "DWG-FV-01_PV_Single_Line_Diagram"]
+  },
+  "requires": ["dc.strings", "inverter.unit", "pv_module.datasheet", "drawing.sheet_format", "drawing.title_block",
+               "drawing.free_zone", "drawing.identity", "drawing.modifications_list"],
+  "optional": ["dc.section", "ac.feeder", "grid.profile"],
+  "publishes": ["pv_diagram.sheets"]
+}
