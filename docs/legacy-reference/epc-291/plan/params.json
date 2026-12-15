@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "limits": {"max_input_mb": 25, "max_lines": 2000, "max_nodes": 2000, "max_points_per_line": 500},
+  "geometry": {"snap_tolerance_m": 0.15, "min_scale_distance_m": 0.01, "min_calibration_units": 1e-6},
+  "coordination": {"story_height_m": 3.0, "max_items": 4000},
+  "solid": {"sides": 12},
+  "detail": {"note": "Sizes the parts are drawn with when nobody says them: drawing data, not design values.", "elbow_leg_factor": 1.0, "rod_m": 0.01, "channel_m": 0.041, "overhang_m": 0.05,
+             "bracket": {"arm_m": 0.04, "plate_m": 0.1, "plate_height_m": 0.15, "plate_thick_m": 0.008},
+             "ladder": {"rung_m": 0.03, "rung_thick_m": 0.015, "rung_pitch_m": 0.3, "foot_m": 0.015, "curl_m": 0.026, "lip_m": 0.007, "jog_m": 0.004, "slot_pitch_m": 0.1, "slot_m": 0.05, "slot_height_m": 0.012, "bolt_m": 0.016, "floor_margin_m": 0.02, "hole_pitch_m": 0.04, "hole_m": 0.016, "wire_m": 0.004, "wire_pitch_m": 0.05},
+             "library": {"straight_m": 3.0, "leg_m": 0.6, "side_m": 0.6, "splice_len_m": 0.3, "splice_thick_m": 0.00124, "end_thick_m": 0.00124, "divider_thick_m": 0.00124, "lid_flange_m": 0.02, "bolt_m": 0.006, "bolt_len_m": 0.025, "head_flats_m": 0.013, "head_h_m": 0.0053, "nut_h_m": 0.0065, "washer_d_m": 0.016, "washer_t_m": 0.0016, "rod_m": 0.01, "rod_len_m": 0.5, "coupler_d_m": 0.017, "coupler_len_m": 0.04, "strut_m": 0.0412, "strut_t_m": 0.0025, "strut_len_m": 1.0, "clamp_m": 0.03, "plate_m": 0.19, "plate_thick_m": 0.006, "heavy_arm_m": 0.1, "heavy_reach_m": 0.5, "heavy_brace_deg": 45, "heavy_plate_height_m": 0.3, "sides": 16, "carriage_head_m": 0.019, "carriage_head_h_m": 0.0045, "bolt38_m": 0.009525, "clamp_t_m": 0.003, "clamp_w_m": 0.02, "adj_slot_m": 0.012, "adj_slot_len_m": 0.1, "union_pin_m": 0.008, "union_plate_m": 0.06, "union_gap_m": 0.01, "ground_block_m": 0.03, "retainer_head_m": 0.02, "mount_hole_m": 0.009, "overhang_m": 0.025, "wall_gap_m": 0.03, "note": "Own drawing sizes of the parts library read off a maker catalogue of ladder trays (sheet 1.24 mm, covers 0.71 and 0.89 mm, bracket length = tray width + 30 mm, hanger length = width + 50 mm, plate 190 mm, M6 and 3/8 inch carriage bolts); unverified, pending review."}},
+  "scene": {"detail_text_m": 0.06, "default_color": "#8A93A0",
+            "discipline_colors": {"arquitectura": "#C9CDD3", "civil": "#9C8F7A", "electrica_BT": "#E0A100", "comunicaciones": "#2E9E6B", "instrumentacion": "#7A5CC2", "hvac": "#3B8FD1", "mecanica": "#5E6B7A", "pci": "#D64541", "sanitaria_cloacas": "#8B5A2B", "sanitaria_pluvial": "#2BA6B8", "sanitaria_agua": "#2F6FDE", "gas": "#E3C800"},
+            "layer_colors": {"A-WINDOW-GLASS": "#7FB7E6", "A-WALL-FILL": "#AEB4BC", "A-ROOM": "#E9ECEF", "ELEC-TABLERO": "#B36B00", "ELEC-CANAL": "#F2C037"},
+            "layer_opacity": {"A-WINDOW-GLASS": 0.35, "A-WALL-FILL": 0.25, "A-ROOM": 0.6, "A-WALL-CUT": 0.85}},
+  "levels": {"pattern": "^L(0|[1-9][0-9]*|-[1-9][0-9]*)$", "ground": "L0"},
+  "tags": {"junction_prefix": "J", "end_prefix": "E", "digits": 3, "stretch_separator": "/"},
+  "dxf": {"default_version": "R2018", "versions": ["R2000", "R2004", "R2007", "R2010", "R2013", "R2018"], "text_height_m": 0.15, "node_symbol_size_m": 0.6,
+          "tag_layer": "PLAN-TAG", "dimension_layer": "PLAN-COTA", "junction_layer": "PLAN-NODO", "wall_layer": "ARQ-MUROS", "support_layer": "MEC-SOPORTE", "room_layer": "ARQ-LOCALES", "default_units": "m"},
+  "style": {"line_width_mm": 0.25, "font_size_mm": 2.0, "colors": {"line": "#000000", "highlight": "#d62728"}}
+}

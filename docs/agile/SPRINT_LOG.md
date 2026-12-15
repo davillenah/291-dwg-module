@@ -37,3 +37,7 @@ inverter, the board, the equipotential bonding conductor and the electrode hangi
 arrangement, the residual-current device, the bonding section and the largest earth resistance of the photovoltaic
 design. The example import was exported again from the photovoltaic example (only the five earthing values changed).
 Checked on the rendered sheet. Tests: `test_pv_earthing` (5).
+
+## 2026-12-15: legacy reference of EPC-291
+The old plan, architecture recognition and photovoltaic drawing code is kept in `docs/legacy-reference/` so that
+CHG-019, CHG-022 and CHG-024 no longer need the private archive. It is reference only: not imported, not tested.

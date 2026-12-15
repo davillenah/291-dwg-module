@@ -1,0 +1,165 @@
+{
+  "id": "sanitaria_cloacas",
+  "nombre": {
+    "es": "Cloacas",
+    "en": "Sewer"
+  },
+  "disciplina_proyecto": "civil",
+  "tramos": [
+    {
+      "id": "CC",
+      "etiqueta": {
+        "es": "Cañería cloacal",
+        "en": "Sewer pipe"
+      },
+      "prefijo_tag": "CC",
+      "atributos": [
+        "diametro_mm",
+        "material"
+      ],
+      "simbolo_2d": "linea_simple",
+      "capa_dxf": "SAN-CLOACA",
+      "geom": {
+        "z_m": -0.6,
+        "ancho_m": 0.11,
+        "alto_m": 0.11
+      },
+      "seccion": "round"
+    },
+    {
+      "id": "CV",
+      "etiqueta": {
+        "es": "Cañería de ventilación",
+        "en": "Vent pipe"
+      },
+      "prefijo_tag": "CV",
+      "atributos": [
+        "diametro_mm",
+        "material"
+      ],
+      "simbolo_2d": "linea_simple",
+      "capa_dxf": "SAN-VENTILACION",
+      "geom": {
+        "z_m": 2.6,
+        "ancho_m": 0.06,
+        "alto_m": 0.06
+      },
+      "seccion": "round"
+    }
+  ],
+  "nodos": [
+    {
+      "id": "CI",
+      "etiqueta": {
+        "es": "Cámara de inspección",
+        "en": "Inspection chamber"
+      },
+      "prefijo_tag": "CI",
+      "atributos": [
+        "dimensiones"
+      ],
+      "simbolo_2d": "camara",
+      "capa_dxf": "SAN-CAMARA",
+      "geom": {
+        "z_m": -0.5,
+        "ancho_m": 0.6,
+        "alto_m": 1.0
+      }
+    },
+    {
+      "id": "BR",
+      "etiqueta": {
+        "es": "Boca de registro",
+        "en": "Manhole"
+      },
+      "prefijo_tag": "BR",
+      "atributos": [
+        "dimensiones"
+      ],
+      "simbolo_2d": "boca_registro",
+      "capa_dxf": "SAN-BOCA",
+      "geom": {
+        "z_m": -0.75,
+        "ancho_m": 1.0,
+        "alto_m": 1.5
+      }
+    },
+    {
+      "id": "MC",
+      "etiqueta": {
+        "es": "Montante cloacal",
+        "en": "Soil stack"
+      },
+      "prefijo_tag": "MC",
+      "atributos": [
+        "diametro_mm",
+        "material"
+      ],
+      "simbolo_2d": "caja_pase",
+      "capa_dxf": "SAN-CLOACA",
+      "geom": {
+        "z_m": 0.0,
+        "ancho_m": 0.11,
+        "alto_m": 0.11,
+        "altura_m": 3.0
+      },
+      "vertical": true,
+      "seccion": "round"
+    },
+    {
+      "id": "PP",
+      "etiqueta": {
+        "es": "Pileta de patio",
+        "en": "Floor drain"
+      },
+      "prefijo_tag": "PP",
+      "atributos": [
+        "tipo"
+      ],
+      "simbolo_2d": "boca_registro",
+      "capa_dxf": "SAN-BOCA",
+      "geom": {
+        "z_m": -0.2,
+        "ancho_m": 0.2,
+        "alto_m": 0.2
+      }
+    },
+    {
+      "id": "PZ",
+      "etiqueta": {
+        "es": "Pozo de bombeo",
+        "en": "Sump pit"
+      },
+      "prefijo_tag": "PZ",
+      "atributos": [
+        "dimensiones",
+        "potencia_w"
+      ],
+      "simbolo_2d": "camara",
+      "capa_dxf": "SAN-CAMARA",
+      "geom": {
+        "z_m": -1.0,
+        "ancho_m": 1.2,
+        "alto_m": 2.0
+      }
+    }
+  ],
+  "calculos": [
+    "longitud",
+    "cantidad",
+    "pendiente"
+  ],
+  "normas": [
+    "pendiente_minima"
+  ],
+  "atajos_teclado": {
+    "c": "CI",
+    "b": "BR",
+    "n": "CC",
+    "v": "CV",
+    "m": "MC",
+    "p": "PP"
+  },
+  "unidades_salida": "m",
+  "subdisciplinas": []
+}

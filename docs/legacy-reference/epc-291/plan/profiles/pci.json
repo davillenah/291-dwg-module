@@ -1,0 +1,365 @@
+{
+  "id": "pci",
+  "nombre": {
+    "es": "Protección contra incendios",
+    "en": "Fire protection"
+  },
+  "subdisciplinas": [
+    {
+      "id": "rociadores",
+      "nombre": {
+        "es": "Rociadores",
+        "en": "Sprinklers"
+      },
+      "tipos": [
+        "TA",
+        "RO"
+      ]
+    },
+    {
+      "id": "deteccion",
+      "nombre": {
+        "es": "Detección y alarma",
+        "en": "Detection and alarm"
+      },
+      "tipos": [
+        "DH",
+        "PM",
+        "SI",
+        "CF"
+      ]
+    },
+    {
+      "id": "extincion",
+      "nombre": {
+        "es": "Hidrantes y extintores",
+        "en": "Hydrants and extinguishers"
+      },
+      "tipos": [
+        "HI",
+        "EX",
+        "TA"
+      ]
+    },
+    {
+      "id": "abastecimiento",
+      "nombre": {
+        "es": "Abastecimiento y montantes",
+        "en": "Water supply and risers"
+      },
+      "tipos": [
+        "TA",
+        "MI",
+        "BI",
+        "TR",
+        "EC",
+        "VI",
+        "BS"
+      ]
+    }
+  ],
+  "disciplina_proyecto": "fire",
+  "tramos": [
+    {
+      "id": "TA",
+      "etiqueta": {
+        "es": "Cañería de agua contra incendio",
+        "en": "Fire water pipe"
+      },
+      "prefijo_tag": "TA",
+      "atributos": [
+        "diametro_mm",
+        "material"
+      ],
+      "simbolo_2d": "linea_simple",
+      "capa_dxf": "PCI-TUBERIA",
+      "geom": {
+        "z_m": 2.8,
+        "ancho_m": 0.06,
+        "alto_m": 0.06
+      },
+      "seccion": "round"
+    },
+    {
+      "id": "CF",
+      "etiqueta": {
+        "es": "Cableado de detección",
+        "en": "Detection wiring"
+      },
+      "prefijo_tag": "CF",
+      "atributos": [
+        "tipo"
+      ],
+      "simbolo_2d": "linea_simple",
+      "capa_dxf": "PCI-DETECTOR",
+      "geom": {
+        "z_m": 2.8,
+        "ancho_m": 0.02,
+        "alto_m": 0.02
+      },
+      "seccion": "round"
+    }
+  ],
+  "nodos": [
+    {
+      "id": "RO",
+      "etiqueta": {
+        "es": "Rociador",
+        "en": "Sprinkler"
+      },
+      "prefijo_tag": "RO",
+      "atributos": [
+        "tipo"
+      ],
+      "simbolo_2d": "rociador",
+      "capa_dxf": "PCI-ROCIADOR",
+      "geom": {
+        "z_m": 2.8,
+        "ancho_m": 0.15,
+        "alto_m": 0.15
+      }
+    },
+    {
+      "id": "DH",
+      "etiqueta": {
+        "es": "Detector de humo",
+        "en": "Smoke detector"
+      },
+      "prefijo_tag": "DH",
+      "atributos": [
+        "tipo"
+      ],
+      "simbolo_2d": "detector",
+      "capa_dxf": "PCI-DETECTOR",
+      "geom": {
+        "z_m": 2.8,
+        "ancho_m": 0.15,
+        "alto_m": 0.15
+      },
+      "seccion": "round"
+    },
+    {
+      "id": "HI",
+      "etiqueta": {
+        "es": "Boca de incendio / hidrante",
+        "en": "Hydrant cabinet"
+      },
+      "prefijo_tag": "HI",
+      "atributos": [
+        "dimensiones"
+      ],
+      "simbolo_2d": "caja_pase",
+      "capa_dxf": "PCI-HIDRANTE",
+      "geom": {
+        "z_m": 0.0,
+        "ancho_m": 0.6,
+        "alto_m": 0.25
+      }
+    },
+    {
+      "id": "EX",
+      "etiqueta": {
+        "es": "Extintor",
+        "en": "Extinguisher"
+      },
+      "prefijo_tag": "EX",
+      "atributos": [
+        "tipo"
+      ],
+      "simbolo_2d": "extintor",
+      "capa_dxf": "PCI-EXTINTOR",
+      "geom": {
+        "z_m": 0.0,
+        "ancho_m": 0.25,
+        "alto_m": 0.25
+      }
+    },
+    {
+      "id": "PM",
+      "etiqueta": {
+        "es": "Pulsador manual",
+        "en": "Manual pull station"
+      },
+      "prefijo_tag": "PM",
+      "atributos": [
+        "tipo"
+      ],
+      "simbolo_2d": "pulsador",
+      "capa_dxf": "PCI-PULSADOR",
+      "geom": {
+        "z_m": 1.4,
+        "ancho_m": 0.12,
+        "alto_m": 0.12
+      }
+    },
+    {
+      "id": "SI",
+      "etiqueta": {
+        "es": "Sirena",
+        "en": "Siren"
+      },
+      "prefijo_tag": "SI",
+      "atributos": [
+        "tipo"
+      ],
+      "simbolo_2d": "sirena",
+      "capa_dxf": "PCI-PULSADOR",
+      "geom": {
+        "z_m": 2.4,
+        "ancho_m": 0.2,
+        "alto_m": 0.2
+      }
+    },
+    {
+      "id": "MI",
+      "etiqueta": {
+        "es": "Montante de incendio",
+        "en": "Fire riser"
+      },
+      "prefijo_tag": "MI",
+      "atributos": [
+        "diametro_mm",
+        "material"
+      ],
+      "simbolo_2d": "caja_pase",
+      "capa_dxf": "PCI-TUBERIA",
+      "geom": {
+        "z_m": 0.0,
+        "ancho_m": 0.1,
+        "alto_m": 0.1,
+        "altura_m": 3.0
+      },
+      "vertical": true,
+      "seccion": "round"
+    },
+    {
+      "id": "BI",
+      "etiqueta": {
+        "es": "Bomba de incendio",
+        "en": "Fire pump"
+      },
+      "prefijo_tag": "BI",
+      "atributos": [
+        "potencia_w",
+        "caudal",
+        "tipo"
+      ],
+      "simbolo_2d": "motor",
+      "capa_dxf": "PCI-EQUIPO",
+      "geom": {
+        "z_m": 0.5,
+        "ancho_m": 1.0,
+        "alto_m": 1.0
+      }
+    },
+    {
+      "id": "TR",
+      "etiqueta": {
+        "es": "Tanque de reserva de incendio",
+        "en": "Fire water tank"
+      },
+      "prefijo_tag": "TR",
+      "atributos": [
+        "capacidad_l"
+      ],
+      "simbolo_2d": "equipo_mec",
+      "capa_dxf": "PCI-EQUIPO",
+      "geom": {
+        "z_m": 1.5,
+        "ancho_m": 3.0,
+        "alto_m": 3.0
+      }
+    },
+    {
+      "id": "EC",
+      "etiqueta": {
+        "es": "Estación de control y alarma",
+        "en": "Alarm check valve station"
+      },
+      "prefijo_tag": "EC",
+      "atributos": [
+        "diametro_mm",
+        "tipo"
+      ],
+      "simbolo_2d": "instrumento",
+      "capa_dxf": "PCI-VALVULA",
+      "geom": {
+        "z_m": 1.2,
+        "ancho_m": 0.4,
+        "alto_m": 0.6
+      }
+    },
+    {
+      "id": "VI",
+      "etiqueta": {
+        "es": "Válvula de incendio",
+        "en": "Fire valve"
+      },
+      "prefijo_tag": "VI",
+      "atributos": [
+        "diametro_mm",
+        "tipo"
+      ],
+      "simbolo_2d": "instrumento",
+      "capa_dxf": "PCI-VALVULA",
+      "geom": {
+        "z_m": 1.2,
+        "ancho_m": 0.15,
+        "alto_m": 0.15
+      }
+    },
+    {
+      "id": "CI",
+      "etiqueta": {
+        "es": "Central de incendio",
+        "en": "Fire alarm panel"
+      },
+      "prefijo_tag": "CI",
+      "atributos": [
+        "tipo"
+      ],
+      "simbolo_2d": "tablero",
+      "capa_dxf": "PCI-CENTRAL",
+      "geom": {
+        "z_m": 1.5,
+        "ancho_m": 0.5,
+        "alto_m": 0.7
+      }
+    },
+    {
+      "id": "BS",
+      "etiqueta": {
+        "es": "Boca de impulsión",
+        "en": "Fire department connection"
+      },
+      "prefijo_tag": "BS",
+      "atributos": [
+        "diametro_mm"
+      ],
+      "simbolo_2d": "caja_pase",
+      "capa_dxf": "PCI-HIDRANTE",
+      "geom": {
+        "z_m": 0.6,
+        "ancho_m": 0.4,
+        "alto_m": 0.4
+      }
+    }
+  ],
+  "calculos": [
+    "longitud",
+    "cantidad"
+  ],
+  "normas": [],
+  "atajos_teclado": {
+    "t": "TA",
+    "r": "RO",
+    "d": "DH",
+    "h": "HI",
+    "e": "EX",
+    "m": "MI",
+    "b": "BI",
+    "v": "VI",
+    "c": "CI"
+  },
+  "unidades_salida": "m"
+}
