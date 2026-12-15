@@ -78,12 +78,12 @@ class ExampleSheetsTest(unittest.TestCase):
             names = sorted(p.name for p in (pipeline.build / "multi-line-diagram" / "assets").iterdir())
             self.assertEqual(names, ["DWG-MLD-TG-01.dxf", "DWG-MLD-TG-01.svg", "DWG-MLD-TS1-01.dxf", "DWG-MLD-TS1-01.svg"])
 
-    def test_list_and_transmittal_include_both_diagram_kinds(self):
+    def test_list_and_transmittal_include_both_diagram_kinds_and_the_plan(self):
         with tempfile.TemporaryDirectory() as temp:
             pipeline = Pipeline(Project.load(copy_example("office-building", temp)), Registry.discover(), draw_figures=False)
             reports = {r.module_id: {o.name: o.value for o in r.envelope.outputs} for r in pipeline.run()}
-            self.assertEqual(len(reports["sheet-list"]["sheets.list"]), 4)
-            self.assertEqual(len(reports["transmittal"]["transmittal.document"]["files"]), 8)
+            self.assertEqual(len(reports["sheet-list"]["sheets.list"]), 5)  # 2 single-line, 2 multi-line and the floor plan
+            self.assertEqual(len(reports["transmittal"]["transmittal.document"]["files"]), 10)
 
 
 if __name__ == "__main__":

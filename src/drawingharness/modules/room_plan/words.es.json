@@ -18,5 +18,14 @@
   "no_sources": "Ningún diseño entregó luminarias ni tomacorrientes: el plano no tiene contenido."
  },
  "no_matters": "Sin asuntos abiertos.",
- "figure_title": "Planta de iluminación y tomacorrientes"
+ "figure_title": "Planta de iluminación y tomacorrientes",
+ "title": "Planta eléctrica",
+ "revision": "Rev.",
+ "scale": "1:{denominator}",
+ "sheet_text": "La planta se emite además en la lámina {code}, formato {format}, a escala {scale}, con el rótulo del proyecto.",
+ "no_sheet": "La planta no se emite en lámina: el proyecto no declara la diagramación de la lámina.",
+ "sheet_issues": {
+  "basis": "El proyecto pide la planta en lámina, pero la base de diseño del dibujo no entregó el formato, la escala o el rótulo.",
+  "fit": "La planta ocupa {width} × {height} mm a escala {scale} y la zona libre de la lámina {format} es de {zone_width} × {zone_height} mm: cambiar el formato o la escala."
+ }
 }

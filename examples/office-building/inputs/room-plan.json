@@ -35,5 +35,9 @@
    "origin_x_m": 10,
    "origin_y_m": -4
   }
- ]
+ ],
+ "sheet": {
+  "margin_mm": 10,
+  "curve_segments": 24
+ }
 }

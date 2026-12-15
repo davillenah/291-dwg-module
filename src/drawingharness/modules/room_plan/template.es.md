@@ -16,7 +16,7 @@ Cada local se ubica en la planta en el origen que declara el proyecto o, si no l
 
 # Resultados
 
-El plano @@DRAWING@@ reúne @@LUMINAIRES@@ luminarias y @@SOCKETS@@ tomacorrientes, en escala real y en milímetros.
+El plano @@DRAWING@@ reúne @@LUMINAIRES@@ luminarias y @@SOCKETS@@ tomacorrientes, en escala real y en milímetros. @@SHEET@@
 
 ![](./assets/room_plan.png){ width=95% }
 

@@ -17,7 +17,7 @@ class SheetListModule(Module):
         return parameters.parse(raw)
 
     def compute(self, p, requirements):
-        return domain.sheet_rows([*requirements["diagram.sheets"], *requirements.get("multiline.sheets", [])], requirements["drawing.title_block"], p.first_number)
+        return domain.sheet_rows([*requirements["diagram.sheets"], *requirements.get("multiline.sheets", []), *requirements.get("plan.sheets", [])], requirements["drawing.title_block"], p.first_number)
 
     def outputs(self, p, rows):
         return [Output("sheets.list", rows, "-", "calculated")]

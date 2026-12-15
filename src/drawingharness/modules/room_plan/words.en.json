@@ -18,5 +18,14 @@
   "no_sources": "No design handed over luminaires or socket outlets: the plan has no content."
  },
  "no_matters": "No open matters.",
- "figure_title": "Lighting and socket outlet plan"
+ "figure_title": "Lighting and socket outlet plan",
+ "title": "Electrical plan",
+ "revision": "Rev.",
+ "scale": "1:{denominator}",
+ "sheet_text": "The plan is also issued on sheet {code}, format {format}, at scale {scale}, with the project title block.",
+ "no_sheet": "The plan is not issued on a sheet: the project does not declare the sheet layout.",
+ "sheet_issues": {
+  "basis": "The project asks for the plan on a sheet, but the drawing design basis did not hand over the format, the scale or the title block.",
+  "fit": "The plan takes {width} × {height} mm at scale {scale} and the free zone of sheet {format} is {zone_width} × {zone_height} mm: change the format or the scale."
+ }
 }

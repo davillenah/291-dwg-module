@@ -17,7 +17,8 @@ class TransmittalModule(Module):
         return parameters.parse(raw)
 
     def compute(self, p, requirements):
-        return dict(files=domain.file_rows(requirements["sheets.list"], [*requirements["diagram.sheets"], *requirements.get("multiline.sheets", [])]), title_block=requirements["drawing.title_block"])
+        return dict(files=domain.file_rows(requirements["sheets.list"], [*requirements["diagram.sheets"], *requirements.get("multiline.sheets", []),
+                                                  *requirements.get("plan.sheets", [])]), title_block=requirements["drawing.title_block"])
 
     def outputs(self, p, r):
         document = dict(number=p.number, recipient=p.recipient, purpose=p.purpose, issue_date=r["title_block"]["issue_date"], files=r["files"])

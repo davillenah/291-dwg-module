@@ -6,10 +6,24 @@
   "entry_point": "drawingharness.modules.sheet_list.module:SheetListModule",
   "template": "template.es.md",
   "delivery": {
-    "es": ["90_Listado_de_Planos", "DWG-MC-90_Listado_de_Planos"],
-    "en": ["90_Drawing_List", "DWG-MC-90_Drawing_List"]
+    "es": [
+      "90_Listado_de_Planos",
+      "DWG-MC-90_Listado_de_Planos"
+    ],
+    "en": [
+      "90_Drawing_List",
+      "DWG-MC-90_Drawing_List"
+    ]
   },
-  "requires": ["drawing.title_block", "diagram.sheets"],
-  "optional": ["multiline.sheets"],
-  "publishes": ["sheets.list"]
+  "requires": [
+    "drawing.title_block",
+    "diagram.sheets"
+  ],
+  "optional": [
+    "multiline.sheets",
+    "plan.sheets"
+  ],
+  "publishes": [
+    "sheets.list"
+  ]
 }

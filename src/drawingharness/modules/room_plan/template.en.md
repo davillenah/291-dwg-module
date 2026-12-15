@@ -16,7 +16,7 @@ Each room sits on the plan at the origin the project declares or, when it declar
 
 # Results
 
-The drawing @@DRAWING@@ holds @@LUMINAIRES@@ luminaires and @@SOCKETS@@ socket outlets, at real size and in millimetres.
+The drawing @@DRAWING@@ holds @@LUMINAIRES@@ luminaires and @@SOCKETS@@ socket outlets, at real size and in millimetres. @@SHEET@@
 
 ![](./assets/room_plan.png){ width=95% }
 

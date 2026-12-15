@@ -15,6 +15,13 @@ class Room:
 
 
 @dataclass(frozen=True)
+class SheetLayout:
+    """How the plan is put on an IRAM sheet; the format, scale and title block come from the design basis."""
+    margin_mm: float
+    curve_segments: int  # straight lines a symbol circle is drawn with
+
+
+@dataclass(frozen=True)
 class Parameters:
     drawing_code: str
     symbol_size_m: float
@@ -22,6 +29,7 @@ class Parameters:
     gap_m: float
     size_tolerance_m: float
     rooms: tuple
+    sheet: object = None  # SheetLayout, or None: the plan is drawn at real size only
 
 
 def _room(reader):
@@ -45,4 +53,11 @@ def parse(raw):
         raise ParameterError("room-plan.rooms: a room appears twice")
     return Parameters(reader.text("drawing_code"), reader.number("symbol_size_m", minimum=0.01),
                       reader.number("text_height_m", minimum=0.01), reader.number("gap_m", minimum=0),
-                      reader.number("size_tolerance_m", minimum=0), rooms)
+                      reader.number("size_tolerance_m", minimum=0), rooms, _sheet(reader))
+
+
+def _sheet(reader):
+    if reader.raw("sheet", None) is None:
+        return None
+    sheet = ParameterReader(reader.raw("sheet"), "room-plan.sheet")
+    return SheetLayout(sheet.number("margin_mm", minimum=0), sheet.integer("curve_segments", minimum=8))

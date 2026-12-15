@@ -10,6 +10,6 @@
     "en": ["99_Transmittal", "DWG-MC-99_Transmittal"]
   },
   "requires": ["sheets.list", "diagram.sheets", "drawing.title_block"],
-  "optional": ["multiline.sheets"],
+  "optional": ["multiline.sheets", "plan.sheets"],
   "publishes": ["transmittal.document"]
 }

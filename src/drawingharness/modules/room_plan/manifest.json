@@ -6,10 +6,28 @@
   "entry_point": "drawingharness.modules.room_plan.module:RoomPlanModule",
   "template": "template.es.md",
   "delivery": {
-    "es": ["03_Planta", "DWG-PL-01_Planta_de_Iluminacion_y_Tomacorrientes"],
-    "en": ["03_Floor_Plan", "DWG-PL-01_Lighting_and_Socket_Outlet_Plan"]
+    "es": [
+      "03_Planta",
+      "DWG-PL-01_Planta_de_Iluminacion_y_Tomacorrientes"
+    ],
+    "en": [
+      "03_Floor_Plan",
+      "DWG-PL-01_Lighting_and_Socket_Outlet_Plan"
+    ]
   },
   "requires": [],
-  "optional": ["interior.rooms", "sockets.positions"],
-  "publishes": ["plan.rooms"]
+  "optional": [
+    "interior.rooms",
+    "sockets.positions",
+    "drawing.sheet_format",
+    "drawing.scale_denominator",
+    "drawing.title_block",
+    "drawing.free_zone",
+    "drawing.identity",
+    "drawing.modifications_list"
+  ],
+  "publishes": [
+    "plan.rooms",
+    "plan.sheets"
+  ]
 }

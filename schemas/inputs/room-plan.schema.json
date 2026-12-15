@@ -39,6 +39,22 @@
     ]
    }
   },
+  "sheet": {
+   "type": "object",
+   "properties": {
+    "curve_segments": {
+     "type": "number"
+    },
+    "margin_mm": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "curve_segments",
+    "margin_mm"
+   ],
+   "additionalProperties": false
+  },
   "size_tolerance_m": {
    "type": "number"
   },
@@ -53,6 +69,7 @@
   "drawing_code",
   "gap_m",
   "rooms",
+  "sheet",
   "size_tolerance_m",
   "symbol_size_m",
   "text_height_m"
