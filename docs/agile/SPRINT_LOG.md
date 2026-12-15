@@ -23,3 +23,10 @@ The photovoltaic harness hands its design over and this harness now draws it: th
 
 ## 2026-12-14: architecture recognition (CHG-023)
 Port of the DXF reader and the wall recognizer of EPC-291 as `architecture-recognition`. In the office example it finds eight stretches of 0.20 m wall, a door, a window and an opening, and leaves the dimension line out. Open: CHG-024.
+
+## 2026-12-14: plan sheet, rooms and clashes (CHG-017, CHG-024, CHG-019)
+The floor plan is also laid on the IRAM sheet of the design basis at its scale, with the title block, and enters the
+sheet list and the transmittal (CHG-017 done). The recognition closes corners and T joins and finds the rooms the walls
+close, with their area and the name written inside them (CHG-024, second slice). Clash detection between disciplines
+ported as `clash-detection` with project-declared separations (CHG-019, third slice). A commit was pushed with a test
+failing (the example gained a `rooms` section the test inherited) and fixed in the next one. Tests: 200 OK.
