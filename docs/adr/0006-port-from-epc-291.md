@@ -10,7 +10,7 @@ project data are never copied. Norm values keep the status `pending review` unti
 ## Origins
 | Module | Source in EPC-291 (`harness/src/engines/` unless stated) | Ported |
 |---|---|---|
-| symbols | `cad/draw/.../symbols` (SVG library and catalogues; the DXF blocks, the Excel catalogue, previews and PNGs are not copied) | 2026-12-08, `shared/symbols` |
+| symbols | `cad/draw/.../symbols` (SVG library and catalogues; the DXF blocks, the Excel catalogue, previews and PNGs are not copied); the architecture repertoire learnt by `epc_arch` (`samples/ARCH`) | 2026-12-08, `shared/symbols`; 2026-12-14, the 25 architecture plan symbols as `plan-arch-symbol` (domain `architecture`, view `plan`), renamed in English, ellipses and arcs redrawn as curves the DXF converter reads (CHG-026). The electrical libraries of the private archive are the same versions (2.3.0 and 2.4.0) under older names: nothing to add |
 | layers, text style, disciplines | `config/dxf/layers.json`, `config/dxf/text.json`, `cad/draw/.../core/data/disciplines.json` | 2026-12-08, `shared/styles` |
 | IRAM sheet values | `cad/draw/.../norm_register/iram_sheet.json` | 2026-12-08, `knowledge/standards/iram-sheet` |
 | title block | `cad/draw/.../titleblock` (standard IRAM sheet, rewritten in English with short functions) | 2026-12-08, `shared/titleblock` |

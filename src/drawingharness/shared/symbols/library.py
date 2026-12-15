@@ -33,7 +33,7 @@ class SymbolRecord:
 
 
 def _record(folder, header, row):
-    domain = f"electrical-{header['category'].lower()}"
+    domain = header.get("domain", f"electrical-{header['category'].lower()}")
     view = row.get("diagram_type", header["diagram_type"]).lower()
     size = row["size"]
     return SymbolRecord(f"{domain}.{row['id']}", row["id"], domain, view, dict(row["title"]),

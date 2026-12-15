@@ -1,0 +1,411 @@
+{
+ "library": "PLAN_ARCH",
+ "category": "ARCH",
+ "domain": "architecture",
+ "diagram_type": "PLAN",
+ "version": "1.0.0",
+ "units": "mm (drawings in cm: 1 drawing unit = 10 mm)",
+ "status": "unverified: sizes are typical furniture, not a standard",
+ "symbols": [
+  {
+   "id": "arch_single_bed",
+   "file": "291_A_PLAN_single_bed.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bedroom",
+   "size": {
+    "w": 900,
+    "h": 2000
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Single bed 0.90 x 2.00 m, head at the top",
+    "es": "Cama individual 0,90 x 2,00 m, cabecera arriba"
+   }
+  },
+  {
+   "id": "arch_double_bed",
+   "file": "291_A_PLAN_double_bed.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bedroom",
+   "size": {
+    "w": 1600,
+    "h": 2000
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Double bed 1.60 x 2.00 m with two pillows",
+    "es": "Cama matrimonial 1,60 x 2,00 m con dos almohadas"
+   }
+  },
+  {
+   "id": "arch_king_bed",
+   "file": "291_A_PLAN_king_bed.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bedroom",
+   "size": {
+    "w": 2000,
+    "h": 2000
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "King bed 2.00 x 2.00 m",
+    "es": "Cama king 2,00 x 2,00 m"
+   }
+  },
+  {
+   "id": "arch_wardrobe",
+   "file": "291_A_PLAN_wardrobe.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bedroom",
+   "size": {
+    "w": 1800,
+    "h": 600
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Built-in wardrobe 1.80 x 0.60 m with three doors",
+    "es": "Placard / ropero de 1,80 x 0,60 m con tres puertas"
+   }
+  },
+  {
+   "id": "arch_desk",
+   "file": "291_A_PLAN_desk.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bedroom",
+   "size": {
+    "w": 1200,
+    "h": 1110
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Desk 1.20 x 0.60 m with drawers and chair",
+    "es": "Escritorio de 1,20 x 0,60 m con cajonera y silla"
+   }
+  },
+  {
+   "id": "arch_sofa_3_seat",
+   "file": "291_A_PLAN_sofa_3_seat.svg",
+   "origin": "ported learnt repertoire",
+   "group": "living",
+   "size": {
+    "w": 2000,
+    "h": 900
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Three-seat sofa 2.00 x 0.90 m",
+    "es": "Sofá de tres cuerpos 2,00 x 0,90 m"
+   }
+  },
+  {
+   "id": "arch_sofa_2_seat",
+   "file": "291_A_PLAN_sofa_2_seat.svg",
+   "origin": "ported learnt repertoire",
+   "group": "living",
+   "size": {
+    "w": 1500,
+    "h": 900
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Two-seat sofa 1.50 x 0.90 m",
+    "es": "Sofá de dos cuerpos 1,50 x 0,90 m"
+   }
+  },
+  {
+   "id": "arch_armchair",
+   "file": "291_A_PLAN_armchair.svg",
+   "origin": "ported learnt repertoire",
+   "group": "living",
+   "size": {
+    "w": 900,
+    "h": 900
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Armchair 0.90 x 0.90 m",
+    "es": "Sillón individual 0,90 x 0,90 m"
+   }
+  },
+  {
+   "id": "arch_tv_unit",
+   "file": "291_A_PLAN_tv_unit.svg",
+   "origin": "ported learnt repertoire",
+   "group": "living",
+   "size": {
+    "w": 1600,
+    "h": 400
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "TV unit 1.60 x 0.40 m",
+    "es": "Mueble de TV de 1,60 x 0,40 m"
+   }
+  },
+  {
+   "id": "arch_dining_table_6",
+   "file": "291_A_PLAN_dining_table_6.svg",
+   "origin": "ported learnt repertoire",
+   "group": "dining",
+   "size": {
+    "w": 2600,
+    "h": 1900
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Rectangular table 1.60 x 0.90 m with six chairs",
+    "es": "Mesa rectangular 1,60 x 0,90 m con seis sillas"
+   }
+  },
+  {
+   "id": "arch_dining_table_4",
+   "file": "291_A_PLAN_dining_table_4.svg",
+   "origin": "ported learnt repertoire",
+   "group": "dining",
+   "size": {
+    "w": 2200,
+    "h": 1900
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Rectangular table 1.20 x 0.90 m with four chairs",
+    "es": "Mesa rectangular 1,20 x 0,90 m con cuatro sillas"
+   }
+  },
+  {
+   "id": "arch_round_table_4",
+   "file": "291_A_PLAN_round_table_4.svg",
+   "origin": "ported learnt repertoire",
+   "group": "dining",
+   "size": {
+    "w": 2000,
+    "h": 2000
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Round table of 0.90 m with four chairs",
+    "es": "Mesa redonda de 0,90 m con cuatro sillas"
+   }
+  },
+  {
+   "id": "arch_chair",
+   "file": "291_A_PLAN_chair.svg",
+   "origin": "ported learnt repertoire",
+   "group": "dining",
+   "size": {
+    "w": 450,
+    "h": 530
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dining chair 0.45 m",
+    "es": "Silla de comedor 0,45 m"
+   }
+  },
+  {
+   "id": "arch_toilet",
+   "file": "291_A_PLAN_toilet.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bathroom",
+   "size": {
+    "w": 500,
+    "h": 700
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Toilet with cistern, 0.50 x 0.70 m",
+    "es": "Inodoro con depósito, 0,50 x 0,70 m"
+   }
+  },
+  {
+   "id": "arch_washbasin",
+   "file": "291_A_PLAN_washbasin.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bathroom",
+   "size": {
+    "w": 600,
+    "h": 450
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Washbasin 0.60 x 0.45 m",
+    "es": "Lavabo de 0,60 x 0,45 m"
+   }
+  },
+  {
+   "id": "arch_bathtub",
+   "file": "291_A_PLAN_bathtub.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bathroom",
+   "size": {
+    "w": 1700,
+    "h": 700
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Bathtub 1.70 x 0.70 m",
+    "es": "Bañera de 1,70 x 0,70 m"
+   }
+  },
+  {
+   "id": "arch_shower",
+   "file": "291_A_PLAN_shower.svg",
+   "origin": "ported learnt repertoire",
+   "group": "bathroom",
+   "size": {
+    "w": 900,
+    "h": 900
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Shower tray 0.90 x 0.90 m",
+    "es": "Receptáculo de ducha de 0,90 x 0,90 m"
+   }
+  },
+  {
+   "id": "arch_cooker_4_burner",
+   "file": "291_A_PLAN_cooker_4_burner.svg",
+   "origin": "ported learnt repertoire",
+   "group": "kitchen",
+   "size": {
+    "w": 600,
+    "h": 600
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Four-burner cooker 0.60 x 0.60 m",
+    "es": "Cocina de cuatro hornallas, 0,60 x 0,60 m"
+   }
+  },
+  {
+   "id": "arch_fridge",
+   "file": "291_A_PLAN_fridge.svg",
+   "origin": "ported learnt repertoire",
+   "group": "kitchen",
+   "size": {
+    "w": 700,
+    "h": 700
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fridge 0.70 x 0.70 m",
+    "es": "Heladera de 0,70 x 0,70 m"
+   }
+  },
+  {
+   "id": "arch_worktop_sink",
+   "file": "291_A_PLAN_worktop_sink.svg",
+   "origin": "ported learnt repertoire",
+   "group": "kitchen",
+   "size": {
+    "w": 1500,
+    "h": 600
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Worktop with double sink and drainer, 1.50 x 0.60 m",
+    "es": "Mesada con pileta doble y escurridor, 1,50 x 0,60 m"
+   }
+  },
+  {
+   "id": "arch_straight_stair",
+   "file": "291_A_PLAN_straight_stair.svg",
+   "origin": "ported learnt repertoire",
+   "group": "circulation",
+   "size": {
+    "w": 900,
+    "h": 2700
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Straight stair 0.90 m wide, 14 steps, with the up arrow",
+    "es": "Escalera recta de 0,90 m de ancho, 14 escalones, con flecha de subida"
+   }
+  },
+  {
+   "id": "arch_swing_door",
+   "file": "291_A_PLAN_swing_door.svg",
+   "origin": "ported learnt repertoire",
+   "group": "opening",
+   "size": {
+    "w": 900,
+    "h": 1000
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Swing door of 0.90 m with leaf and swing arc (what the recognition reads as a door)",
+    "es": "Puerta batiente de 0,90 m con arco de giro y hoja (lo que el motor reconoce como puerta)"
+   }
+  },
+  {
+   "id": "arch_window",
+   "file": "291_A_PLAN_window.svg",
+   "origin": "ported learnt repertoire",
+   "group": "opening",
+   "size": {
+    "w": 1200,
+    "h": 120
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Window of 1.20 m: two strokes between the faces of the wall",
+    "es": "Ventana de 1,20 m: dos trazos entre las caras del muro"
+   }
+  },
+  {
+   "id": "arch_tree",
+   "file": "291_A_PLAN_tree.svg",
+   "origin": "ported learnt repertoire",
+   "group": "exterior",
+   "size": {
+    "w": 2000,
+    "h": 2000
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Tree in plan, crown of 2.00 m",
+    "es": "Árbol en planta, copa de 2,00 m"
+   }
+  },
+  {
+   "id": "arch_car",
+   "file": "291_A_PLAN_car.svg",
+   "origin": "ported learnt repertoire",
+   "group": "exterior",
+   "size": {
+    "w": 1800,
+    "h": 4500
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Car in plan (garage), 1.80 x 4.50 m",
+    "es": "Auto en planta (garaje), 1,80 x 4,50 m"
+   }
+  }
+ ]
+}

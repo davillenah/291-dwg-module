@@ -14,13 +14,20 @@ class SymbolLibraryTest(unittest.TestCase):
         cls.library = default_library()
 
     def test_library_holds_every_ported_symbol(self):
-        self.assertEqual(len(self.library.records), 227)
-        self.assertEqual(len(set(self.library.ids())), 227)
+        self.assertEqual(len(self.library.records), 252)
+        self.assertEqual(len(set(self.library.ids())), 252)
+        self.assertEqual(len(self.library.ids(domain="architecture", view="plan")), 25)
 
     def test_domain_and_view_come_from_the_catalogue(self):
         self.assertEqual(self.library.resolve("lv_acb_basic").id, "electrical-lv.lv_acb_basic")
         self.assertEqual(self.library.resolve("lv_acb_basic").view, "sld")
         self.assertTrue(self.library.ids(domain="electrical-mv", view="sld"))
+
+    def test_a_catalogue_may_declare_its_domain(self):
+        record = self.library.resolve("arch_swing_door")
+        self.assertEqual((record.id, record.view), ("architecture.arch_swing_door", "plan"))
+        self.assertEqual(record.size_mm, (900, 1000))
+        self.assertEqual(self.library.svg_fragment("arch_swing_door").get("id"), "arch_swing_door")
 
     def test_every_symbol_has_its_drawing_and_a_valid_one(self):
         for record in self.library.records:
