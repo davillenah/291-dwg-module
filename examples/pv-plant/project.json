@@ -7,7 +7,8 @@
   "pv-single-line",
   "pv-ac-single-line",
   "pv-earthing",
-  "pv-string-plan"
+  "pv-string-plan",
+  "pv-structure"
  ],
  "publish": {},
  "synthetic_data": true,

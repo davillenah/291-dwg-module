@@ -1,0 +1,77 @@
+{
+ "text_height_mm": 150,
+ "general_plan": {
+  "drawing_code": "C-PL-01",
+  "post_spacing_m": 10,
+  "first_post_m": 0,
+  "inverter_label": "Inversores y tablero (ejemplo)",
+  "joint_gap_m": 0.05,
+  "levels": [
+   {
+    "name": "TERRENO",
+    "height_mm": 0
+   },
+   {
+    "name": "ENGANCHE DE TENSORES",
+    "height_mm": 2000
+   },
+   {
+    "name": "BASE DE ESTRUCTURA",
+    "height_mm": 4000
+   }
+  ]
+ },
+ "supports": {
+  "drawing_code": "C-PL-02",
+  "arm_length_mm": 2500,
+  "overhang_mm": 1000,
+  "chord_spacing_mm": 1400,
+  "chord_size_mm": 80,
+  "post_width_mm": 150,
+  "arm_spacing_mm": 2500,
+  "walkway_width_mm": 800,
+  "tray_width_mm": 300,
+  "free_height_mm": 850,
+  "span_mm": 10000,
+  "labels": {
+   "module": "Módulo",
+   "overhang": "voladizo {mm}",
+   "chords": "{mm} entre ejes de cordones",
+   "arm": "brazo {mm}",
+   "free": "≈ {mm} libre",
+   "walkway": "Pasarela {mm}",
+   "tray": "Bandeja {mm}",
+   "span": "{mm} entre postes",
+   "section_title": "CORTE TRANSVERSAL A-A",
+   "plan_title": "PLANTA DE APOYOS · TRAMO TÍPICO"
+  },
+  "notes": [
+   "Cotas en milímetros. Esquema de referencia, no apto para construcción.",
+   "Perfiles, uniones y refuerzos a confirmar con la verificación estructural."
+  ]
+ },
+ "ladder": {
+  "drawing_code": "C-PL-03",
+  "climb_mm": 4000,
+  "extension_mm": 1100,
+  "width_mm": 500,
+  "max_rung_spacing_mm": 300,
+  "cage_from_mm": 2500,
+  "cage_width_mm": 700,
+  "cage_depth_mm": 700,
+  "hoop_spacing_mm": 900,
+  "labels": {
+   "climb": "{mm}",
+   "extension": "{mm}",
+   "cage_from": "aros desde {mm}",
+   "landing": "Pasarela",
+   "front": "VISTA FRONTAL",
+   "side": "VISTA LATERAL",
+   "hoop": "PLANTA DEL ARO"
+  },
+  "notes": [
+   "Escalera fija con protección; valores de ejemplo, ficticios.",
+   "Perfiles, anclajes y fundación a confirmar con la verificación estructural."
+  ]
+ }
+}

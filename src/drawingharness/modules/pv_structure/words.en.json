@@ -1,0 +1,20 @@
+{
+  "general": {
+    "first": "Module {module}",
+    "last": "Module {module}",
+    "plan": "PLAN",
+    "elevation": "FRONT ELEVATION"
+  },
+  "sheet": "Sheet",
+  "code": "Code",
+  "facts": "Derived values",
+  "kind_general": "General plan",
+  "kind_supports": "Plan and section of the supports",
+  "kind_ladder": "Access ladder",
+  "facts_general": "{modules} modules, {joints} expansion joints ({joint_gaps_mm} mm), {posts} posts along {length_m} m",
+  "facts_supports": "{arms} arms in all, {arms_per_span} per typical span; module at {tilt_deg}°",
+  "facts_ladder": "{steps} equal steps of {rung_pitch_mm} mm; {hoops} hoops; total height {height_mm} mm",
+  "missing": "Not drawn, because the project does not declare their geometry: {sheets}.",
+  "no_matters": "Every sheet was drawn. The dimensions of the structure and the access are those the project declares; sections, joints and foundations are confirmed by the structural check.",
+  "figure": "Figure"
+}

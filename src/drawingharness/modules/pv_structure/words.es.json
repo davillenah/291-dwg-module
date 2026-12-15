@@ -1,0 +1,20 @@
+{
+  "general": {
+    "first": "Módulo {module}",
+    "last": "Módulo {module}",
+    "plan": "PLANTA",
+    "elevation": "ELEVACIÓN FRONTAL"
+  },
+  "sheet": "Lámina",
+  "code": "Código",
+  "facts": "Valores derivados",
+  "kind_general": "Planta general",
+  "kind_supports": "Planta y corte de apoyos",
+  "kind_ladder": "Escalera de acceso",
+  "facts_general": "{modules} módulos, {joints} juntas de dilatación ({joint_gaps_mm} mm), {posts} postes en {length_m} m",
+  "facts_supports": "{arms} brazos en total, {arms_per_span} por tramo típico; módulo a {tilt_deg}°",
+  "facts_ladder": "{steps} tramos iguales de {rung_pitch_mm} mm; {hoops} aros; altura total {height_mm} mm",
+  "missing": "No se dibujan, porque el proyecto no declara su geometría: {sheets}.",
+  "no_matters": "Todas las láminas se dibujaron. Las cotas de la estructura y del acceso son las que declara el proyecto; perfiles, uniones y fundaciones se confirman con la verificación estructural.",
+  "figure": "Figura"
+}

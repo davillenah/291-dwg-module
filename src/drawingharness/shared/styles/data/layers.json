@@ -1756,6 +1756,51 @@
     "en": "Symbols and lines of the single-line (PV plant)"
    },
    "ncs_match": "proposal"
+  },
+  "pv.structure": {
+   "name": "291-WP-STRC-N",
+   "color": 8,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Estructura existente y soportes (planta fotovoltaica)",
+    "en": "Existing structure and supports (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.access": {
+   "name": "291-WP-ACCS-N",
+   "color": 30,
+   "lineweight": 0.35,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Accesos: escaleras, pasarelas y protecciones (planta fotovoltaica)",
+    "en": "Access: ladders, walkways and guards (PV plant)"
+   },
+   "ncs_match": "proposal"
+  },
+  "pv.dim": {
+   "name": "291-WP-ANNO-DIMS",
+   "color": 251,
+   "lineweight": 0.18,
+   "linetype": "CONTINUOUS",
+   "on": true,
+   "frozen": false,
+   "locked": false,
+   "plot": true,
+   "description": {
+    "es": "Cotas y niveles (planta fotovoltaica)",
+    "en": "Dimensions and levels (PV plant)"
+   },
+   "ncs_match": "proposal"
   }
  }
 }

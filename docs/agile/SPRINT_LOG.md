@@ -41,3 +41,8 @@ Checked on the rendered sheet. Tests: `test_pv_earthing` (5).
 ## 2026-12-15: legacy reference of EPC-291
 The old plan, architecture recognition and photovoltaic drawing code is kept in `docs/legacy-reference/` so that
 CHG-019, CHG-022 and CHG-024 no longer need the private archive. It is reference only: not imported, not tested.
+
+## 2026-12-15: civil drawings of a PV generator on a structure
+New module `pv-structure` (CHG-022 closed): general plan with joints, posts and inverters and the elevation with its
+levels, plan and section of the supports, access ladder with its cage. Three new layers (structure, access, dimensions).
+Counts and spacings are derived, every dimension of the survey is declared. Checked against the reference job.

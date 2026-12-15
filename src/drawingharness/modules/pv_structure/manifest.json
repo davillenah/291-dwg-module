@@ -1,0 +1,16 @@
+{
+  "id": "pv-structure",
+  "version": "1.0.0",
+  "title": "Structure sheets of a PV installation on a structure (C-PL)",
+  "question": "How does the generator sit on its structure: where are the modules, joints, posts and inverters, how is each module carried and how is the structure reached?",
+  "entry_point": "drawingharness.modules.pv_structure.module:PvStructureModule",
+  "template": "template.es.md",
+  "covers": "A photovoltaic generator in rows on a new or existing structure with posts, arms and an access ladder; every dimension of the structure and the access is declared by the project.",
+  "delivery": {
+    "es": ["05_Fotovoltaica", "C-PL_Planos_Civiles"],
+    "en": ["05_Photovoltaic", "C-PL_Civil_Drawings"]
+  },
+  "requires": ["layout.placements", "structure.geometry", "array.tilt"],
+  "optional": ["dc.inverter_position", "pv_module.datasheet"],
+  "publishes": ["pv_structure.sheets"]
+}

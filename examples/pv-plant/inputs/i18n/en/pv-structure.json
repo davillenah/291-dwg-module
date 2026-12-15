@@ -1,0 +1,49 @@
+{
+ "general_plan": {
+  "inverter_label": "Inverters and board (example)",
+  "levels": [
+   {
+    "name": "GROUND"
+   },
+   {
+    "name": "GUY ANCHOR"
+   },
+   {
+    "name": "STRUCTURE BASE"
+   }
+  ]
+ },
+ "supports": {
+  "labels": {
+   "module": "Module",
+   "overhang": "overhang {mm}",
+   "chords": "{mm} between chord axes",
+   "arm": "arm {mm}",
+   "free": "≈ {mm} clear",
+   "walkway": "Walkway {mm}",
+   "tray": "Tray {mm}",
+   "span": "{mm} between posts",
+   "section_title": "CROSS-SECTION A-A",
+   "plan_title": "PLAN OF SUPPORTS · TYPICAL SPAN"
+  },
+  "notes": [
+   "Dimensions in millimetres. Reference scheme, not for construction.",
+   "Sections, joints and reinforcements to be confirmed by the structural check."
+  ]
+ },
+ "ladder": {
+  "labels": {
+   "climb": "{mm}",
+   "extension": "{mm}",
+   "cage_from": "hoops from {mm}",
+   "landing": "Walkway",
+   "front": "FRONT VIEW",
+   "side": "SIDE VIEW",
+   "hoop": "PLAN OF A HOOP"
+  },
+  "notes": [
+   "Fixed ladder with guard; example values, fictitious.",
+   "Sections, anchors and foundation to be confirmed by the structural check."
+  ]
+ }
+}
