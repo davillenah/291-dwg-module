@@ -4,6 +4,7 @@
  "system_type": "commercial",
  "modules": [
   "design-basis",
+  "architecture-recognition",
   "single-line-diagram",
   "multi-line-diagram",
   "room-plan",

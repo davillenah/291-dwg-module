@@ -71,5 +71,6 @@ class CachedSource:
 class Services:
     """What a module may use to acquire data. Passed in by the pipeline."""
 
-    def __init__(self, cache_directory, transport=None):
+    def __init__(self, cache_directory, transport=None, project_directory=None):
         self.source = CachedSource(cache_directory, transport or HttpTransport())
+        self.project_directory = Path(project_directory) if project_directory else None  # where the files the project hands over live

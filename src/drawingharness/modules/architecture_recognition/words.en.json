@@ -1,0 +1,25 @@
+{
+ "wall": "Wall",
+ "from": "From (m)",
+ "to": "To (m)",
+ "length": "Length [m]",
+ "thickness": "Thickness [m]",
+ "opening": "Opening",
+ "kind": "Kind",
+ "centre": "Centre (m)",
+ "width": "Width [m]",
+ "kinds": {
+  "door": "Door",
+  "window": "Window",
+  "opening": "Opening"
+ },
+ "walls": "Walls",
+ "declared": "strokes declared in the input data",
+ "figure_title": "Recognized walls and openings",
+ "matters": {
+  "no_walls": "No wall was recognized: no thickness stands out among the strokes. Walls are read when drawn as two parallel lines or as a thick band.",
+  "inserts": "The source has {count} inserted blocks that are not read: if they hold walls, explode them.",
+  "check": "The recognition is automatic: a professional must check the walls and openings against the architectural plan before using them."
+ },
+ "no_matters": "No open matters."
+}

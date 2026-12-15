@@ -1,0 +1,14 @@
+{
+  "id": "architecture-recognition",
+  "version": "1.0.0",
+  "title": "Architecture recognition (DWG-AR-01)",
+  "question": "Which walls, with which thickness, and which doors, windows and openings does the architectural plan the project hands over draw?",
+  "entry_point": "drawingharness.modules.architecture_recognition.module:ArchitectureRecognitionModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Arquitectura", "DWG-AR-01_Reconocimiento_de_Arquitectura"],
+    "en": ["01_Architecture", "DWG-AR-01_Architecture_Recognition"]
+  },
+  "requires": [],
+  "publishes": ["architecture.walls", "architecture.openings"]
+}

@@ -1,0 +1,108 @@
+{
+ "title": "Inputs of architecture-recognition",
+ "type": "object",
+ "properties": {
+  "drawing_code": {
+   "type": "string"
+  },
+  "recognition": {
+   "type": "object",
+   "properties": {
+    "angle_tolerance_deg": {
+     "type": "number"
+    },
+    "bins": {
+     "type": "number"
+    },
+    "merge_gap_factor": {
+     "type": "number"
+    },
+    "min_length_factor": {
+     "type": "number"
+    },
+    "min_overlap_factor": {
+     "type": "number"
+    },
+    "min_votes": {
+     "type": "number"
+    },
+    "opening_m": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     }
+    },
+    "stray_share": {
+     "type": "number"
+    },
+    "thickness_m": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     }
+    },
+    "thickness_tolerance": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     }
+    },
+    "touch_factor": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "angle_tolerance_deg",
+    "bins",
+    "merge_gap_factor",
+    "min_length_factor",
+    "min_overlap_factor",
+    "min_votes",
+    "opening_m",
+    "stray_share",
+    "thickness_m",
+    "thickness_tolerance",
+    "touch_factor"
+   ],
+   "additionalProperties": false
+  },
+  "source": {
+   "type": "object",
+   "properties": {
+    "arcs": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      }
+     }
+    },
+    "lines": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      }
+     }
+    }
+   },
+   "required": [
+    "arcs",
+    "lines"
+   ],
+   "additionalProperties": false
+  },
+  "text_height_m": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "drawing_code",
+  "recognition",
+  "source",
+  "text_height_m"
+ ],
+ "additionalProperties": false
+}

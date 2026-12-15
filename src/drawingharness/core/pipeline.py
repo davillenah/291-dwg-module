@@ -84,7 +84,7 @@ class Pipeline:
         default = report_language == language.DEFAULT
         self.build = build_directory or (project.build_path if default else project.build_path / report_language)
         self.draw_figures = draw_figures
-        self.services = Services(project.cache_path, transport)
+        self.services = Services(project.cache_path, transport, project.directory)
         self.skipped = {}  # module id -> why it was not calculated
         self.present = ()  # ids of the modules this project issues: markers may name a memo only if it is among them
 

@@ -20,3 +20,6 @@ Port of the routing, sizing and occupancy of the EPC-291 plan engine as the modu
 
 ## 2026-12-14: photovoltaic drawings from the contract (CHG-020, CHG-021)
 The photovoltaic harness hands its design over and this harness now draws it: the string wiring plan and the single-line diagram of the generator, with the PV layer roles of EPC-291. New example `pv-plant` from the ground-mounted example of the photovoltaic harness. Open: CHG-022, the other five drawings of the reference delivery.
+
+## 2026-12-14: architecture recognition (CHG-023)
+Port of the DXF reader and the wall recognizer of EPC-291 as `architecture-recognition`. In the office example it finds eight stretches of 0.20 m wall, a door, a window and an opening, and leaves the dimension line out. Open: CHG-024.

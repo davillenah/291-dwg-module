@@ -1,0 +1,25 @@
+{
+ "wall": "Muro",
+ "from": "Desde (m)",
+ "to": "Hasta (m)",
+ "length": "Longitud [m]",
+ "thickness": "Espesor [m]",
+ "opening": "Abertura",
+ "kind": "Tipo",
+ "centre": "Centro (m)",
+ "width": "Ancho [m]",
+ "kinds": {
+  "door": "Puerta",
+  "window": "Ventana",
+  "opening": "Vano"
+ },
+ "walls": "Muros",
+ "declared": "trazos declarados en los datos de entrada",
+ "figure_title": "Muros y aberturas reconocidos",
+ "matters": {
+  "no_walls": "No se reconoció ningún muro: ningún espesor se destaca entre los trazos. Los muros se leen dibujados como dos líneas paralelas o como una banda gruesa.",
+  "inserts": "La fuente tiene {count} bloques insertados que no se leen: si contienen muros, hay que descomponerlos.",
+  "check": "El reconocimiento es automático: un profesional debe verificar los muros y aberturas contra el plano de arquitectura antes de usarlos."
+ },
+ "no_matters": "Sin asuntos abiertos."
+}
