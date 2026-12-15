@@ -1,0 +1,22 @@
+{
+ "room": "Local",
+ "size": "Dimensiones",
+ "legend": {
+  "luminaire": "Luminarias",
+  "socket": "Tomacorrientes de uso general",
+  "socket_special": "Tomacorrientes de uso especial"
+ },
+ "sources": {
+  "lighting": "diseño de iluminación",
+  "power": "diseño de baja tensión",
+  "none": "ninguno"
+ },
+ "issues": {
+  "lighting": "{room}: el diseño de iluminación no entregó este local.",
+  "power": "{room}: el diseño de baja tensión no entregó este local.",
+  "size": "{room}: el diseño de iluminación y el de baja tensión dan dimensiones distintas; se dibuja la de iluminación.",
+  "no_sources": "Ningún diseño entregó luminarias ni tomacorrientes: el plano no tiene contenido."
+ },
+ "no_matters": "Sin asuntos abiertos.",
+ "figure_title": "Planta de iluminación y tomacorrientes"
+}

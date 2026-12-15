@@ -1,0 +1,22 @@
+{
+ "room": "Room",
+ "size": "Size",
+ "legend": {
+  "luminaire": "Luminaires",
+  "socket": "General purpose socket outlets",
+  "socket_special": "Special purpose socket outlets"
+ },
+ "sources": {
+  "lighting": "lighting design",
+  "power": "low-voltage design",
+  "none": "none"
+ },
+ "issues": {
+  "lighting": "{room}: the lighting design did not hand over this room.",
+  "power": "{room}: the low-voltage design did not hand over this room.",
+  "size": "{room}: the lighting and low-voltage designs give different sizes; the lighting size is drawn.",
+  "no_sources": "No design handed over luminaires or socket outlets: the plan has no content."
+ },
+ "no_matters": "No open matters.",
+ "figure_title": "Lighting and socket outlet plan"
+}

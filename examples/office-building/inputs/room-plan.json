@@ -1,0 +1,39 @@
+{
+ "drawing_code": "E-PL-01",
+ "symbol_size_m": 0.3,
+ "text_height_m": 0.15,
+ "gap_m": 2.0,
+ "size_tolerance_m": 0.05,
+ "rooms": [
+  {
+   "id": "P-1",
+   "name": "Oficina privada",
+   "lighting_room": "R-01",
+   "power_room": "R-4"
+  },
+  {
+   "id": "P-2",
+   "name": "Oficina general",
+   "power_room": "R-1"
+  },
+  {
+   "id": "P-3",
+   "name": "Sala de reuniones",
+   "power_room": "R-3"
+  },
+  {
+   "id": "P-4",
+   "name": "Sala de lectura",
+   "lighting_room": "R-02",
+   "origin_x_m": 0,
+   "origin_y_m": -7
+  },
+  {
+   "id": "P-5",
+   "name": "Pasillo",
+   "lighting_room": "R-03",
+   "origin_x_m": 10,
+   "origin_y_m": -4
+  }
+ ]
+}

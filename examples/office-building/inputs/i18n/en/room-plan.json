@@ -1,0 +1,19 @@
+{
+ "rooms": [
+  {
+   "name": "Private office"
+  },
+  {
+   "name": "General office"
+  },
+  {
+   "name": "Meeting room"
+  },
+  {
+   "name": "Reading room"
+  },
+  {
+   "name": "Corridor"
+  }
+ ]
+}

@@ -17,7 +17,7 @@ project data are never copied. Norm values keep the status `pending review` unti
 | DXF writer | `cad/draw/.../core` and `plan/dxfout.py` (rewritten without `ezdxf`, ADR 0007) | 2026-12-08, `shared/dxf` |
 | arch | cad/arch | not yet |
 | diagrams | cad/sld (single-line: rewritten as a generic module fed by the contract, not by the board workbook of EPC-291), cad/mld | single-line 2026-12-08, `modules/single_line_diagram`; multi-line 2026-12-08, `modules/multi_line_diagram` (shared scene and rendering in `shared/diagrams`) |
-| plans and DXF | cad/plan, cad/draw, cad/drawing, cad/dxf | not yet |
+| plans and DXF | cad/plan, cad/draw, cad/drawing, cad/dxf | first slice 2026-12-14: plan symbols of luminaire and socket outlets (`epc_draw/symbols/library/plan-symbol`) and the floor plan `room-plan` fed by the contract (CHG-016); routing, trays and clashes not yet |
 
 ## Adaptations made in the first port (2026-12-08)
 - Symbol catalogues: English keys only (`title.en` / `title.es`); the fields `description`, `tags`, `notes` and `source` (Spanish

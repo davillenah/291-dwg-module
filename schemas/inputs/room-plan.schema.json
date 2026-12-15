@@ -1,0 +1,61 @@
+{
+ "title": "Inputs of room-plan",
+ "type": "object",
+ "properties": {
+  "drawing_code": {
+   "type": "string"
+  },
+  "gap_m": {
+   "type": "number"
+  },
+  "rooms": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "lighting_room": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "origin_x_m": {
+      "type": "number"
+     },
+     "origin_y_m": {
+      "type": "number"
+     },
+     "power_room": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "name"
+    ]
+   }
+  },
+  "size_tolerance_m": {
+   "type": "number"
+  },
+  "symbol_size_m": {
+   "type": "number"
+  },
+  "text_height_m": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "drawing_code",
+  "gap_m",
+  "rooms",
+  "size_tolerance_m",
+  "symbol_size_m",
+  "text_height_m"
+ ],
+ "additionalProperties": false
+}

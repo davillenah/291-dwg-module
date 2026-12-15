@@ -1,0 +1,15 @@
+{
+  "id": "room-plan",
+  "version": "1.0.0",
+  "title": "Floor plan of luminaires and socket outlets (DWG-PL-01)",
+  "question": "Where are the luminaires of the lighting design and the socket outlets of the low-voltage design drawn on the plan of each room?",
+  "entry_point": "drawingharness.modules.room_plan.module:RoomPlanModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["03_Planta", "DWG-PL-01_Planta_de_Iluminacion_y_Tomacorrientes"],
+    "en": ["03_Floor_Plan", "DWG-PL-01_Lighting_and_Socket_Outlet_Plan"]
+  },
+  "requires": [],
+  "optional": ["interior.rooms", "sockets.positions"],
+  "publishes": ["plan.rooms"]
+}

@@ -1,0 +1,2070 @@
+{
+ "contract_version": "1.0",
+ "discipline": "low-voltage",
+ "project": "example-commercial-building",
+ "module": {
+  "id": "design-handover",
+  "version": "1.0.0"
+ },
+ "revision": "eb5a7f9a1134e50b0bce4c28cf3dad72ecb80fdabcc9f845b1550cf8ca6d1148",
+ "outputs": [
+  {
+   "name": "cables.schedule",
+   "value": {
+    "rows": [
+     {
+      "circuit": "TG-1",
+      "board": "TG",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 3,
+      "section_mm2": 6.0,
+      "pe_mm2": 6.0,
+      "neutral_mm2": 6.0,
+      "parallel": 1,
+      "length_m": 45,
+      "purchase_m": 148.50000000000003,
+      "protection": "mcb C 16 A",
+      "drop_pct": 2.152433999590399,
+      "ib_a": 14.645308924485127
+     },
+     {
+      "circuit": "TG-2",
+      "board": "TG",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 3,
+      "section_mm2": 6.0,
+      "pe_mm2": 6.0,
+      "neutral_mm2": 6.0,
+      "parallel": 1,
+      "length_m": 40,
+      "purchase_m": 132.0,
+      "protection": "mcb C 25 A",
+      "drop_pct": 2.6390376681894785,
+      "ib_a": 21.256038647342994
+     },
+     {
+      "circuit": "TG-3",
+      "board": "TG",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 5,
+      "section_mm2": 10.0,
+      "pe_mm2": 10.0,
+      "neutral_mm2": 10.0,
+      "parallel": 1,
+      "length_m": 35,
+      "purchase_m": 192.5,
+      "protection": "mccb MCCB 40 A",
+      "drop_pct": 0.9383111904096978,
+      "ib_a": 30.5656024865096
+     },
+     {
+      "circuit": "TG-4",
+      "board": "TG",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 5,
+      "section_mm2": 4.0,
+      "pe_mm2": 4.0,
+      "neutral_mm2": 4.0,
+      "parallel": 1,
+      "length_m": 28,
+      "purchase_m": 154.00000000000003,
+      "protection": "mcb C 25 A",
+      "drop_pct": 1.1431056175,
+      "ib_a": 19.846415503393384
+     },
+     {
+      "circuit": "TS1-1",
+      "board": "TS1",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 3,
+      "section_mm2": 4.0,
+      "pe_mm2": 4.0,
+      "neutral_mm2": 4.0,
+      "parallel": 1,
+      "length_m": 30,
+      "purchase_m": 99.0,
+      "protection": "mcb C 16 A",
+      "drop_pct": 1.8751549383243935,
+      "ib_a": 12.814645308924485
+     },
+     {
+      "circuit": "TS1-2",
+      "board": "TS1",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 3,
+      "section_mm2": 6.0,
+      "pe_mm2": 6.0,
+      "neutral_mm2": 6.0,
+      "parallel": 1,
+      "length_m": 25,
+      "purchase_m": 82.50000000000001,
+      "protection": "mcb C 32 A",
+      "drop_pct": 2.0617481782730303,
+      "ib_a": 26.570048309178745
+     },
+     {
+      "circuit": "TS1-3",
+      "board": "TS1",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 3,
+      "section_mm2": 6.0,
+      "pe_mm2": 6.0,
+      "neutral_mm2": 6.0,
+      "parallel": 1,
+      "length_m": 22,
+      "purchase_m": 72.60000000000001,
+      "protection": "mcb C 40 A",
+      "drop_pct": 2.17720607625632,
+      "ib_a": 31.884057971014492
+     },
+     {
+      "circuit": "TG-5",
+      "board": "TG",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 3,
+      "section_mm2": 1.5,
+      "pe_mm2": 2.5,
+      "neutral_mm2": 1.5,
+      "parallel": 1,
+      "length_m": 50,
+      "purchase_m": 165.00000000000003,
+      "protection": "mcb B 10 A",
+      "drop_pct": 2.629395889522283,
+      "ib_a": 4.118993135011442
+     },
+     {
+      "circuit": "TS1-4",
+      "board": "TS1",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 3,
+      "section_mm2": 6.0,
+      "pe_mm2": 6.0,
+      "neutral_mm2": 6.0,
+      "parallel": 1,
+      "length_m": 38,
+      "purchase_m": 125.4,
+      "protection": "mcb C 20 A",
+      "drop_pct": 2.044812299610879,
+      "ib_a": 16.475972540045767
+     },
+     {
+      "circuit": "TS1-5",
+      "board": "TS1",
+      "material": "copper",
+      "insulation": "XLPE",
+      "cores": 3,
+      "section_mm2": 6.0,
+      "pe_mm2": 6.0,
+      "neutral_mm2": 6.0,
+      "parallel": 1,
+      "length_m": 33,
+      "purchase_m": 108.9,
+      "protection": "mcb C 25 A",
+      "drop_pct": 2.375133901370531,
+      "ib_a": 23.18840579710145
+     }
+    ],
+    "totals": [
+     {
+      "material": "copper",
+      "insulation": "XLPE",
+      "section_mm2": 1.5,
+      "length_m": 55.00000000000001
+     },
+     {
+      "material": "copper",
+      "insulation": "XLPE",
+      "section_mm2": 4.0,
+      "length_m": 63.800000000000004
+     },
+     {
+      "material": "copper",
+      "insulation": "XLPE",
+      "section_mm2": 6.0,
+      "length_m": 223.3
+     },
+     {
+      "material": "copper",
+      "insulation": "XLPE",
+      "section_mm2": 10.0,
+      "length_m": 38.5
+     }
+    ]
+   },
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "compensation.banks",
+   "value": [
+    {
+     "board": "TG",
+     "p_kw": 21.312,
+     "q_kvar": 12.540426928807953,
+     "power_factor": 0.8618642859558064,
+     "needed_kvar": 5.535511279236021,
+     "step_kvar": 5,
+     "steps": 2,
+     "installed_kvar": 10,
+     "current_a": 14.433756729740644,
+     "design_current_a": 20.64027212352912
+    },
+    {
+     "board": "TS1",
+     "p_kw": 12.04,
+     "q_kvar": 5.133979903775472,
+     "power_factor": 0.9198632710203986,
+     "needed_kvar": 1.1766232774219594,
+     "step_kvar": 5,
+     "steps": 1,
+     "installed_kvar": 5,
+     "current_a": 7.216878364870322,
+     "design_current_a": 10.32013606176456
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "earthing.checks",
+   "value": [
+    {
+     "circuit": "TG-1",
+     "device": "Q-TG-1",
+     "ia_a": 160,
+     "zs_ohm": 0.3736000651533648,
+     "scheme": "TN",
+     "zs_max_ohm": 1.365625,
+     "complies": true
+    },
+    {
+     "circuit": "TG-2",
+     "device": "Q-TG-2",
+     "ia_a": 250,
+     "zs_ohm": 0.33432495479238405,
+     "scheme": "TN",
+     "zs_max_ohm": 0.874,
+     "complies": true
+    },
+    {
+     "circuit": "TG-3",
+     "device": "Q-TG-3",
+     "ia_a": 400,
+     "zs_ohm": 0.18348667519303985,
+     "scheme": "TN",
+     "zs_max_ohm": 0.54625,
+     "complies": true
+    },
+    {
+     "circuit": "TG-4",
+     "device": "Q-TG-4",
+     "ia_a": 250,
+     "zs_ohm": 0.3493119981918656,
+     "scheme": "TN",
+     "zs_max_ohm": 0.874,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-1",
+     "device": "Q-TS1-1",
+     "ia_a": 160,
+     "zs_ohm": 0.372825384875917,
+     "scheme": "TN",
+     "zs_max_ohm": 1.365625,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-2",
+     "device": "Q-TS1-2",
+     "ia_a": 320,
+     "zs_ohm": 0.21649963808782685,
+     "scheme": "TN",
+     "zs_max_ohm": 0.6828125,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-3",
+     "device": "Q-TS1-3",
+     "ia_a": 400,
+     "zs_ohm": 0.1929345797585511,
+     "scheme": "TN",
+     "zs_max_ohm": 0.54625,
+     "complies": true
+    },
+    {
+     "circuit": "TG-5",
+     "device": "Q-TG-5",
+     "ia_a": 50,
+     "zs_ohm": 1.2639913791729367,
+     "scheme": "TN",
+     "zs_max_ohm": 4.37,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-4",
+     "device": "Q-TS1-4",
+     "ia_a": 200,
+     "zs_ohm": 0.318614911103932,
+     "scheme": "TN",
+     "zs_max_ohm": 1.0925,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-5",
+     "device": "Q-TS1-5",
+     "ia_a": 250,
+     "zs_ohm": 0.27933980340728315,
+     "scheme": "TN",
+     "zs_max_ohm": 0.874,
+     "complies": true
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "equipment.schedule",
+   "value": {
+    "transformer": {
+     "rating_kva": 50,
+     "loading_pct": 64.28837784720132,
+     "rated_current_a": 72.16878364870323
+    },
+    "boards": [
+     {
+      "id": "TG",
+      "name": "Tablero general",
+      "current_a": 35.69149208718993,
+      "required_kva": 29.673349292618642
+     },
+     {
+      "id": "TS1",
+      "name": "Tablero seccional piso 1",
+      "current_a": 18.892202406701337,
+      "required_kva": 15.706682128935231
+     }
+    ],
+    "devices": [
+     {
+      "type": "mcb",
+      "curve": "B",
+      "in_a": 10,
+      "icu_ka": 30,
+      "rcd_ma": 30,
+      "count": 1,
+      "spare": 1
+     },
+     {
+      "type": "mcb",
+      "curve": "C",
+      "in_a": 16,
+      "icu_ka": 30,
+      "rcd_ma": 30,
+      "count": 2,
+      "spare": 1
+     },
+     {
+      "type": "mcb",
+      "curve": "C",
+      "in_a": 20,
+      "icu_ka": 30,
+      "rcd_ma": 30,
+      "count": 1,
+      "spare": 1
+     },
+     {
+      "type": "mcb",
+      "curve": "C",
+      "in_a": 25,
+      "icu_ka": 30,
+      "rcd_ma": 30,
+      "count": 3,
+      "spare": 1
+     },
+     {
+      "type": "mcb",
+      "curve": "C",
+      "in_a": 32,
+      "icu_ka": 30,
+      "rcd_ma": 30,
+      "count": 1,
+      "spare": 1
+     },
+     {
+      "type": "mcb",
+      "curve": "C",
+      "in_a": 40,
+      "icu_ka": 30,
+      "rcd_ma": 30,
+      "count": 1,
+      "spare": 1
+     },
+     {
+      "type": "mccb",
+      "curve": "MCCB",
+      "in_a": 40,
+      "icu_ka": 36,
+      "rcd_ma": 0,
+      "count": 1,
+      "spare": 1
+     },
+     {
+      "type": "mccb",
+      "curve": "MCCB",
+      "in_a": 160,
+      "icu_ka": 36,
+      "rcd_ma": 300,
+      "count": 1,
+      "spare": 1
+     }
+    ]
+   },
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "fault_generator.origin",
+   "value": {
+    "c": 1.05,
+    "k_g": 0.9686346863468634,
+    "rated_kva": 40,
+    "rated_a": 57.735026918962575,
+    "initial_a": 442.5411468628275,
+    "sustained_a": 28.867513459481287,
+    "ratio": 15.330075016124349
+   },
+   "unit": "A",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "fault_transformer.origin",
+   "value": {
+    "c": 1.05,
+    "kt": 0.9765694933563766,
+    "r_t_ohm": 0.0576,
+    "x_t_ohm": 0.11430765503674721,
+    "ik_a": 1930.1941501080837,
+    "ik_uncorrected_a": 1885.1894167919022,
+    "rated_current_a": 72.16878364870323,
+    "tolerance_pct": 6,
+    "uk_pct": 4,
+    "upstream_sk_mva": 250
+   },
+   "unit": "A",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "feeders.sections",
+   "value": [
+    {
+     "circuit": "TG-1",
+     "board": "TG",
+     "kind": "lighting",
+     "section_type": "final_lighting",
+     "phases": 1,
+     "ib_a": 14.645308924485127,
+     "length_m": 45,
+     "method": "B2",
+     "section_mm2": 6.0,
+     "pe_mm2": 6.0,
+     "neutral_mm2": 6.0,
+     "iz_a": 46.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 3.9273080000000005,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 0,
+     "neutral_current_a": 0.0
+    },
+    {
+     "circuit": "TG-2",
+     "board": "TG",
+     "kind": "sockets",
+     "section_type": "socket_outlets",
+     "phases": 1,
+     "ib_a": 21.256038647342994,
+     "length_m": 40,
+     "method": "B2",
+     "section_mm2": 6.0,
+     "pe_mm2": 6.0,
+     "neutral_mm2": 6.0,
+     "iz_a": 46.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 3.9273080000000005,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 0,
+     "neutral_current_a": 0.0
+    },
+    {
+     "circuit": "TG-3",
+     "board": "TG",
+     "kind": "hvac",
+     "section_type": "sectional",
+     "phases": 3,
+     "ib_a": 30.5656024865096,
+     "length_m": 35,
+     "method": "E",
+     "section_mm2": 10.0,
+     "pe_mm2": 10.0,
+     "neutral_mm2": 10.0,
+     "iz_a": 68.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 2.3334330000000003,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 40,
+     "neutral_current_a": 36.678722983811525
+    },
+    {
+     "circuit": "TG-4",
+     "board": "TG",
+     "kind": "motor",
+     "section_type": "specific_use",
+     "phases": 3,
+     "ib_a": 19.846415503393384,
+     "length_m": 28,
+     "method": "C",
+     "section_mm2": 4.0,
+     "pe_mm2": 4.0,
+     "neutral_mm2": 4.0,
+     "iz_a": 30.599999999999998,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 5.878211000000001,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 25,
+     "neutral_current_a": 0.0
+    },
+    {
+     "circuit": "TS1-1",
+     "board": "TS1",
+     "kind": "lighting",
+     "section_type": "final_lighting",
+     "phases": 1,
+     "ib_a": 12.814645308924485,
+     "length_m": 30,
+     "method": "B2",
+     "section_mm2": 4.0,
+     "pe_mm2": 4.0,
+     "neutral_mm2": 4.0,
+     "iz_a": 25.2,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 5.878211000000001,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 0,
+     "neutral_current_a": 0.0
+    },
+    {
+     "circuit": "TS1-2",
+     "board": "TS1",
+     "kind": "sockets",
+     "section_type": "socket_outlets",
+     "phases": 1,
+     "ib_a": 26.570048309178745,
+     "length_m": 25,
+     "method": "B2",
+     "section_mm2": 6.0,
+     "pe_mm2": 6.0,
+     "neutral_mm2": 6.0,
+     "iz_a": 32.199999999999996,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 3.9273080000000005,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 0,
+     "neutral_current_a": 0.0
+    },
+    {
+     "circuit": "TS1-3",
+     "board": "TS1",
+     "kind": "power",
+     "section_type": "socket_outlets",
+     "phases": 1,
+     "ib_a": 31.884057971014492,
+     "length_m": 22,
+     "method": "C",
+     "section_mm2": 6.0,
+     "pe_mm2": 6.0,
+     "neutral_mm2": 6.0,
+     "iz_a": 53.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 3.9273080000000005,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 0,
+     "neutral_current_a": 0.0
+    },
+    {
+     "circuit": "TG-5",
+     "board": "TG",
+     "kind": "lighting",
+     "section_type": "final_lighting",
+     "phases": 1,
+     "ib_a": 4.118993135011442,
+     "length_m": 50,
+     "method": "B2",
+     "section_mm2": 1.5,
+     "pe_mm2": 2.5,
+     "neutral_mm2": 1.5,
+     "iz_a": 22.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 15.42871,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 0,
+     "neutral_current_a": 0.0
+    },
+    {
+     "circuit": "TS1-4",
+     "board": "TS1",
+     "kind": "lighting",
+     "section_type": "final_lighting",
+     "phases": 1,
+     "ib_a": 16.475972540045767,
+     "length_m": 38,
+     "method": "B2",
+     "section_mm2": 6.0,
+     "pe_mm2": 6.0,
+     "neutral_mm2": 6.0,
+     "iz_a": 46.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 3.9273080000000005,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 0,
+     "neutral_current_a": 0.0
+    },
+    {
+     "circuit": "TS1-5",
+     "board": "TS1",
+     "kind": "sockets",
+     "section_type": "socket_outlets",
+     "phases": 1,
+     "ib_a": 23.18840579710145,
+     "length_m": 33,
+     "method": "B2",
+     "section_mm2": 6.0,
+     "pe_mm2": 6.0,
+     "neutral_mm2": 6.0,
+     "iz_a": 46.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 3.9273080000000005,
+     "x_ohm_km": 0.08,
+     "protection_in_a": 0,
+     "neutral_current_a": 0.0
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "incomers.sections",
+   "value": [
+    {
+     "circuit": "TG",
+     "ib_a": 35.69149208718993,
+     "length_m": 15,
+     "method": "E",
+     "section_mm2": 6.0,
+     "pe_mm2": 6.0,
+     "neutral_mm2": 6.0,
+     "iz_a": 49.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 3.9273080000000005,
+     "x_ohm_km": 0.08
+    },
+    {
+     "circuit": "TS1",
+     "ib_a": 18.892202406701337,
+     "length_m": 35,
+     "method": "C",
+     "section_mm2": 10.0,
+     "pe_mm2": 10.0,
+     "neutral_mm2": 10.0,
+     "iz_a": 65.0,
+     "material": "copper",
+     "insulation": "XLPE",
+     "parallel": 1,
+     "r_ohm_km": 2.3334330000000003,
+     "x_ohm_km": 0.08
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "loads.boards",
+   "value": [
+    {
+     "id": "TG",
+     "name": "Tablero general",
+     "simultaneity": 0.8,
+     "installed_w": 37500,
+     "demand_w": 21312.0,
+     "reactive_var": 12540.426928807954,
+     "demand_va": 24727.791077182203,
+     "power_factor": 0.8618642859558064,
+     "current_a": 35.69149208718993,
+     "demand_kva": 24.727791077182204,
+     "required_kva": 29.673349292618642,
+     "phase_kva": [
+      11.307146542827658,
+      10.87205882352941,
+      8.886093911248711
+     ],
+     "unbalance_pct": 21.411702965101018,
+     "balanced": true
+    },
+    {
+     "id": "TS1",
+     "name": "Tablero seccional piso 1",
+     "simultaneity": 0.7,
+     "installed_w": 23300,
+     "demand_w": 12040.0,
+     "reactive_var": 5133.979903775472,
+     "demand_va": 13088.901774112694,
+     "power_factor": 0.9198632710203986,
+     "current_a": 18.892202406701337,
+     "demand_kva": 13.088901774112694,
+     "required_kva": 15.706682128935231,
+     "phase_kva": [
+      5.133333333333333,
+      6.736842105263158,
+      6.866666666666667
+     ],
+     "unbalance_pct": 25.242718446601955,
+     "balanced": true
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "loads.circuits",
+   "value": [
+    {
+     "board": "TG",
+     "id": "TG-1",
+     "description": "Iluminación planta baja",
+     "kind": "lighting",
+     "phases": 1,
+     "phase": "",
+     "power_w": 3200,
+     "power_factor": 0.95,
+     "utilization": 1.0,
+     "ib_a": 14.645308924485127,
+     "demand_kva": 3.368421052631579
+    },
+    {
+     "board": "TG",
+     "id": "TG-2",
+     "description": "Tomacorrientes planta baja",
+     "kind": "sockets",
+     "phases": 1,
+     "phase": "",
+     "power_w": 4400,
+     "power_factor": 0.9,
+     "utilization": 0.6,
+     "ib_a": 21.256038647342994,
+     "demand_kva": 2.933333333333333
+    },
+    {
+     "board": "TG",
+     "id": "TG-3",
+     "description": "Climatización",
+     "kind": "hvac",
+     "phases": 3,
+     "phase": "",
+     "power_w": 18000,
+     "power_factor": 0.85,
+     "utilization": 0.8,
+     "ib_a": 30.5656024865096,
+     "demand_kva": 16.941176470588236
+    },
+    {
+     "board": "TG",
+     "id": "TG-4",
+     "description": "Ascensor",
+     "kind": "motor",
+     "phases": 3,
+     "phase": "",
+     "power_w": 11000,
+     "power_factor": 0.8,
+     "utilization": 0.5,
+     "ib_a": 19.846415503393384,
+     "demand_kva": 6.875
+    },
+    {
+     "board": "TG",
+     "id": "TG-5",
+     "description": "Iluminación de emergencia",
+     "kind": "lighting",
+     "phases": 1,
+     "phase": "T",
+     "power_w": 900,
+     "power_factor": 0.95,
+     "utilization": 1.0,
+     "ib_a": 4.118993135011442,
+     "demand_kva": 0.9473684210526316
+    },
+    {
+     "board": "TS1",
+     "id": "TS1-1",
+     "description": "Iluminación piso 1",
+     "kind": "lighting",
+     "phases": 1,
+     "phase": "",
+     "power_w": 2800,
+     "power_factor": 0.95,
+     "utilization": 1.0,
+     "ib_a": 12.814645308924485,
+     "demand_kva": 2.947368421052632
+    },
+    {
+     "board": "TS1",
+     "id": "TS1-2",
+     "description": "Tomacorrientes piso 1",
+     "kind": "sockets",
+     "phases": 1,
+     "phase": "",
+     "power_w": 5500,
+     "power_factor": 0.9,
+     "utilization": 0.6,
+     "ib_a": 26.570048309178745,
+     "demand_kva": 3.666666666666667
+    },
+    {
+     "board": "TS1",
+     "id": "TS1-3",
+     "description": "Puestos de trabajo",
+     "kind": "power",
+     "phases": 1,
+     "phase": "",
+     "power_w": 6600,
+     "power_factor": 0.9,
+     "utilization": 0.7,
+     "ib_a": 31.884057971014492,
+     "demand_kva": 5.133333333333333
+    },
+    {
+     "board": "TS1",
+     "id": "TS1-4",
+     "description": "Iluminación de pasillos y baños",
+     "kind": "lighting",
+     "phases": 1,
+     "phase": "",
+     "power_w": 3600,
+     "power_factor": 0.95,
+     "utilization": 1.0,
+     "ib_a": 16.475972540045767,
+     "demand_kva": 3.7894736842105265
+    },
+    {
+     "board": "TS1",
+     "id": "TS1-5",
+     "description": "Tomacorrientes de servicio",
+     "kind": "sockets",
+     "phases": 1,
+     "phase": "",
+     "power_w": 4800,
+     "power_factor": 0.9,
+     "utilization": 0.6,
+     "ib_a": 23.18840579710145,
+     "demand_kva": 3.1999999999999997
+    }
+   ],
+   "unit": "-",
+   "origin": "input",
+   "status": "preliminary"
+  },
+  {
+   "name": "motors.circuits",
+   "value": [
+    {
+     "circuit": "TG-4",
+     "topology": "star_delta",
+     "rated_a": 19.846415503393384,
+     "k_start": 2.0,
+     "starting_a": 39.69283100678677,
+     "section_mm2": 4.0,
+     "length_m": 28,
+     "drop_pct": 0.9377431325353375,
+     "complies": true,
+     "thermal_setting_a": 19.846415503393384,
+     "relay_range_a": [
+      17,
+      25
+     ],
+     "trip_class": 10,
+     "magnetic_min_a": 47.63139720814412
+    },
+    {
+     "circuit": "TG-3",
+     "topology": "softstarter",
+     "rated_a": 30.5656024865096,
+     "k_start": 3.0,
+     "starting_a": 91.6968074595288,
+     "section_mm2": 10.0,
+     "length_m": 35,
+     "drop_pct": 1.083168538115684,
+     "complies": true,
+     "thermal_setting_a": 30.5656024865096,
+     "relay_range_a": [
+      23,
+      32
+     ],
+     "trip_class": 10,
+     "magnetic_min_a": 110.03616895143456
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "protection.devices",
+   "value": [
+    {
+     "id": "Q-MAIN",
+     "circuit": "",
+     "type": "mccb",
+     "curve": "MCCB",
+     "in_a": 160,
+     "icu_ka": 36,
+     "rcd_ma": 300,
+     "upstream": "",
+     "i2_a": 208.0,
+     "breaking_ok": true,
+     "trip_current_a": 1600,
+     "complies": true
+    },
+    {
+     "id": "Q-TG-1",
+     "circuit": "TG-1",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 16,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 23.2,
+     "breaking_ok": true,
+     "trip_current_a": 160,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 10.0,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TG-2",
+     "circuit": "TG-2",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 25,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 36.25,
+     "breaking_ok": true,
+     "trip_current_a": 250,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 6.4,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TG-3",
+     "circuit": "TG-3",
+     "type": "mccb",
+     "curve": "MCCB",
+     "in_a": 40,
+     "icu_ka": 36,
+     "rcd_ma": 0,
+     "upstream": "Q-MAIN",
+     "i2_a": 52.0,
+     "breaking_ok": true,
+     "trip_current_a": 400,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 4.0,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TG-4",
+     "circuit": "TG-4",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 25,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 36.25,
+     "breaking_ok": true,
+     "trip_current_a": 250,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 6.4,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TS1-1",
+     "circuit": "TS1-1",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 16,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 23.2,
+     "breaking_ok": true,
+     "trip_current_a": 160,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 10.0,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TS1-2",
+     "circuit": "TS1-2",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 32,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 46.4,
+     "breaking_ok": true,
+     "trip_current_a": 320,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 5.0,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TS1-3",
+     "circuit": "TS1-3",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 40,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 58.0,
+     "breaking_ok": true,
+     "trip_current_a": 400,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 4.0,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TG-5",
+     "circuit": "TG-5",
+     "type": "mcb",
+     "curve": "B",
+     "in_a": 10,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 14.5,
+     "breaking_ok": true,
+     "trip_current_a": 50,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 16.0,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TS1-4",
+     "circuit": "TS1-4",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 20,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 29.0,
+     "breaking_ok": true,
+     "trip_current_a": 200,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 8.0,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    },
+    {
+     "id": "Q-TS1-5",
+     "circuit": "TS1-5",
+     "type": "mcb",
+     "curve": "C",
+     "in_a": 25,
+     "icu_ka": 30,
+     "rcd_ma": 30,
+     "upstream": "Q-MAIN",
+     "i2_a": 36.25,
+     "breaking_ok": true,
+     "trip_current_a": 250,
+     "overload": {
+      "ib_le_in": true,
+      "in_le_iz": true,
+      "i2_le_limit": true
+     },
+     "thermal_ok": true,
+     "magnetic_ok": true,
+     "selectivity": {
+      "ratio": 6.4,
+      "thermal_ok": true,
+      "limit_a": 800,
+      "total": false
+     },
+     "complies": true
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "raceways.fill",
+   "value": [
+    {
+     "id": "R-1",
+     "shape": "conduit",
+     "role": "final",
+     "area_mm2": 490.8738521234052,
+     "cables_mm2": 94.64047868939251,
+     "cable_count": 2,
+     "fill_pct": 19.279999999999998,
+     "limit_pct": 35,
+     "fill_ok": true,
+     "min_diameter_mm": 13,
+     "diameter_ok": true,
+     "internal_diameter_mm": 25,
+     "complies": true
+    },
+    {
+     "id": "R-2",
+     "shape": "conduit",
+     "role": "main_sectional",
+     "area_mm2": 1256.6370614359173,
+     "cables_mm2": 203.61447386078845,
+     "cable_count": 2,
+     "fill_pct": 16.203125,
+     "limit_pct": 35,
+     "fill_ok": true,
+     "min_diameter_mm": 15,
+     "diameter_ok": true,
+     "internal_diameter_mm": 40,
+     "complies": true
+    },
+    {
+     "id": "R-3",
+     "shape": "tray",
+     "role": "main_sectional",
+     "area_mm2": 12000,
+     "cables_mm2": 283.5287369864788,
+     "cable_count": 4,
+     "fill_pct": 2.362739474887323,
+     "limit_pct": 40,
+     "fill_ok": true,
+     "complies": true
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "short_circuit.origin",
+   "value": {
+    "ik_network_a": 25000.0,
+    "motors_a": 125.03241767137835,
+    "ik_max_a": 25125.032417671377,
+    "ik_min_a": 12000.0,
+    "motors_negligible": true,
+    "kappa": 1.7460018562680837,
+    "peak_a": 62039.22011105242,
+    "r_ohm": 0.000965134782563996,
+    "x_ohm": 0.00965134782563996,
+    "origin": "declarado por el suministrador, valor ficticio",
+    "minimum_origin": "declarado por el suministrador, valor ficticio"
+   },
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "sockets.positions",
+   "value": [
+    {
+     "room": "R-1",
+     "length_m": 12,
+     "width_m": 8,
+     "family": "TUG",
+     "openings": [
+      {
+       "wall": "south",
+       "offset_m": 5.5,
+       "width_m": 0.9
+      }
+     ],
+     "outlets": [
+      {
+       "tag": "T1",
+       "x_m": 1.8182,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 1.8182,
+       "free": true
+      },
+      {
+       "tag": "T2",
+       "x_m": 5.35,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 5.35,
+       "free": true
+      },
+      {
+       "tag": "T3",
+       "x_m": 9.0909,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 9.0909,
+       "free": true
+      },
+      {
+       "tag": "T4",
+       "x_m": 12,
+       "y_m": 0.7273,
+       "z_m": 0.3,
+       "wall": "east",
+       "offset_m": 0.7273,
+       "free": true
+      },
+      {
+       "tag": "T5",
+       "x_m": 12,
+       "y_m": 4.3636,
+       "z_m": 0.3,
+       "wall": "east",
+       "offset_m": 4.3636,
+       "free": true
+      },
+      {
+       "tag": "T6",
+       "x_m": 11.7,
+       "y_m": 8,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 0.3,
+       "free": true
+      },
+      {
+       "tag": "T7",
+       "x_m": 8.3636,
+       "y_m": 8,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 3.6364,
+       "free": true
+      },
+      {
+       "tag": "T8",
+       "x_m": 4.7273,
+       "y_m": 8,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 7.2727,
+       "free": true
+      },
+      {
+       "tag": "T9",
+       "x_m": 1.0909,
+       "y_m": 8,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 10.9091,
+       "free": true
+      },
+      {
+       "tag": "T10",
+       "x_m": 0.0,
+       "y_m": 5.4545,
+       "z_m": 0.3,
+       "wall": "west",
+       "offset_m": 2.5455,
+       "free": true
+      },
+      {
+       "tag": "T11",
+       "x_m": 0.0,
+       "y_m": 1.8182,
+       "z_m": 0.3,
+       "wall": "west",
+       "offset_m": 6.1818,
+       "free": true
+      }
+     ]
+    },
+    {
+     "room": "R-2",
+     "length_m": 14,
+     "width_m": 1.5,
+     "family": "TUG",
+     "openings": [],
+     "outlets": [
+      {
+       "tag": "T1",
+       "x_m": 3.875,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 3.875,
+       "free": true
+      },
+      {
+       "tag": "T2",
+       "x_m": 11.625,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 11.625,
+       "free": true
+      },
+      {
+       "tag": "T3",
+       "x_m": 10.125,
+       "y_m": 1.5,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 3.875,
+       "free": true
+      },
+      {
+       "tag": "T4",
+       "x_m": 2.375,
+       "y_m": 1.5,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 11.625,
+       "free": true
+      }
+     ]
+    },
+    {
+     "room": "R-3",
+     "length_m": 6,
+     "width_m": 5,
+     "family": "TUG",
+     "openings": [
+      {
+       "wall": "west",
+       "offset_m": 0.5,
+       "width_m": 0.9
+      }
+     ],
+     "outlets": [
+      {
+       "tag": "T1",
+       "x_m": 2.75,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 2.75,
+       "free": true
+      },
+      {
+       "tag": "T2",
+       "x_m": 6,
+       "y_m": 2.25,
+       "z_m": 0.3,
+       "wall": "east",
+       "offset_m": 2.25,
+       "free": true
+      },
+      {
+       "tag": "T3",
+       "x_m": 3.25,
+       "y_m": 5,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 2.75,
+       "free": true
+      },
+      {
+       "tag": "T4",
+       "x_m": 0.0,
+       "y_m": 2.75,
+       "z_m": 0.3,
+       "wall": "west",
+       "offset_m": 2.25,
+       "free": true
+      }
+     ]
+    },
+    {
+     "room": "R-4",
+     "length_m": 6,
+     "width_m": 4,
+     "family": "TUG",
+     "openings": [
+      {
+       "wall": "south",
+       "offset_m": 0.4,
+       "width_m": 0.9
+      }
+     ],
+     "outlets": [
+      {
+       "tag": "T1",
+       "x_m": 5.0,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 5.0,
+       "free": true
+      },
+      {
+       "tag": "T2",
+       "x_m": 1.0,
+       "y_m": 4,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 5.0,
+       "free": true
+      }
+     ]
+    }
+   ],
+   "unit": "m",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "sockets.rooms",
+   "value": [
+    {
+     "id": "R-1",
+     "name": "Oficina general",
+     "use": "office",
+     "area_m2": 96,
+     "basis": "area",
+     "required": 11,
+     "family": "TUG",
+     "load_va": 1100,
+     "circuits_min": 1,
+     "wet": false,
+     "complies": true,
+     "length_m": 12,
+     "width_m": 8,
+     "openings": [
+      {
+       "wall": "south",
+       "offset_m": 5.5,
+       "width_m": 0.9
+      }
+     ],
+     "positions": [
+      {
+       "tag": "T1",
+       "x_m": 1.8182,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 1.8182,
+       "free": true
+      },
+      {
+       "tag": "T2",
+       "x_m": 5.35,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 5.35,
+       "free": true
+      },
+      {
+       "tag": "T3",
+       "x_m": 9.0909,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 9.0909,
+       "free": true
+      },
+      {
+       "tag": "T4",
+       "x_m": 12,
+       "y_m": 0.7273,
+       "z_m": 0.3,
+       "wall": "east",
+       "offset_m": 0.7273,
+       "free": true
+      },
+      {
+       "tag": "T5",
+       "x_m": 12,
+       "y_m": 4.3636,
+       "z_m": 0.3,
+       "wall": "east",
+       "offset_m": 4.3636,
+       "free": true
+      },
+      {
+       "tag": "T6",
+       "x_m": 11.7,
+       "y_m": 8,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 0.3,
+       "free": true
+      },
+      {
+       "tag": "T7",
+       "x_m": 8.3636,
+       "y_m": 8,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 3.6364,
+       "free": true
+      },
+      {
+       "tag": "T8",
+       "x_m": 4.7273,
+       "y_m": 8,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 7.2727,
+       "free": true
+      },
+      {
+       "tag": "T9",
+       "x_m": 1.0909,
+       "y_m": 8,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 10.9091,
+       "free": true
+      },
+      {
+       "tag": "T10",
+       "x_m": 0.0,
+       "y_m": 5.4545,
+       "z_m": 0.3,
+       "wall": "west",
+       "offset_m": 2.5455,
+       "free": true
+      },
+      {
+       "tag": "T11",
+       "x_m": 0.0,
+       "y_m": 1.8182,
+       "z_m": 0.3,
+       "wall": "west",
+       "offset_m": 6.1818,
+       "free": true
+      }
+     ],
+     "height_ok": true,
+     "wet_ok": true
+    },
+    {
+     "id": "R-2",
+     "name": "Pasillo",
+     "use": "corridor",
+     "area_m2": 21.0,
+     "basis": "perimeter",
+     "required": 4,
+     "family": "TUG",
+     "load_va": 400,
+     "circuits_min": 1,
+     "wet": false,
+     "complies": true,
+     "length_m": 14,
+     "width_m": 1.5,
+     "openings": [],
+     "positions": [
+      {
+       "tag": "T1",
+       "x_m": 3.875,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 3.875,
+       "free": true
+      },
+      {
+       "tag": "T2",
+       "x_m": 11.625,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 11.625,
+       "free": true
+      },
+      {
+       "tag": "T3",
+       "x_m": 10.125,
+       "y_m": 1.5,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 3.875,
+       "free": true
+      },
+      {
+       "tag": "T4",
+       "x_m": 2.375,
+       "y_m": 1.5,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 11.625,
+       "free": true
+      }
+     ],
+     "height_ok": true,
+     "wet_ok": true
+    },
+    {
+     "id": "R-3",
+     "name": "Sala de reuniones",
+     "use": "meeting_room",
+     "area_m2": 30,
+     "basis": "area",
+     "required": 4,
+     "family": "TUG",
+     "load_va": 400,
+     "circuits_min": 1,
+     "wet": false,
+     "complies": true,
+     "length_m": 6,
+     "width_m": 5,
+     "openings": [
+      {
+       "wall": "west",
+       "offset_m": 0.5,
+       "width_m": 0.9
+      }
+     ],
+     "positions": [
+      {
+       "tag": "T1",
+       "x_m": 2.75,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 2.75,
+       "free": true
+      },
+      {
+       "tag": "T2",
+       "x_m": 6,
+       "y_m": 2.25,
+       "z_m": 0.3,
+       "wall": "east",
+       "offset_m": 2.25,
+       "free": true
+      },
+      {
+       "tag": "T3",
+       "x_m": 3.25,
+       "y_m": 5,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 2.75,
+       "free": true
+      },
+      {
+       "tag": "T4",
+       "x_m": 0.0,
+       "y_m": 2.75,
+       "z_m": 0.3,
+       "wall": "west",
+       "offset_m": 2.25,
+       "free": true
+      }
+     ],
+     "height_ok": true,
+     "wet_ok": true
+    },
+    {
+     "id": "R-4",
+     "name": "Oficina privada",
+     "use": "private_office",
+     "area_m2": 24,
+     "basis": "fixed",
+     "required": 2,
+     "family": "TUG",
+     "load_va": 200,
+     "circuits_min": 1,
+     "wet": false,
+     "complies": true,
+     "length_m": 6,
+     "width_m": 4,
+     "openings": [
+      {
+       "wall": "south",
+       "offset_m": 0.4,
+       "width_m": 0.9
+      }
+     ],
+     "positions": [
+      {
+       "tag": "T1",
+       "x_m": 5.0,
+       "y_m": 0.0,
+       "z_m": 0.3,
+       "wall": "south",
+       "offset_m": 5.0,
+       "free": true
+      },
+      {
+       "tag": "T2",
+       "x_m": 1.0,
+       "y_m": 4,
+       "z_m": 0.3,
+       "wall": "north",
+       "offset_m": 5.0,
+       "free": true
+      }
+     ],
+     "height_ok": true,
+     "wet_ok": true
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "special.locations",
+   "value": {
+    "bathrooms": [
+     {
+      "id": "WC-1",
+      "induction_t": 8e-06,
+      "limit_t": 2.5e-05,
+      "zone_2_radius_m": 0.5,
+      "complies": true
+     }
+    ],
+    "charging_points": [
+     {
+      "id": "EV-1",
+      "sockets": 2,
+      "sockets_ok": true,
+      "half_outlets_ok": true,
+      "minimum_current_ok": true,
+      "residual_ok": true,
+      "dc_ok": true,
+      "complies": true
+     }
+    ]
+   },
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "standby.generator",
+   "value": {
+    "running_kva": 24.763544891640866,
+    "starting_kva": 58.64589783281734,
+    "motor": "TG-3",
+    "generator_kva": 40,
+    "current_a": 57.735026918962575
+   },
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "standby.ups",
+   "value": {
+    "ups_kva": 10,
+    "battery_kwh": 1.5692934782608694
+   },
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "supply.system",
+   "value": {
+    "nominal_voltage_v": 400,
+    "phase_voltage_v": 230,
+    "frequency_hz": 50,
+    "phases": 3,
+    "earthing_system": "TN-S"
+   },
+   "unit": "-",
+   "origin": "input",
+   "status": "preliminary"
+  },
+  {
+   "name": "transformer.rating",
+   "value": {
+    "rating_kva": 50,
+    "loading_pct": 64.28837784720132,
+    "rated_current_a": 72.16878364870323
+   },
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  },
+  {
+   "name": "voltage_drop.circuits",
+   "value": [
+    {
+     "circuit": "TG-1",
+     "phases": 1,
+     "ib_a": 14.645308924485127,
+     "length_m": 45,
+     "section_mm2": 6.0,
+     "power_factor": 0.95,
+     "drop_v": 4.950598199057918,
+     "drop_pct": 2.152433999590399,
+     "limit_pct": 3,
+     "complies": true
+    },
+    {
+     "circuit": "TG-2",
+     "phases": 1,
+     "ib_a": 21.256038647342994,
+     "length_m": 40,
+     "section_mm2": 6.0,
+     "power_factor": 0.9,
+     "drop_v": 6.069786636835801,
+     "drop_pct": 2.6390376681894785,
+     "limit_pct": 3,
+     "complies": true
+    },
+    {
+     "circuit": "TG-3",
+     "phases": 3,
+     "ib_a": 30.5656024865096,
+     "length_m": 35,
+     "section_mm2": 10.0,
+     "power_factor": 0.85,
+     "drop_v": 3.753244761638791,
+     "drop_pct": 0.9383111904096978,
+     "limit_pct": 1,
+     "complies": true
+    },
+    {
+     "circuit": "TG-4",
+     "phases": 3,
+     "ib_a": 19.846415503393384,
+     "length_m": 28,
+     "section_mm2": 4.0,
+     "power_factor": 0.8,
+     "drop_v": 4.57242247,
+     "drop_pct": 1.1431056175,
+     "limit_pct": 5,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-1",
+     "phases": 1,
+     "ib_a": 12.814645308924485,
+     "length_m": 30,
+     "section_mm2": 4.0,
+     "power_factor": 0.95,
+     "drop_v": 4.312856358146105,
+     "drop_pct": 1.8751549383243935,
+     "limit_pct": 3,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-2",
+     "phases": 1,
+     "ib_a": 26.570048309178745,
+     "length_m": 25,
+     "section_mm2": 6.0,
+     "power_factor": 0.9,
+     "drop_v": 4.74202081002797,
+     "drop_pct": 2.0617481782730303,
+     "limit_pct": 3,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-3",
+     "phases": 1,
+     "ib_a": 31.884057971014492,
+     "length_m": 22,
+     "section_mm2": 6.0,
+     "power_factor": 0.9,
+     "drop_v": 5.007573975389536,
+     "drop_pct": 2.17720607625632,
+     "limit_pct": 3,
+     "complies": true
+    },
+    {
+     "circuit": "TG-5",
+     "phases": 1,
+     "ib_a": 4.118993135011442,
+     "length_m": 50,
+     "section_mm2": 1.5,
+     "power_factor": 0.95,
+     "drop_v": 6.047610545901251,
+     "drop_pct": 2.629395889522283,
+     "limit_pct": 3,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-4",
+     "phases": 1,
+     "ib_a": 16.475972540045767,
+     "length_m": 38,
+     "section_mm2": 6.0,
+     "power_factor": 0.95,
+     "drop_v": 4.703068289105022,
+     "drop_pct": 2.044812299610879,
+     "limit_pct": 3,
+     "complies": true
+    },
+    {
+     "circuit": "TS1-5",
+     "phases": 1,
+     "ib_a": 23.18840579710145,
+     "length_m": 33,
+     "section_mm2": 6.0,
+     "power_factor": 0.9,
+     "drop_v": 5.462807973152221,
+     "drop_pct": 2.375133901370531,
+     "limit_pct": 3,
+     "complies": true
+    }
+   ],
+   "unit": "-",
+   "origin": "calculated",
+   "status": "preliminary"
+  }
+ ],
+ "requests": []
+}

@@ -1,0 +1,21 @@
+{
+  "note": "Plan symbols ported from EPC-291 (epc_draw plan-symbol, ADR 0006): unit primitives in [-0.5, 0.5], scaled by the symbol size at insertion, insertion point (0, 0).",
+  "symbols": {
+    "luminaire": [
+      {"t": "circle", "r": 0.5},
+      {"t": "line", "a": [-0.35, -0.35], "b": [0.35, 0.35]},
+      {"t": "line", "a": [-0.35, 0.35], "b": [0.35, -0.35]}
+    ],
+    "socket": [
+      {"t": "circle", "r": 0.5},
+      {"t": "line", "a": [-0.5, 0.0], "b": [0.5, 0.0]},
+      {"t": "line", "a": [0.0, 0.0], "b": [0.0, 0.5]}
+    ],
+    "socket_special": [
+      {"t": "circle", "r": 0.5},
+      {"t": "line", "a": [-0.5, 0.0], "b": [0.5, 0.0]},
+      {"t": "line", "a": [0.0, 0.0], "b": [0.0, 0.5]},
+      {"t": "circle", "r": 0.2}
+    ]
+  }
+}

@@ -6,12 +6,15 @@
   "design-basis",
   "single-line-diagram",
   "multi-line-diagram",
+  "room-plan",
   "sheet-list",
   "transmittal"
  ],
  "publish": {},
  "synthetic_data": true,
  "imports": [
-  "imports/low-voltage.json"
+  "imports/low-voltage-sockets.json",
+  "imports/low-voltage.json",
+  "imports/lighting.json"
  ]
 }

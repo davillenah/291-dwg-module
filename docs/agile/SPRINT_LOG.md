@@ -11,3 +11,6 @@
 - Open items CHG-001 to CHG-008 recorded; FND-001 and FND-002.
 - Modules `design-basis` and `single-line-diagram` with example `examples/office-building`; DXF blocks from SVG symbols (CHG-003 done); EP-001 stories done.
 - Modules `multi-line-diagram`, `sheet-list`, `transmittal`; shared `diagrams` package (scene, labels, render); CHG-015 opened.
+
+## 2026-12-14: floor plan of luminaires and socket outlets (CHG-016)
+New module `room-plan`: the luminaire positions of the lighting harness and the outlet positions of the low-voltage harness, read through the contract, drawn on one DXF plan with the plan symbols ported from EPC-291. The office example imports both handoffs. Open: CHG-017, the plan on an IRAM sheet.
