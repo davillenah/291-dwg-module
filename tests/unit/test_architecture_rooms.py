@@ -8,6 +8,7 @@ from drawingharness.modules.architecture_recognition.module import ArchitectureR
 from tests.support import EXAMPLES
 
 EXAMPLE = json.loads((EXAMPLES / "office-building" / "inputs" / "architecture-recognition.json").read_text(encoding="utf-8"))
+EXAMPLE.pop("rooms", None)  # each test says whether it asks for the rooms
 SETTINGS = rooms.RoomSettings(join_reach_factor=1.5, cells_per_wall=2, max_cells=400, min_area_m2=1.0)
 # a 8 x 4 m box of 0.2 m bands, split by a wall that stops 0.15 m short of the north wall
 BOX = [[0, 0, 8, 0, 0.2], [8, 0, 8, 4, 0.2], [8, 4, 0, 4, 0.2], [0, 4, 0, 0, 0.2], [5, 0, 5, 3.85, 0.2]]
