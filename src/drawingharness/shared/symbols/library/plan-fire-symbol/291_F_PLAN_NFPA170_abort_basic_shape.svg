@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_abort_basic_shape.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.3 -4 6.6 6.8" width="6.6mm" height="6.8mm" role="img" aria-label="Pulsador de aborto, forma básica">
+  <title>Pulsador de aborto, forma básica</title>
+  <g id="fire_abort_basic_shape" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <polygon points="-2.5,2.5 2.5,2.5 2.5,-2.5 -2.5,-2.5" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="-2.5" x2="0" y2="-3.7" stroke="#000000" stroke-width="0.18" />
+    <path d="M1.7207 -3.1575 A3 3 0 0 0 -1.7207 -3.1575" fill="none" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

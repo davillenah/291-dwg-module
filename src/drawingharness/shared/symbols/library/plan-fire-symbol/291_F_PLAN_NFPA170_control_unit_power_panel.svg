@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_control_unit_power_panel.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.3 -2.8 8.6 5.6" width="8.6mm" height="5.6mm" role="img" aria-label="Tablero de alimentación">
+  <title>Tablero de alimentación</title>
+  <g id="fire_control_unit_power_panel" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <polygon points="-4,2.5 4,2.5 4,-2.5 -4,-2.5" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-4" y1="1.4" x2="-2.9" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="-2.9" y1="2.5" x2="-0.4" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="-1.8" y1="2.5" x2="0.7" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="-0.7" y1="2.5" x2="1.8" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="0.4" y1="2.5" x2="2.9" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

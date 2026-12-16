@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_gas_detector.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.5 -3.071 8.152 7.892" width="8.152mm" height="7.892mm" role="img" aria-label="Detector de gas, forma básica; xx = gas">
+  <title>Detector de gas, forma básica; xx = gas</title>
+  <g id="fire_gas_detector" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <path d="M3.2 0 L1.6 -2.7713 L-1.6 -2.7713 L-3.2 0 L-1.6 2.7713 L1.6 2.7713 Z" fill="#000000" stroke="none" />
+    <text x="1.76" y="4.0712" font-size="1.8" text-anchor="start" fill="#000000">xx</text>
+    <path d="M-1.4 1.1 L1.4 1.1 L0 -1.5 Z" fill="#ffffff" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

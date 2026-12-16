@@ -5,10 +5,11 @@ label slots of the SVG are written again from the block, and the catalogue keeps
 (ports, titles, equivalences). Editing the SVG by hand is pointless: the next sync overwrites it, and a test fails
 while any SVG differs from what its DXF produces.
 
-Only what the library uses is read: LINE, LWPOLYLINE, TEXT, ATTDEF, SOLID and solid HATCH with straight polyline
-boundaries. Any other entity is an error that names it, so that no part of a drawing is dropped in silence.
+Only what the library uses is read: LINE, LWPOLYLINE, CIRCLE, ARC, TEXT, ATTDEF, SOLID and solid HATCH with straight
+polyline boundaries. Any other entity is an error that names it, so that no part of a drawing is dropped in silence.
 DXF axes have y up; SVG axes have y down, so every y changes sign.
 """
+import math
 import re
 from dataclasses import dataclass, field
 from xml.sax.saxutils import escape, quoteattr
@@ -24,7 +25,7 @@ PORT_RADIUS = 0.6
 ANCHORS = {0: "start", 1: "middle", 2: "end", 4: "middle"}
 BOLD_STYLES = ("ARIAL_BLACK",)
 SPECIAL = {"%%c": "\u2300", "%%d": "\u00b0", "%%p": "\u00b1"}
-DRAWN = {"LINE", "LWPOLYLINE", "TEXT", "ATTDEF", "SOLID", "HATCH"}
+DRAWN = {"LINE", "LWPOLYLINE", "CIRCLE", "ARC", "TEXT", "ATTDEF", "SOLID", "HATCH"}
 DIGITS = 4
 
 
@@ -161,6 +162,17 @@ def _drawing(entity, name):
             raise SymbolError(f"{name}.dxf: polylines with arcs (bulges) are not supported")
         tag = "polygon" if int(entity.get("70", "0")) & 1 else "polyline"
         return f'<{tag} points="{_points(_vertices(entity.codes))}" fill="none" {_stroke(entity)} />'
+    if kind == "CIRCLE":
+        return (f'<circle cx="{_n(entity.number("10"))}" cy="{_n(-entity.number("20"))}" r="{_n(entity.number("40"))}" '
+                f'fill="none" {_stroke(entity)} />')
+    if kind == "ARC":
+        (x0, y0), (x1, y1) = _arc_ends(entity)
+        sweep = (entity.number("51") - entity.number("50")) % 360
+        large = 1 if sweep > 180 else 0
+        r = _n(entity.number("40"))
+        # DXF arcs run anticlockwise with y up; with y down in SVG that is the negative sweep direction (flag 0)
+        return (f'<path d="M{_n(x0)} {_n(-y0)} A{r} {r} 0 {large} 0 {_n(x1)} {_n(-y1)}" fill="none" '
+                f'{_stroke(entity)} />')
     if kind == "SOLID":
         corners = [(entity.number(f"1{i}"), entity.number(f"2{i}")) for i in range(4)]
         ordered = [corners[0], corners[1], corners[3], corners[2]]
@@ -170,6 +182,23 @@ def _drawing(entity, name):
                         for b in _hatch_boundaries(entity, name))
         return f'<path d="{path}" fill="{_colour(entity)}" stroke="none" />'
     return _text(entity, decode_text(entity.get("1", "")))
+
+
+def _arc_ends(entity):
+    cx, cy, r = entity.number("10"), entity.number("20"), entity.number("40")
+    return tuple((cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a)))
+                 for a in (entity.number("50"), entity.number("51")))
+
+
+def _round_points(entity):
+    """Points that bound a circle or an arc: its ends and the quadrant points it passes through."""
+    cx, cy, r = entity.number("10"), entity.number("20"), entity.number("40")
+    if entity.kind == "CIRCLE":
+        return [(cx - r, cy), (cx + r, cy), (cx, cy - r), (cx, cy + r)]
+    start, sweep = entity.number("50"), (entity.number("51") - entity.number("50")) % 360
+    quadrants = [(cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a)))
+                 for a in (0, 90, 180, 270) if (a - start) % 360 <= sweep]
+    return list(_arc_ends(entity)) + quadrants
 
 
 def _examples(record):
@@ -189,6 +218,8 @@ def _extent(entities, ports):
             points = [p for b in _hatch_boundaries(e, "") for p in b]
         elif e.kind == "SOLID":
             points = [(e.number(f"1{i}"), e.number(f"2{i}")) for i in range(4)]
+        elif e.kind in ("CIRCLE", "ARC"):
+            points = _round_points(e)
         elif e.kind in ("TEXT", "ATTDEF"):
             points = [_text_position(e)]
         else:

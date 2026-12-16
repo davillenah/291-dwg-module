@@ -1,4 +1,5 @@
 """The standard-library DXF writer: structure, catalogue-driven layers and, when ezdxf is installed, readability."""
+import math
 import tempfile
 import unittest
 from pathlib import Path
@@ -96,6 +97,13 @@ class SymbolBlockTest(unittest.TestCase):
         x, y = _apply(m, (10, 0))
         self.assertAlmostEqual(x, 0, places=6)
         self.assertAlmostEqual(y, 40, places=6)
+
+    def test_a_circular_arc_of_a_path_is_followed(self):
+        from drawingharness.shared.dxf.svg_blocks import flatten_path
+        [(points, closed)] = flatten_path("M2 0 A2 2 0 0 0 0 -2", 2)
+        self.assertFalse(closed)
+        self.assertAlmostEqual(points[1][0], math.sqrt(2)); self.assertAlmostEqual(points[1][1], -math.sqrt(2))
+        self.assertAlmostEqual(points[-1][0], 0); self.assertAlmostEqual(points[-1][1], -2)
 
     def test_unsupported_transform_is_an_error(self):
         from drawingharness.shared.dxf.svg_blocks import transform_matrix

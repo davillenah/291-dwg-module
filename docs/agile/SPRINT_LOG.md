@@ -54,3 +54,6 @@ Counts and spacings are derived, every dimension of the survey is declared. Chec
 - The DXF is now the master drawing of each electrical symbol (CHG-029, ADR 0008): `harness.py symbols sync` writes
   the SVG and catalogue from it, and a test fails while any SVG is out of date. The DXFs, ignored by git until now
   (FND-005), are versioned.
+- Fire alarm plan symbols of NFPA 170 (CHG-030): the standard prints its symbols as pictures, so 181 of them (tables
+  8.2 to 8.5) were redrawn as DXF blocks from basic shapes and letters, and `symbols sync` wrote their SVGs. Circles and
+  arcs are now read from a DXF and followed by the SVG-to-DXF converter. The remaining NFPA 170 tables are CHG-031.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_air_sampling_piping.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.3 -0.75 8.6 1.5" width="8.6mm" height="1.5mm" role="img" aria-label="Cañería de detección por aspiración">
+  <title>Cañería de detección por aspiración</title>
+  <g id="fire_air_sampling_piping" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <line x1="-4" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="0.18" />
+    <path d="M0.45 0 L0.4414 -0.0878 L0.4157 -0.1722 L0.3742 -0.25 L0.3182 -0.3182 L0.25 -0.3742 L0.1722 -0.4157 L0.0878 -0.4414 L0 -0.45 L-0.0878 -0.4414 L-0.1722 -0.4157 L-0.25 -0.3742 L-0.3182 -0.3182 L-0.3742 -0.25 L-0.4157 -0.1722 L-0.4414 -0.0878 L-0.45 0 L-0.4414 0.0878 L-0.4157 0.1722 L-0.3742 0.25 L-0.3182 0.3182 L-0.25 0.3742 L-0.1722 0.4157 L-0.0878 0.4414 L0 0.45 L0.0878 0.4414 L0.1722 0.4157 L0.25 0.3742 L0.3182 0.3182 L0.3742 0.25 L0.4157 0.1722 L0.4414 0.0878 Z" fill="#000000" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

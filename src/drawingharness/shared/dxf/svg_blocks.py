@@ -10,7 +10,7 @@ from xml.etree import ElementTree
 from drawingharness.core.errors import DxfError
 
 SVG = "{http://www.w3.org/2000/svg}"
-TOKENS = re.compile(r"[MLCQZ]|-?\d*\.?\d+(?:e-?\d+)?")
+TOKENS = re.compile(r"[MLCQAZ]|-?\d*\.?\d+(?:e-?\d+)?")
 TRANSFORM = re.compile(r"(translate|rotate)\(([^)]*)\)")
 IDENTITY = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
 
@@ -55,12 +55,40 @@ def _bezier(points, segments):
     return out
 
 
+def _circular_arc(here, radius, large, sweep, end, segments):
+    """Points of a circular SVG arc from ``here`` to ``end``, excluding the first point."""
+    (x0, y0), (x1, y1) = here, end
+    half = math.dist(here, end) / 2
+    if half == 0:
+        return []
+    r = max(radius, half)
+    mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+    offset = math.sqrt(max(r * r - half * half, 0.0))
+    ux, uy = (y0 - y1) / (2 * half), (x1 - x0) / (2 * half)  # unit normal of the chord
+    side = 1 if large != sweep else -1
+    cx, cy = mx + side * offset * ux, my + side * offset * uy
+    a0, a1 = math.atan2(y0 - cy, x0 - cx), math.atan2(y1 - cy, x1 - cx)
+    turn = a1 - a0
+    if sweep and turn < 0:
+        turn += 2 * math.pi
+    if not sweep and turn > 0:
+        turn -= 2 * math.pi
+    return [(cx + r * math.cos(a0 + turn * k / segments), cy + r * math.sin(a0 + turn * k / segments))
+            for k in range(1, segments + 1)]
+
+
 def flatten_path(d, segments):
     """Polylines of a path as ``[(points, closed)]``."""
     tokens, i, shapes, current, start, here = TOKENS.findall(d), 0, [], [], None, (0.0, 0.0)
     while i < len(tokens):
         cmd = tokens[i]
         i += 1
+        if cmd == "A":  # circular arcs only: rx ry rotation large-arc sweep x y
+            rx, _, _, large, sweep, x, y = (float(t) for t in tokens[i:i + 7])
+            i += 7
+            current += _circular_arc(here, rx, int(large), int(sweep), (x, y), segments)
+            here = (x, y)
+            continue
         count = {"M": 1, "L": 1, "C": 3, "Q": 2, "Z": 0}[cmd]
         pts = [(float(tokens[i + 2 * k]), float(tokens[i + 2 * k + 1])) for k in range(count)]
         i += 2 * count

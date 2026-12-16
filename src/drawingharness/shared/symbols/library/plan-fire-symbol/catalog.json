@@ -1,0 +1,4864 @@
+{
+ "library": "PLAN_FIRE",
+ "category": "FIRE",
+ "domain": "fire-protection",
+ "diagram_type": "PLAN",
+ "version": "1.0.0",
+ "units": "mm",
+ "source": "NFPA 170 (2024), Standard for Fire Safety and Emergency Symbols",
+ "status": "pending review: redrawn from the pictures of the standard, sizes are drafting choices",
+ "symbols": [
+  {
+   "id": "fire_control_unit_basic_shape",
+   "file": "291_F_PLAN_NFPA170_control_unit_basic_shape.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.3,
+    "y": -2.8,
+    "w": 8.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 8.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Control unit, basic shape",
+    "es": "Unidad de control, forma básica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_control_unit_asdp",
+   "file": "291_F_PLAN_NFPA170_control_unit_asdp.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Air sampling detection panel",
+    "es": "Panel de detección por aspiración"
+   },
+   "fixed_texts": [
+    "ASDP"
+   ]
+  },
+  {
+   "id": "fire_control_unit_amp",
+   "file": "291_F_PLAN_NFPA170_control_unit_amp.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Amplifier rack",
+    "es": "Rack de amplificadores"
+   },
+   "fixed_texts": [
+    "AMP"
+   ]
+  },
+  {
+   "id": "fire_control_unit_arcm",
+   "file": "291_F_PLAN_NFPA170_control_unit_arcm.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Area of refuge emergency communication system, master unit",
+    "es": "Comunicación de emergencia del área de refugio, unidad maestra"
+   },
+   "fixed_texts": [
+    "ARCM"
+   ]
+  },
+  {
+   "id": "fire_control_unit_arcr",
+   "file": "291_F_PLAN_NFPA170_control_unit_arcr.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Area of refuge emergency communication system, remote unit",
+    "es": "Comunicación de emergencia del área de refugio, unidad remota"
+   },
+   "fixed_texts": [
+    "ARCR"
+   ]
+  },
+  {
+   "id": "fire_control_unit_acu",
+   "file": "291_F_PLAN_NFPA170_control_unit_acu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Autonomous control unit",
+    "es": "Unidad de control autónoma"
+   },
+   "fixed_texts": [
+    "ACU"
+   ]
+  },
+  {
+   "id": "fire_control_unit_aux",
+   "file": "291_F_PLAN_NFPA170_control_unit_aux.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Auxiliary equipment panel",
+    "es": "Panel de equipos auxiliares"
+   },
+   "fixed_texts": [
+    "AUX"
+   ]
+  },
+  {
+   "id": "fire_control_unit_batt",
+   "file": "291_F_PLAN_NFPA170_control_unit_batt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Battery cabinet",
+    "es": "Gabinete de baterías"
+   },
+   "fixed_texts": [
+    "BATT"
+   ]
+  },
+  {
+   "id": "fire_control_unit_crt",
+   "file": "291_F_PLAN_NFPA170_control_unit_crt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Cathode ray tube",
+    "es": "Monitor de tubo de rayos catódicos"
+   },
+   "fixed_texts": [
+    "CRT"
+   ]
+  },
+  {
+   "id": "fire_control_unit_hvac",
+   "file": "291_F_PLAN_NFPA170_control_unit_hvac.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Control panel for heating, ventilation, air conditioning, exhaust and stairwell pressurization",
+    "es": "Panel de control de calefacción, ventilación, aire acondicionado, extracción y presurización de escaleras"
+   },
+   "fixed_texts": [
+    "HVAC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_dacr",
+   "file": "291_F_PLAN_NFPA170_control_unit_dacr.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Digital alarm communicator receiver",
+    "es": "Receptor comunicador digital de alarmas"
+   },
+   "fixed_texts": [
+    "DACR"
+   ]
+  },
+  {
+   "id": "fire_control_unit_dact",
+   "file": "291_F_PLAN_NFPA170_control_unit_dact.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Digital alarm communicator transmitter",
+    "es": "Transmisor comunicador digital de alarmas"
+   },
+   "fixed_texts": [
+    "DACT"
+   ]
+  },
+  {
+   "id": "fire_control_unit_esr",
+   "file": "291_F_PLAN_NFPA170_control_unit_esr.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Elevator status/recall",
+    "es": "Estado y llamada de ascensores"
+   },
+   "fixed_texts": [
+    "ESR"
+   ]
+  },
+  {
+   "id": "fire_control_unit_eccu",
+   "file": "291_F_PLAN_NFPA170_control_unit_eccu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Emergency communications control unit",
+    "es": "Unidad de control de comunicaciones de emergencia"
+   },
+   "fixed_texts": [
+    "ECCU"
+   ]
+  },
+  {
+   "id": "fire_control_unit_faa",
+   "file": "291_F_PLAN_NFPA170_control_unit_faa.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm annunciator",
+    "es": "Anunciador de alarma de incendio"
+   },
+   "fixed_texts": [
+    "FAA"
+   ]
+  },
+  {
+   "id": "fire_control_unit_fac",
+   "file": "291_F_PLAN_NFPA170_control_unit_fac.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm communicator",
+    "es": "Comunicador de alarma de incendio"
+   },
+   "fixed_texts": [
+    "FAC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_facp",
+   "file": "291_F_PLAN_NFPA170_control_unit_facp.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm control panel (legacy symbol for FACU)",
+    "es": "Panel de control de alarma de incendio (símbolo anterior de FACU)"
+   },
+   "fixed_texts": [
+    "FACP"
+   ]
+  },
+  {
+   "id": "fire_control_unit_facu",
+   "file": "291_F_PLAN_NFPA170_control_unit_facu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm control unit; a D subscript marks a dedicated unit",
+    "es": "Central de alarma de incendio; subíndice D si es dedicada"
+   },
+   "fixed_texts": [
+    "FACU"
+   ]
+  },
+  {
+   "id": "fire_control_unit_fadc",
+   "file": "291_F_PLAN_NFPA170_control_unit_fadc.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm documentation cabinet",
+    "es": "Gabinete de documentación de alarma de incendio"
+   },
+   "fixed_texts": [
+    "FADC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_wkst",
+   "file": "291_F_PLAN_NFPA170_control_unit_wkst.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm system workstation",
+    "es": "Estación de trabajo del sistema de alarma"
+   },
+   "fixed_texts": [
+    "WKST"
+   ]
+  },
+  {
+   "id": "fire_control_unit_fatc",
+   "file": "291_F_PLAN_NFPA170_control_unit_fatc.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm terminal cabinet",
+    "es": "Gabinete de borneras de alarma de incendio"
+   },
+   "fixed_texts": [
+    "FATC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_tpr",
+   "file": "291_F_PLAN_NFPA170_control_unit_tpr.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -5.35,
+    "y": -2.8,
+    "w": 10.7,
+    "h": 5.6
+   },
+   "size": {
+    "w": 10.7,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm transponder; n = transponder number",
+    "es": "Transpondedor de alarma; n = número"
+   },
+   "fixed_texts": [
+    "TPR n"
+   ]
+  },
+  {
+   "id": "fire_control_unit_ffi",
+   "file": "291_F_PLAN_NFPA170_control_unit_ffi.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Firefighter interface",
+    "es": "Interfaz para bomberos"
+   },
+   "fixed_texts": [
+    "FFI"
+   ]
+  },
+  {
+   "id": "fire_control_unit_fscp",
+   "file": "291_F_PLAN_NFPA170_control_unit_fscp.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 11.992,
+    "h": 7.65
+   },
+   "size": {
+    "w": 11.992,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire suppression control panel (legacy symbol for FSCU); xx = suppression type",
+    "es": "Panel de control de extinción (símbolo anterior de FSCU); xx = tipo de extinción"
+   },
+   "fixed_texts": [
+    "FSCP",
+    "xx"
+   ]
+  },
+  {
+   "id": "fire_control_unit_fscu",
+   "file": "291_F_PLAN_NFPA170_control_unit_fscu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 11.992,
+    "h": 7.65
+   },
+   "size": {
+    "w": 11.992,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire suppression control unit; xx = suppression type",
+    "es": "Unidad de control de extinción; xx = tipo de extinción"
+   },
+   "fixed_texts": [
+    "FSCU",
+    "xx"
+   ]
+  },
+  {
+   "id": "fire_control_unit_gap",
+   "file": "291_F_PLAN_NFPA170_control_unit_gap.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Graphic annunciator panel",
+    "es": "Panel anunciador gráfico"
+   },
+   "fixed_texts": [
+    "GAP"
+   ]
+  },
+  {
+   "id": "fire_control_unit_lcd",
+   "file": "291_F_PLAN_NFPA170_control_unit_lcd.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "LCD annunciator/display",
+    "es": "Anunciador o pantalla LCD"
+   },
+   "fixed_texts": [
+    "LCD"
+   ]
+  },
+  {
+   "id": "fire_control_unit_mfacu",
+   "file": "291_F_PLAN_NFPA170_control_unit_mfacu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -5.35,
+    "y": -2.8,
+    "w": 10.7,
+    "h": 5.6
+   },
+   "size": {
+    "w": 10.7,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Master fire alarm control unit",
+    "es": "Central maestra de alarma de incendio"
+   },
+   "fixed_texts": [
+    "MFACU"
+   ]
+  },
+  {
+   "id": "fire_control_unit_nac",
+   "file": "291_F_PLAN_NFPA170_control_unit_nac.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -5.35,
+    "y": -2.8,
+    "w": 10.7,
+    "h": 5.6
+   },
+   "size": {
+    "w": 10.7,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Notification circuit power booster, extender panel; n = unit number",
+    "es": "Fuente de refuerzo de circuitos de notificación; n = número de unidad"
+   },
+   "fixed_texts": [
+    "NAC n"
+   ]
+  },
+  {
+   "id": "fire_control_unit_power_panel",
+   "file": "291_F_PLAN_NFPA170_control_unit_power_panel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.3,
+    "y": -2.8,
+    "w": 8.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 8.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Power panel",
+    "es": "Tablero de alimentación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_control_unit_pre",
+   "file": "291_F_PLAN_NFPA170_control_unit_pre.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Preaction system/control unit",
+    "es": "Unidad de control de preacción"
+   },
+   "fixed_texts": [
+    "PRE"
+   ]
+  },
+  {
+   "id": "fire_control_unit_prn",
+   "file": "291_F_PLAN_NFPA170_control_unit_prn.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Printer",
+    "es": "Impresora"
+   },
+   "fixed_texts": [
+    "PRN"
+   ]
+  },
+  {
+   "id": "fire_control_unit_ppcu",
+   "file": "291_F_PLAN_NFPA170_control_unit_ppcu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Protected premises control unit (local)",
+    "es": "Unidad de control del local protegido"
+   },
+   "fixed_texts": [
+    "PPCU"
+   ]
+  },
+  {
+   "id": "fire_control_unit_pp",
+   "file": "291_F_PLAN_NFPA170_control_unit_pp.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Purge panel",
+    "es": "Panel de purga"
+   },
+   "fixed_texts": [
+    "PP"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rp",
+   "file": "291_F_PLAN_NFPA170_control_unit_rp.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Relay panel",
+    "es": "Panel de relés"
+   },
+   "fixed_texts": [
+    "RP"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 12.4,
+    "h": 5.6
+   },
+   "size": {
+    "w": 12.4,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service fire alarm control unit",
+    "es": "Central de alarma con servicio de disparo"
+   },
+   "fixed_texts": [
+    "RSFACU"
+   ]
+  },
+  {
+   "id": "fire_control_unit_mic",
+   "file": "291_F_PLAN_NFPA170_control_unit_mic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Remote voice evacuation microphone",
+    "es": "Micrófono remoto de evacuación por voz"
+   },
+   "fixed_texts": [
+    "MIC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_evac_amplifier",
+   "file": "291_F_PLAN_NFPA170_control_unit_evac_amplifier.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 12.4,
+    "h": 5.6
+   },
+   "size": {
+    "w": 12.4,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Remotely located evacuation amplifier cabinet",
+    "es": "Gabinete remoto de amplificadores de evacuación"
+   },
+   "fixed_texts": [
+    "EVAC n"
+   ]
+  },
+  {
+   "id": "fire_control_unit_scp",
+   "file": "291_F_PLAN_NFPA170_control_unit_scp.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke control panel",
+    "es": "Panel de control de humo"
+   },
+   "fixed_texts": [
+    "SCP"
+   ]
+  },
+  {
+   "id": "fire_control_unit_sap",
+   "file": "291_F_PLAN_NFPA170_control_unit_sap.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Sprinkler alarm panel",
+    "es": "Panel de alarma de rociadores"
+   },
+   "fixed_texts": [
+    "SAP"
+   ]
+  },
+  {
+   "id": "fire_control_unit_ups",
+   "file": "291_F_PLAN_NFPA170_control_unit_ups.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Uninterruptible power supply",
+    "es": "Fuente de alimentación ininterrumpida"
+   },
+   "fixed_texts": [
+    "UPS"
+   ]
+  },
+  {
+   "id": "fire_control_unit_evac",
+   "file": "291_F_PLAN_NFPA170_control_unit_evac.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Voice evacuation control unit",
+    "es": "Unidad de control de evacuación por voz"
+   },
+   "fixed_texts": [
+    "EVAC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_wcu",
+   "file": "291_F_PLAN_NFPA170_control_unit_wcu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wireless control unit",
+    "es": "Unidad de control inalámbrica"
+   },
+   "fixed_texts": [
+    "WCU"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_aerosol",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_aerosol.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 14.096,
+    "h": 7.65
+   },
+   "size": {
+    "w": 14.096,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, aerosol",
+    "es": "Central con servicio de disparo, aerosol"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "A"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_co2",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_co2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 16.688,
+    "h": 7.65
+   },
+   "size": {
+    "w": 16.688,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, carbon dioxide",
+    "es": "Central con servicio de disparo, dióxido de carbono"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "CO₂"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_clean_agent",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_clean_agent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 15.392,
+    "h": 7.65
+   },
+   "size": {
+    "w": 15.392,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, clean agent",
+    "es": "Central con servicio de disparo, agente limpio"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "CA"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_deluge",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_deluge.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 15.392,
+    "h": 7.65
+   },
+   "size": {
+    "w": 15.392,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, deluge fire sprinkler",
+    "es": "Central con servicio de disparo, rociadores de diluvio"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "DL"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_dry_chemical",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_dry_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 15.392,
+    "h": 7.65
+   },
+   "size": {
+    "w": 15.392,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, dry chemical",
+    "es": "Central con servicio de disparo, polvo químico seco"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "DC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_foam",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_foam.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 15.392,
+    "h": 7.65
+   },
+   "size": {
+    "w": 15.392,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, foam",
+    "es": "Central con servicio de disparo, espuma"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "FO"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_halon",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_halon.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 15.392,
+    "h": 7.65
+   },
+   "size": {
+    "w": 15.392,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, halon",
+    "es": "Central con servicio de disparo, halón"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "HL"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_hybrid",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_hybrid.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 15.392,
+    "h": 7.65
+   },
+   "size": {
+    "w": 15.392,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, hybrid (water and inert gas) fire-extinguishing systems",
+    "es": "Central con servicio de disparo, sistemas híbridos de extinción (agua y gas inerte)"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "HY"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_water_mist",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_water_mist.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 15.392,
+    "h": 7.65
+   },
+   "size": {
+    "w": 15.392,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, water mist",
+    "es": "Central con servicio de disparo, agua nebulizada"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "WM"
+   ]
+  },
+  {
+   "id": "fire_control_unit_rsfacu_wet_chemical",
+   "file": "291_F_PLAN_NFPA170_control_unit_rsfacu_wet_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -6.2,
+    "y": -2.8,
+    "w": 15.392,
+    "h": 7.65
+   },
+   "size": {
+    "w": 15.392,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing service control unit, wet chemical",
+    "es": "Central con servicio de disparo, químico húmedo"
+   },
+   "fixed_texts": [
+    "RSFACU",
+    "WC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_faci",
+   "file": "291_F_PLAN_NFPA170_control_unit_faci.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm control interface",
+    "es": "Interfaz de control de alarma de incendio"
+   },
+   "fixed_texts": [
+    "FACI"
+   ]
+  },
+  {
+   "id": "fire_control_unit_fpc",
+   "file": "291_F_PLAN_NFPA170_control_unit_fpc.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire pump controller",
+    "es": "Tablero de control de la bomba de incendio"
+   },
+   "fixed_texts": [
+    "FPC"
+   ]
+  },
+  {
+   "id": "fire_control_unit_mns",
+   "file": "291_F_PLAN_NFPA170_control_unit_mns.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Mass notification system interface",
+    "es": "Interfaz del sistema de notificación masiva"
+   },
+   "fixed_texts": [
+    "MNS"
+   ]
+  },
+  {
+   "id": "fire_control_unit_ocu",
+   "file": "291_F_PLAN_NFPA170_control_unit_ocu.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "control units",
+   "standard_table": "8.2",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Operating control unit",
+    "es": "Unidad de control de operación"
+   },
+   "fixed_texts": [
+    "OCU"
+   ]
+  },
+  {
+   "id": "fire_abort_basic_shape",
+   "file": "291_F_PLAN_NFPA170_abort_basic_shape.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Abort switch, basic shape",
+    "es": "Pulsador de aborto, forma básica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_abort_switch",
+   "file": "291_F_PLAN_NFPA170_abort_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Abort switch",
+    "es": "Pulsador de aborto"
+   },
+   "fixed_texts": [
+    "A"
+   ]
+  },
+  {
+   "id": "fire_abort_aerosol",
+   "file": "291_F_PLAN_NFPA170_abort_aerosol.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Aerosol release abort station",
+    "es": "Estación de aborto de descarga de aerosol"
+   },
+   "fixed_texts": [
+    "AR"
+   ]
+  },
+  {
+   "id": "fire_release_clean_agent",
+   "file": "291_F_PLAN_NFPA170_release_clean_agent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, clean agent",
+    "es": "Estación de disparo, agente limpio"
+   },
+   "fixed_texts": [
+    "CA"
+   ]
+  },
+  {
+   "id": "fire_release_deluge",
+   "file": "291_F_PLAN_NFPA170_release_deluge.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, deluge fire sprinkler",
+    "es": "Estación de disparo, rociadores de diluvio"
+   },
+   "fixed_texts": [
+    "DL"
+   ]
+  },
+  {
+   "id": "fire_release_dry_chemical",
+   "file": "291_F_PLAN_NFPA170_release_dry_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, dry chemical",
+    "es": "Estación de disparo, polvo químico seco"
+   },
+   "fixed_texts": [
+    "DC"
+   ]
+  },
+  {
+   "id": "fire_release_foam",
+   "file": "291_F_PLAN_NFPA170_release_foam.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, foam",
+    "es": "Estación de disparo, espuma"
+   },
+   "fixed_texts": [
+    "FO"
+   ]
+  },
+  {
+   "id": "fire_release_halon",
+   "file": "291_F_PLAN_NFPA170_release_halon.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, halon",
+    "es": "Estación de disparo, halón"
+   },
+   "fixed_texts": [
+    "HL"
+   ]
+  },
+  {
+   "id": "fire_release_hybrid",
+   "file": "291_F_PLAN_NFPA170_release_hybrid.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, hybrid (water and inert gas) fire-extinguishing systems",
+    "es": "Estación de disparo, sistemas híbridos de extinción (agua y gas inerte)"
+   },
+   "fixed_texts": [
+    "HY"
+   ]
+  },
+  {
+   "id": "fire_release_preaction",
+   "file": "291_F_PLAN_NFPA170_release_preaction.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.65,
+    "y": -4.0,
+    "w": 7.3,
+    "h": 6.8
+   },
+   "size": {
+    "w": 7.3,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, preaction",
+    "es": "Estación de disparo, preacción"
+   },
+   "fixed_texts": [
+    "PRE"
+   ]
+  },
+  {
+   "id": "fire_release_water_mist",
+   "file": "291_F_PLAN_NFPA170_release_water_mist.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, water mist",
+    "es": "Estación de disparo, agua nebulizada"
+   },
+   "fixed_texts": [
+    "WM"
+   ]
+  },
+  {
+   "id": "fire_release_wet_chemical",
+   "file": "291_F_PLAN_NFPA170_release_wet_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Releasing station, wet chemical",
+    "es": "Estación de disparo, químico húmedo"
+   },
+   "fixed_texts": [
+    "WC"
+   ]
+  },
+  {
+   "id": "fire_manual_releasing_station",
+   "file": "291_F_PLAN_NFPA170_manual_releasing_station.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -4.0,
+    "w": 6.6,
+    "h": 6.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual releasing station",
+    "es": "Estación de disparo manual"
+   },
+   "fixed_texts": [
+    "M"
+   ]
+  },
+  {
+   "id": "fire_addressable_input_module",
+   "file": "291_F_PLAN_NFPA170_addressable_input_module.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Addressable input monitor module",
+    "es": "Módulo direccionable de entrada"
+   },
+   "fixed_texts": [
+    "AIM"
+   ]
+  },
+  {
+   "id": "fire_addressable_io_module",
+   "file": "291_F_PLAN_NFPA170_addressable_io_module.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 7.892
+   },
+   "size": {
+    "w": 7.0,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Addressable input/output module; # = number of inputs and outputs",
+    "es": "Módulo direccionable de entradas y salidas; # = cantidad"
+   },
+   "fixed_texts": [
+    "AIO",
+    "#"
+   ]
+  },
+  {
+   "id": "fire_addressable_output_module",
+   "file": "291_F_PLAN_NFPA170_addressable_output_module.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Addressable output control module",
+    "es": "Módulo direccionable de salida"
+   },
+   "fixed_texts": [
+    "AOM"
+   ]
+  },
+  {
+   "id": "fire_isolation_module",
+   "file": "291_F_PLAN_NFPA170_isolation_module.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Isolation module",
+    "es": "Módulo aislador"
+   },
+   "fixed_texts": [
+    "IM"
+   ]
+  },
+  {
+   "id": "fire_detector_basic_shape",
+   "file": "291_F_PLAN_NFPA170_detector_basic_shape.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Automatic detection and supervisory devices, basic shape",
+    "es": "Dispositivos de detección automática y supervisión, forma básica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_flame_detector",
+   "file": "291_F_PLAN_NFPA170_flame_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Flame detector, basic shape; xx = detection type",
+    "es": "Detector de llama, forma básica; xx = tipo"
+   },
+   "fixed_texts": [
+    "xx"
+   ]
+  },
+  {
+   "id": "fire_flame_uv_ir",
+   "file": "291_F_PLAN_NFPA170_flame_uv_ir.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 12.04,
+    "h": 7.892
+   },
+   "size": {
+    "w": 12.04,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Combination ultraviolet/infrared flame detector",
+    "es": "Detector de llama combinado UV/IR"
+   },
+   "fixed_texts": [
+    "UV/IR"
+   ]
+  },
+  {
+   "id": "fire_flame_ir",
+   "file": "291_F_PLAN_NFPA170_flame_ir.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Infrared flame detector",
+    "es": "Detector de llama infrarrojo"
+   },
+   "fixed_texts": [
+    "IR"
+   ]
+  },
+  {
+   "id": "fire_flame_uv",
+   "file": "291_F_PLAN_NFPA170_flame_uv.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Ultraviolet flame detector",
+    "es": "Detector de llama ultravioleta"
+   },
+   "fixed_texts": [
+    "UV"
+   ]
+  },
+  {
+   "id": "fire_flame_visible",
+   "file": "291_F_PLAN_NFPA170_flame_visible.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Visible radiation detector",
+    "es": "Detector de radiación visible"
+   },
+   "fixed_texts": [
+    "VR"
+   ]
+  },
+  {
+   "id": "fire_gas_detector",
+   "file": "291_F_PLAN_NFPA170_gas_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Gas detector/sensor, basic shape; xx = gas type",
+    "es": "Detector de gas, forma básica; xx = gas"
+   },
+   "fixed_texts": [
+    "xx"
+   ]
+  },
+  {
+   "id": "fire_gas_co2",
+   "file": "291_F_PLAN_NFPA170_gas_co2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 9.448,
+    "h": 7.892
+   },
+   "size": {
+    "w": 9.448,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Carbon dioxide detector",
+    "es": "Detector de dióxido de carbono"
+   },
+   "fixed_texts": [
+    "CO₂"
+   ]
+  },
+  {
+   "id": "fire_gas_co",
+   "file": "291_F_PLAN_NFPA170_gas_co.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Carbon monoxide detector",
+    "es": "Detector de monóxido de carbono"
+   },
+   "fixed_texts": [
+    "CO"
+   ]
+  },
+  {
+   "id": "fire_gas_fuel",
+   "file": "291_F_PLAN_NFPA170_gas_fuel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fuel gas detector",
+    "es": "Detector de gas combustible"
+   },
+   "fixed_texts": [
+    "FG"
+   ]
+  },
+  {
+   "id": "fire_gas_hcl",
+   "file": "291_F_PLAN_NFPA170_gas_hcl.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 9.448,
+    "h": 7.892
+   },
+   "size": {
+    "w": 9.448,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hydrogen chloride detector",
+    "es": "Detector de cloruro de hidrógeno"
+   },
+   "fixed_texts": [
+    "HCL"
+   ]
+  },
+  {
+   "id": "fire_gas_methane",
+   "file": "291_F_PLAN_NFPA170_gas_methane.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 9.448,
+    "h": 7.892
+   },
+   "size": {
+    "w": 9.448,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Methane detector",
+    "es": "Detector de metano"
+   },
+   "fixed_texts": [
+    "CH₄"
+   ]
+  },
+  {
+   "id": "fire_gas_oxygen",
+   "file": "291_F_PLAN_NFPA170_gas_oxygen.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Oxygen detector",
+    "es": "Detector de oxígeno"
+   },
+   "fixed_texts": [
+    "O₂"
+   ]
+  },
+  {
+   "id": "fire_heat_detector",
+   "file": "291_F_PLAN_NFPA170_heat_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Heat detector/sensor, basic shape; xx = type",
+    "es": "Detector de temperatura, forma básica; xx = tipo"
+   },
+   "fixed_texts": [
+    "H",
+    "xx"
+   ]
+  },
+  {
+   "id": "fire_heat_rate_fixed",
+   "file": "291_F_PLAN_NFPA170_heat_rate_fixed.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 9.448,
+    "h": 7.892
+   },
+   "size": {
+    "w": 9.448,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Combination rate of rise/fixed temperature heat detector",
+    "es": "Detector termovelocimétrico y de temperatura fija"
+   },
+   "fixed_texts": [
+    "H",
+    "R/F"
+   ]
+  },
+  {
+   "id": "fire_heat_fixed",
+   "file": "291_F_PLAN_NFPA170_heat_fixed.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 7.892
+   },
+   "size": {
+    "w": 7.0,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fixed temperature heat detector",
+    "es": "Detector de temperatura fija"
+   },
+   "fixed_texts": [
+    "H",
+    "F"
+   ]
+  },
+  {
+   "id": "fire_heat_line",
+   "file": "291_F_PLAN_NFPA170_heat_line.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 11.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 11.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Line type heat detector",
+    "es": "Detector de temperatura lineal"
+   },
+   "fixed_texts": [
+    "H"
+   ]
+  },
+  {
+   "id": "fire_heat_thermal",
+   "file": "291_F_PLAN_NFPA170_heat_thermal.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Heat detector/sensor (thermal detection)",
+    "es": "Detector de temperatura (detección térmica)"
+   },
+   "fixed_texts": [
+    "H"
+   ]
+  },
+  {
+   "id": "fire_heat_rate_compensation",
+   "file": "291_F_PLAN_NFPA170_heat_rate_compensation.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 9.448,
+    "h": 7.892
+   },
+   "size": {
+    "w": 9.448,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Rate compensation heat detector",
+    "es": "Detector de temperatura compensado"
+   },
+   "fixed_texts": [
+    "H",
+    "R/C"
+   ]
+  },
+  {
+   "id": "fire_heat_rate_of_rise",
+   "file": "291_F_PLAN_NFPA170_heat_rate_of_rise.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 7.892
+   },
+   "size": {
+    "w": 7.0,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Rate of rise heat detector",
+    "es": "Detector termovelocimétrico"
+   },
+   "fixed_texts": [
+    "H",
+    "R"
+   ]
+  },
+  {
+   "id": "fire_end_of_line_capacitor",
+   "file": "291_F_PLAN_NFPA170_end_of_line_capacitor.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 8.996,
+    "h": 7.65
+   },
+   "size": {
+    "w": 8.996,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "End of line device, capacitor",
+    "es": "Fin de línea, capacitor"
+   },
+   "fixed_texts": [
+    "EOL",
+    "C"
+   ]
+  },
+  {
+   "id": "fire_end_of_line_diode",
+   "file": "291_F_PLAN_NFPA170_end_of_line_diode.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 8.996,
+    "h": 7.65
+   },
+   "size": {
+    "w": 8.996,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "End of line device, diode",
+    "es": "Fin de línea, diodo"
+   },
+   "fixed_texts": [
+    "EOL",
+    "D"
+   ]
+  },
+  {
+   "id": "fire_end_of_line_relay",
+   "file": "291_F_PLAN_NFPA170_end_of_line_relay.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 10.292,
+    "h": 7.65
+   },
+   "size": {
+    "w": 10.292,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "End of line device, relay",
+    "es": "Fin de línea, relé"
+   },
+   "fixed_texts": [
+    "EOL",
+    "Rl"
+   ]
+  },
+  {
+   "id": "fire_end_of_line_resistor",
+   "file": "291_F_PLAN_NFPA170_end_of_line_resistor.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 10.292,
+    "h": 7.65
+   },
+   "size": {
+    "w": 10.292,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "End of line device, resistor",
+    "es": "Fin de línea, resistencia"
+   },
+   "fixed_texts": [
+    "EOL",
+    "Re"
+   ]
+  },
+  {
+   "id": "fire_flow_switch",
+   "file": "291_F_PLAN_NFPA170_flow_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Flow detector/switch",
+    "es": "Detector o interruptor de flujo"
+   },
+   "fixed_texts": [
+    "WF"
+   ]
+  },
+  {
+   "id": "fire_high_temperature_switch",
+   "file": "291_F_PLAN_NFPA170_high_temperature_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "High temperature switch",
+    "es": "Interruptor de alta temperatura"
+   },
+   "fixed_texts": [
+    "HT"
+   ]
+  },
+  {
+   "id": "fire_level_switch",
+   "file": "291_F_PLAN_NFPA170_level_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Level detector/switch",
+    "es": "Detector o interruptor de nivel"
+   },
+   "fixed_texts": [
+    "LS"
+   ]
+  },
+  {
+   "id": "fire_low_temperature_switch",
+   "file": "291_F_PLAN_NFPA170_low_temperature_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Low temperature switch",
+    "es": "Interruptor de baja temperatura"
+   },
+   "fixed_texts": [
+    "LT"
+   ]
+  },
+  {
+   "id": "fire_main_reserve",
+   "file": "291_F_PLAN_NFPA170_main_reserve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Main/reserve",
+    "es": "Principal y reserva"
+   },
+   "fixed_texts": [
+    "MR"
+   ]
+  },
+  {
+   "id": "fire_maintenance_switch",
+   "file": "291_F_PLAN_NFPA170_maintenance_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Maintenance/disconnect switch",
+    "es": "Interruptor de mantenimiento o desconexión"
+   },
+   "fixed_texts": [
+    "MD"
+   ]
+  },
+  {
+   "id": "fire_output_relay",
+   "file": "291_F_PLAN_NFPA170_output_relay.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Non-addressable output relay",
+    "es": "Relé de salida no direccionable"
+   },
+   "fixed_texts": [
+    "RL"
+   ]
+  },
+  {
+   "id": "fire_pressure_switch",
+   "file": "291_F_PLAN_NFPA170_pressure_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pressure detector/switch",
+    "es": "Detector o interruptor de presión"
+   },
+   "fixed_texts": [
+    "PS"
+   ]
+  },
+  {
+   "id": "fire_solenoid_valve",
+   "file": "291_F_PLAN_NFPA170_solenoid_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -5.2,
+    "w": 6.6,
+    "h": 7.0
+   },
+   "size": {
+    "w": 6.6,
+    "h": 7.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Solenoid valve",
+    "es": "Válvula solenoide"
+   },
+   "fixed_texts": [
+    "SOV"
+   ]
+  },
+  {
+   "id": "fire_supervised_solenoid_valve",
+   "file": "291_F_PLAN_NFPA170_supervised_solenoid_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -7.842,
+    "w": 7.0,
+    "h": 9.642
+   },
+   "size": {
+    "w": 7.0,
+    "h": 9.642
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Supervised solenoid valve",
+    "es": "Válvula solenoide supervisada"
+   },
+   "fixed_texts": [
+    "SOV"
+   ]
+  },
+  {
+   "id": "fire_surge_suppressor",
+   "file": "291_F_PLAN_NFPA170_surge_suppressor.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Surge suppressor",
+    "es": "Supresor de sobretensiones"
+   },
+   "fixed_texts": [
+    "SS"
+   ]
+  },
+  {
+   "id": "fire_temperature_supervisory_switch",
+   "file": "291_F_PLAN_NFPA170_temperature_supervisory_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Temperature supervisory switch",
+    "es": "Interruptor de supervisión de temperatura"
+   },
+   "fixed_texts": [
+    "TSS"
+   ]
+  },
+  {
+   "id": "fire_transfer_switch_automatic",
+   "file": "291_F_PLAN_NFPA170_transfer_switch_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.471,
+    "w": 9.448,
+    "h": 8.292
+   },
+   "size": {
+    "w": 9.448,
+    "h": 8.292
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Automatic transfer switch with handle",
+    "es": "Conmutador de transferencia automática con manija"
+   },
+   "fixed_texts": [
+    "ATS"
+   ]
+  },
+  {
+   "id": "fire_transfer_switch_manual",
+   "file": "291_F_PLAN_NFPA170_transfer_switch_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 9.888,
+    "h": 7.65
+   },
+   "size": {
+    "w": 9.888,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual transfer switch with handle",
+    "es": "Conmutador de transferencia manual con manija"
+   },
+   "fixed_texts": [
+    "MTS"
+   ]
+  },
+  {
+   "id": "fire_valve_supervisory_switch",
+   "file": "291_F_PLAN_NFPA170_valve_supervisory_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Valve supervisory switch",
+    "es": "Interruptor de supervisión de válvula"
+   },
+   "fixed_texts": [
+    "VS"
+   ]
+  },
+  {
+   "id": "fire_valve_integral_supervisory_switch",
+   "file": "291_F_PLAN_NFPA170_valve_integral_supervisory_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -2.8,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Valve with integral supervisory switch",
+    "es": "Válvula con interruptor de supervisión incorporado"
+   },
+   "fixed_texts": [
+    "VS"
+   ]
+  },
+  {
+   "id": "fire_water_detector",
+   "file": "291_F_PLAN_NFPA170_water_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water detector",
+    "es": "Detector de agua"
+   },
+   "fixed_texts": [
+    "W"
+   ]
+  },
+  {
+   "id": "fire_manual_station_basic_shape",
+   "file": "291_F_PLAN_NFPA170_manual_station_basic_shape.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, basic shape",
+    "es": "Estación manual, forma básica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_manual_station_aerosol",
+   "file": "291_F_PLAN_NFPA170_manual_station_aerosol.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, aerosol",
+    "es": "Estación manual, aerosol"
+   },
+   "fixed_texts": [
+    "A"
+   ]
+  },
+  {
+   "id": "fire_manual_station_co2",
+   "file": "291_F_PLAN_NFPA170_manual_station_co2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, carbon dioxide",
+    "es": "Estación manual, dióxido de carbono"
+   },
+   "fixed_texts": [
+    "CO₂"
+   ]
+  },
+  {
+   "id": "fire_manual_station_clean_agent",
+   "file": "291_F_PLAN_NFPA170_manual_station_clean_agent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, clean agent",
+    "es": "Estación manual, agente limpio"
+   },
+   "fixed_texts": [
+    "CA"
+   ]
+  },
+  {
+   "id": "fire_manual_station_deluge",
+   "file": "291_F_PLAN_NFPA170_manual_station_deluge.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, deluge fire sprinkler",
+    "es": "Estación manual, rociadores de diluvio"
+   },
+   "fixed_texts": [
+    "DL"
+   ]
+  },
+  {
+   "id": "fire_manual_station_drill_key",
+   "file": "291_F_PLAN_NFPA170_manual_station_drill_key.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, drill key",
+    "es": "Estación manual, llave de simulacro"
+   },
+   "fixed_texts": [
+    "DK"
+   ]
+  },
+  {
+   "id": "fire_manual_station_dry_chemical",
+   "file": "291_F_PLAN_NFPA170_manual_station_dry_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, dry chemical",
+    "es": "Estación manual, polvo químico seco"
+   },
+   "fixed_texts": [
+    "DC"
+   ]
+  },
+  {
+   "id": "fire_manual_station_master_box",
+   "file": "291_F_PLAN_NFPA170_manual_station_master_box.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm master box",
+    "es": "Caja maestra de alarma de incendio"
+   },
+   "fixed_texts": [
+    "MB"
+   ]
+  },
+  {
+   "id": "fire_manual_station_foam",
+   "file": "291_F_PLAN_NFPA170_manual_station_foam.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, foam",
+    "es": "Estación manual, espuma"
+   },
+   "fixed_texts": [
+    "FO"
+   ]
+  },
+  {
+   "id": "fire_manual_station_halon",
+   "file": "291_F_PLAN_NFPA170_manual_station_halon.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, halon",
+    "es": "Estación manual, halón"
+   },
+   "fixed_texts": [
+    "HL"
+   ]
+  },
+  {
+   "id": "fire_manual_station_hybrid",
+   "file": "291_F_PLAN_NFPA170_manual_station_hybrid.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, hybrid (water and inert gas) fire-extinguishing systems",
+    "es": "Estación manual, sistemas híbridos de extinción (agua y gas inerte)"
+   },
+   "fixed_texts": [
+    "HY"
+   ]
+  },
+  {
+   "id": "fire_manual_station_preaction",
+   "file": "291_F_PLAN_NFPA170_manual_station_preaction.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, preaction",
+    "es": "Estación manual, preacción"
+   },
+   "fixed_texts": [
+    "PRE"
+   ]
+  },
+  {
+   "id": "fire_pull_station",
+   "file": "291_F_PLAN_NFPA170_pull_station.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pull station/fire alarm box",
+    "es": "Pulsador manual de alarma de incendio"
+   },
+   "fixed_texts": [
+    "F"
+   ]
+  },
+  {
+   "id": "fire_manual_station_water_mist",
+   "file": "291_F_PLAN_NFPA170_manual_station_water_mist.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, water mist",
+    "es": "Estación manual, agua nebulizada"
+   },
+   "fixed_texts": [
+    "WM"
+   ]
+  },
+  {
+   "id": "fire_manual_station_wet_chemical",
+   "file": "291_F_PLAN_NFPA170_manual_station_wet_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station, wet chemical",
+    "es": "Estación manual, químico húmedo"
+   },
+   "fixed_texts": [
+    "WC"
+   ]
+  },
+  {
+   "id": "fire_smoke_detector",
+   "file": "291_F_PLAN_NFPA170_smoke_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke detector/sensor, basic shape (orientation not to be changed)",
+    "es": "Detector de humo, forma básica (no cambiar la orientación)"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_smoke_air_sampling",
+   "file": "291_F_PLAN_NFPA170_smoke_air_sampling.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Air sampling smoke detector",
+    "es": "Detector de humo por aspiración"
+   },
+   "fixed_texts": [
+    "S",
+    "AS"
+   ]
+  },
+  {
+   "id": "fire_smoke_in_duct",
+   "file": "291_F_PLAN_NFPA170_smoke_in_duct.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "In duct smoke detector",
+    "es": "Detector de humo en conducto"
+   },
+   "fixed_texts": [
+    "S",
+    "ID"
+   ]
+  },
+  {
+   "id": "fire_smoke_ionization",
+   "file": "291_F_PLAN_NFPA170_smoke_ionization.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 7.892
+   },
+   "size": {
+    "w": 7.0,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Ionization smoke detector",
+    "es": "Detector de humo iónico"
+   },
+   "fixed_texts": [
+    "S",
+    "I"
+   ]
+  },
+  {
+   "id": "fire_smoke_photoelectric",
+   "file": "291_F_PLAN_NFPA170_smoke_photoelectric.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 7.892
+   },
+   "size": {
+    "w": 7.0,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Photoelectric smoke detector",
+    "es": "Detector de humo fotoeléctrico"
+   },
+   "fixed_texts": [
+    "S",
+    "P"
+   ]
+  },
+  {
+   "id": "fire_smoke_relay_base",
+   "file": "291_F_PLAN_NFPA170_smoke_relay_base.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 7.892
+   },
+   "size": {
+    "w": 7.0,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke detector with relay base",
+    "es": "Detector de humo con base con relé"
+   },
+   "fixed_texts": [
+    "S",
+    "R"
+   ]
+  },
+  {
+   "id": "fire_smoke_heat_co",
+   "file": "291_F_PLAN_NFPA170_smoke_heat_co.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 20.952,
+    "h": 7.892
+   },
+   "size": {
+    "w": 20.952,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke/heat/carbon monoxide detector",
+    "es": "Detector combinado de humo, temperatura y monóxido de carbono"
+   },
+   "fixed_texts": [
+    "S",
+    "H",
+    "R",
+    "CO"
+   ]
+  },
+  {
+   "id": "fire_smoke_heat",
+   "file": "291_F_PLAN_NFPA170_smoke_heat.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 13.4,
+    "h": 7.892
+   },
+   "size": {
+    "w": 13.4,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke/heat detector/sensor combination",
+    "es": "Detector combinado de humo y temperatura"
+   },
+   "fixed_texts": [
+    "S",
+    "H",
+    "R"
+   ]
+  },
+  {
+   "id": "fire_smoke_alarm",
+   "file": "291_F_PLAN_NFPA170_smoke_alarm.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 7.0,
+    "h": 6.143
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke alarm (single station)",
+    "es": "Alarma de humo autónoma"
+   },
+   "fixed_texts": [
+    "SS"
+   ]
+  },
+  {
+   "id": "fire_smoke_beam_receiver",
+   "file": "291_F_PLAN_NFPA170_smoke_beam_receiver.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Beam smoke detector, receiver",
+    "es": "Detector de humo por haz, receptor"
+   },
+   "fixed_texts": [
+    "S",
+    "BR"
+   ]
+  },
+  {
+   "id": "fire_smoke_beam_transmitter",
+   "file": "291_F_PLAN_NFPA170_smoke_beam_transmitter.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Beam smoke detector, transmitter",
+    "es": "Detector de humo por haz, emisor"
+   },
+   "fixed_texts": [
+    "S",
+    "BT"
+   ]
+  },
+  {
+   "id": "fire_smoke_typed",
+   "file": "291_F_PLAN_NFPA170_smoke_typed.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke detector/sensor; xx = type",
+    "es": "Detector de humo; xx = tipo"
+   },
+   "fixed_texts": [
+    "S",
+    "xx"
+   ]
+  },
+  {
+   "id": "fire_smoke_duct",
+   "file": "291_F_PLAN_NFPA170_smoke_duct.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -5.471,
+    "w": 7.0,
+    "h": 8.542
+   },
+   "size": {
+    "w": 7.0,
+    "h": 8.542
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke detector/sensor for duct",
+    "es": "Detector de humo para conducto"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_smoke_sounder_base",
+   "file": "291_F_PLAN_NFPA170_smoke_sounder_base.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "initiating devices",
+   "standard_table": "8.3",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.071,
+    "w": 8.152,
+    "h": 7.892
+   },
+   "size": {
+    "w": 8.152,
+    "h": 7.892
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke detector with sounder base",
+    "es": "Detector de humo con base sonora"
+   },
+   "fixed_texts": [
+    "S",
+    "SB"
+   ]
+  },
+  {
+   "id": "fire_audible_basic_shape",
+   "file": "291_F_PLAN_NFPA170_audible_basic_shape.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -5.0,
+    "w": 5.6,
+    "h": 7.8
+   },
+   "size": {
+    "w": 5.6,
+    "h": 7.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Audible appliance, basic shape",
+    "es": "Aparato audible, forma básica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_bell_single_stroke",
+   "file": "291_F_PLAN_NFPA170_bell_single_stroke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -4.6,
+    "w": 8.592,
+    "h": 9.45
+   },
+   "size": {
+    "w": 8.592,
+    "h": 9.45
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Bell, single stroke",
+    "es": "Campana de golpe único"
+   },
+   "fixed_texts": [
+    "F",
+    "SS"
+   ]
+  },
+  {
+   "id": "fire_bell_trouble",
+   "file": "291_F_PLAN_NFPA170_bell_trouble.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -4.6,
+    "w": 7.296,
+    "h": 9.45
+   },
+   "size": {
+    "w": 7.296,
+    "h": 9.45
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Bell, trouble",
+    "es": "Campana de avería"
+   },
+   "fixed_texts": [
+    "F",
+    "T"
+   ]
+  },
+  {
+   "id": "fire_bell_vibrating",
+   "file": "291_F_PLAN_NFPA170_bell_vibrating.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -4.6,
+    "w": 7.296,
+    "h": 9.45
+   },
+   "size": {
+    "w": 7.296,
+    "h": 9.45
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Bell, vibrating",
+    "es": "Campana vibrante"
+   },
+   "fixed_texts": [
+    "F",
+    "V"
+   ]
+  },
+  {
+   "id": "fire_ceiling_mount_indicator",
+   "file": "291_F_PLAN_NFPA170_ceiling_mount_indicator.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.421,
+    "y": -3.9,
+    "w": 7.713,
+    "h": 6.321
+   },
+   "size": {
+    "w": 7.713,
+    "h": 6.321
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Ceiling mount indicator",
+    "es": "Indicador para techo"
+   },
+   "fixed_texts": [
+    "RI"
+   ]
+  },
+  {
+   "id": "fire_chime",
+   "file": "291_F_PLAN_NFPA170_chime.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -4.6,
+    "w": 7.296,
+    "h": 9.45
+   },
+   "size": {
+    "w": 7.296,
+    "h": 9.45
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Chime",
+    "es": "Carillón"
+   },
+   "fixed_texts": [
+    "F",
+    "C"
+   ]
+  },
+  {
+   "id": "fire_chime_electronic",
+   "file": "291_F_PLAN_NFPA170_chime_electronic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -5.0,
+    "w": 7.296,
+    "h": 9.85
+   },
+   "size": {
+    "w": 7.296,
+    "h": 9.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Chime, electronic",
+    "es": "Carillón electrónico"
+   },
+   "fixed_texts": [
+    "F",
+    "C"
+   ]
+  },
+  {
+   "id": "fire_horn_visible",
+   "file": "291_F_PLAN_NFPA170_horn_visible.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -14.464,
+    "y": -5.2,
+    "w": 17.264,
+    "h": 8.0
+   },
+   "size": {
+    "w": 17.264,
+    "h": 8.0
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "candela",
+     "placeholder": "{candela}",
+     "example": "CD",
+     "x": -2.5,
+     "y": -3.1,
+     "anchor": "end",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Combination horn/visible; CD = candela rating",
+    "es": "Combinación bocina y luz; CD = candelas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_speaker_visible",
+   "file": "291_F_PLAN_NFPA170_speaker_visible.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -13.764,
+    "y": -5.2,
+    "w": 27.528,
+    "h": 8.0
+   },
+   "size": {
+    "w": 27.528,
+    "h": 8.0
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "candela",
+     "placeholder": "{candela}",
+     "example": "CD",
+     "x": -1.8,
+     "y": -3.1,
+     "anchor": "end",
+     "size": 1.8
+    },
+    {
+     "key": "wattage",
+     "placeholder": "{wattage}",
+     "example": "1W",
+     "x": 1.8,
+     "y": -3.1,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Combination speaker/visible; W = wattage, CD = candela rating",
+    "es": "Combinación altavoz y luz; W = vatios, CD = candelas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_gong",
+   "file": "291_F_PLAN_NFPA170_gong.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -4.6,
+    "w": 7.296,
+    "h": 9.45
+   },
+   "size": {
+    "w": 7.296,
+    "h": 9.45
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Gong",
+    "es": "Gong"
+   },
+   "fixed_texts": [
+    "F",
+    "G"
+   ]
+  },
+  {
+   "id": "fire_horn",
+   "file": "291_F_PLAN_NFPA170_horn.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -5.0,
+    "w": 7.296,
+    "h": 9.85
+   },
+   "size": {
+    "w": 7.296,
+    "h": 9.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Horn only",
+    "es": "Bocina"
+   },
+   "fixed_texts": [
+    "F",
+    "H"
+   ]
+  },
+  {
+   "id": "fire_mini_horn",
+   "file": "291_F_PLAN_NFPA170_mini_horn.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -5.0,
+    "w": 7.296,
+    "h": 9.85
+   },
+   "size": {
+    "w": 7.296,
+    "h": 9.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Mini-horn",
+    "es": "Minibocina"
+   },
+   "fixed_texts": [
+    "F",
+    "M"
+   ]
+  },
+  {
+   "id": "fire_remote_alarm_test_switch",
+   "file": "291_F_PLAN_NFPA170_remote_alarm_test_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 11.8,
+    "h": 5.6
+   },
+   "size": {
+    "w": 11.8,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Remote alarm indicating and test switch",
+    "es": "Indicador remoto de alarma con pulsador de prueba"
+   },
+   "fixed_texts": [
+    "RTS"
+   ]
+  },
+  {
+   "id": "fire_remote_indicator",
+   "file": "291_F_PLAN_NFPA170_remote_indicator.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.563,
+    "y": -3.9,
+    "w": 7.855,
+    "h": 7.9
+   },
+   "size": {
+    "w": 7.855,
+    "h": 7.9
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Remote indicator",
+    "es": "Indicador remoto"
+   },
+   "fixed_texts": [
+    "RI"
+   ]
+  },
+  {
+   "id": "fire_rotating_beacon",
+   "file": "291_F_PLAN_NFPA170_rotating_beacon.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -3.7,
+    "y": -4.213,
+    "w": 7.4,
+    "h": 7.913
+   },
+   "size": {
+    "w": 7.4,
+    "h": 7.913
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Rotating beacon",
+    "es": "Baliza giratoria"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_speaker_ceiling",
+   "file": "291_F_PLAN_NFPA170_speaker_ceiling.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -5.2,
+    "w": 16.364,
+    "h": 10.05
+   },
+   "size": {
+    "w": 16.364,
+    "h": 10.05
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "wattage",
+     "placeholder": "{wattage}",
+     "example": ".5W",
+     "x": 1.6,
+     "y": -3.1,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Speaker only, ceiling mount; denote wattage tap",
+    "es": "Altavoz para techo; indicar la derivación en vatios"
+   },
+   "fixed_texts": [
+    "S",
+    "C"
+   ]
+  },
+  {
+   "id": "fire_speaker_wall",
+   "file": "291_F_PLAN_NFPA170_speaker_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -5.2,
+    "w": 16.364,
+    "h": 8.0
+   },
+   "size": {
+    "w": 16.364,
+    "h": 8.0
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "wattage",
+     "placeholder": "{wattage}",
+     "example": ".5W",
+     "x": 1.6,
+     "y": -3.1,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Speaker only, wall mount; denote wattage tap",
+    "es": "Altavoz para pared; indicar la derivación en vatios"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_strobe_ceiling",
+   "file": "291_F_PLAN_NFPA170_strobe_ceiling.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.563,
+    "y": -3.9,
+    "w": 16.927,
+    "h": 6.463
+   },
+   "size": {
+    "w": 16.927,
+    "h": 6.463
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "candela",
+     "placeholder": "{candela}",
+     "example": "CD",
+     "x": 2.4,
+     "y": -1.8,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Visible only (strobe), ceiling mount; CD = candela rating",
+    "es": "Luz estroboscópica para techo; CD = candelas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_strobe_wall",
+   "file": "291_F_PLAN_NFPA170_strobe_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "notification appliances",
+   "standard_table": "8.4.2",
+   "viewBox": {
+    "x": -2.563,
+    "y": -3.9,
+    "w": 16.927,
+    "h": 8.1
+   },
+   "size": {
+    "w": 16.927,
+    "h": 8.1
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "candela",
+     "placeholder": "{candela}",
+     "example": "CD",
+     "x": 2.4,
+     "y": -1.8,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Visible only (strobe), wall mount; CD = candela rating",
+    "es": "Luz estroboscópica para pared; CD = candelas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_ecs_speaker_visible_ceiling",
+   "file": "291_F_PLAN_NFPA170_ecs_speaker_visible_ceiling.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency communications notification",
+   "standard_table": "8.4.3",
+   "viewBox": {
+    "x": -14.864,
+    "y": -5.2,
+    "w": 28.628,
+    "h": 8.45
+   },
+   "size": {
+    "w": 28.628,
+    "h": 8.45
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "candela",
+     "placeholder": "{candela}",
+     "example": "CD",
+     "x": 1.8,
+     "y": -3.1,
+     "anchor": "start",
+     "size": 1.8
+    },
+    {
+     "key": "wattage",
+     "placeholder": "{wattage}",
+     "example": "W",
+     "x": -2.9,
+     "y": 2.5,
+     "anchor": "end",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Emergency communication speaker/visible, ceiling mount",
+    "es": "Comunicación de emergencia, altavoz y luz para techo"
+   },
+   "fixed_texts": [
+    "M",
+    "C"
+   ]
+  },
+  {
+   "id": "fire_ecs_speaker_visible_wall",
+   "file": "291_F_PLAN_NFPA170_ecs_speaker_visible_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency communications notification",
+   "standard_table": "8.4.3",
+   "viewBox": {
+    "x": -14.864,
+    "y": -5.2,
+    "w": 28.628,
+    "h": 8.45
+   },
+   "size": {
+    "w": 28.628,
+    "h": 8.45
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "candela",
+     "placeholder": "{candela}",
+     "example": "CD",
+     "x": 1.8,
+     "y": -3.1,
+     "anchor": "start",
+     "size": 1.8
+    },
+    {
+     "key": "wattage",
+     "placeholder": "{wattage}",
+     "example": "W",
+     "x": -2.9,
+     "y": 2.5,
+     "anchor": "end",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Emergency communication speaker/visible, wall mount",
+    "es": "Comunicación de emergencia, altavoz y luz para pared"
+   },
+   "fixed_texts": [
+    "M"
+   ]
+  },
+  {
+   "id": "fire_ecs_textual",
+   "file": "291_F_PLAN_NFPA170_ecs_textual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency communications notification",
+   "standard_table": "8.4.3",
+   "viewBox": {
+    "x": -4.3,
+    "y": -2.1,
+    "w": 8.6,
+    "h": 4.2
+   },
+   "size": {
+    "w": 8.6,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Emergency textual visible appliance",
+    "es": "Aparato visual de texto de emergencia"
+   },
+   "fixed_texts": [
+    "ET"
+   ]
+  },
+  {
+   "id": "fire_ecs_strobe_ceiling",
+   "file": "291_F_PLAN_NFPA170_ecs_strobe_ceiling.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency communications notification",
+   "standard_table": "8.4.3",
+   "viewBox": {
+    "x": -2.563,
+    "y": -3.9,
+    "w": 16.927,
+    "h": 6.463
+   },
+   "size": {
+    "w": 16.927,
+    "h": 6.463
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "candela",
+     "placeholder": "{candela}",
+     "example": "CD",
+     "x": 2.4,
+     "y": -1.8,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Emergency communication strobe, ceiling mount",
+    "es": "Comunicación de emergencia, luz para techo"
+   },
+   "fixed_texts": [
+    "M"
+   ]
+  },
+  {
+   "id": "fire_ecs_strobe_wall",
+   "file": "291_F_PLAN_NFPA170_ecs_strobe_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency communications notification",
+   "standard_table": "8.4.3",
+   "viewBox": {
+    "x": -2.563,
+    "y": -3.9,
+    "w": 16.927,
+    "h": 8.1
+   },
+   "size": {
+    "w": 16.927,
+    "h": 8.1
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "candela",
+     "placeholder": "{candela}",
+     "example": "CD",
+     "x": 2.4,
+     "y": -1.8,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Emergency communication strobe, wall mount",
+    "es": "Comunicación de emergencia, luz para pared"
+   },
+   "fixed_texts": [
+    "M"
+   ]
+  },
+  {
+   "id": "fire_air_sampling_piping",
+   "file": "291_F_PLAN_NFPA170_air_sampling_piping.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -4.3,
+    "y": -0.75,
+    "w": 8.6,
+    "h": 1.5
+   },
+   "size": {
+    "w": 8.6,
+    "h": 1.5
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Air sampling detector piping",
+    "es": "Cañería de detección por aspiración"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_closer",
+   "file": "291_F_PLAN_NFPA170_door_closer.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Door closer",
+    "es": "Cierrapuertas"
+   },
+   "fixed_texts": [
+    "DCL"
+   ]
+  },
+  {
+   "id": "fire_door_holder",
+   "file": "291_F_PLAN_NFPA170_door_holder.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Door holder",
+    "es": "Retenedor de puerta"
+   },
+   "fixed_texts": [
+    "DH"
+   ]
+  },
+  {
+   "id": "fire_end_of_line_resistor_zigzag",
+   "file": "291_F_PLAN_NFPA170_end_of_line_resistor_zigzag.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -4.3,
+    "y": -1.1,
+    "w": 8.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 8.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "End of line resistor",
+    "es": "Resistencia de fin de línea"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_phone_accessible",
+   "file": "291_F_PLAN_NFPA170_phone_accessible.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 7.296,
+    "h": 7.65
+   },
+   "size": {
+    "w": 7.296,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire service or emergency phone station, accessible",
+    "es": "Teléfono de bomberos o de emergencia, accesible"
+   },
+   "fixed_texts": [
+    "A"
+   ]
+  },
+  {
+   "id": "fire_phone_basic_shape",
+   "file": "291_F_PLAN_NFPA170_phone_basic_shape.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire service or emergency phone station, basic shape",
+    "es": "Teléfono de bomberos o de emergencia, forma básica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_phone_handset",
+   "file": "291_F_PLAN_NFPA170_phone_handset.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 7.296,
+    "h": 7.65
+   },
+   "size": {
+    "w": 7.296,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire service or emergency phone station, handset",
+    "es": "Teléfono de bomberos o de emergencia, auricular"
+   },
+   "fixed_texts": [
+    "H"
+   ]
+  },
+  {
+   "id": "fire_phone_jack",
+   "file": "291_F_PLAN_NFPA170_phone_jack.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 7.296,
+    "h": 7.65
+   },
+   "size": {
+    "w": 7.296,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire service or emergency phone station, jack",
+    "es": "Teléfono de bomberos o de emergencia, conector"
+   },
+   "fixed_texts": [
+    "J"
+   ]
+  },
+  {
+   "id": "fire_floor_warden_station",
+   "file": "291_F_PLAN_NFPA170_floor_warden_station.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 9.888,
+    "h": 7.65
+   },
+   "size": {
+    "w": 9.888,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Floor warden station",
+    "es": "Estación del responsable de piso"
+   },
+   "fixed_texts": [
+    "FWS"
+   ]
+  },
+  {
+   "id": "fire_smoke_door_closer",
+   "file": "291_F_PLAN_NFPA170_smoke_door_closer.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -6.9,
+    "y": -3.071,
+    "w": 14.2,
+    "h": 6.143
+   },
+   "size": {
+    "w": 14.2,
+    "h": 6.143
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Integrated smoke sensor and door closer",
+    "es": "Detector de humo integrado con cierrapuertas"
+   },
+   "fixed_texts": [
+    "S",
+    "DCL"
+   ]
+  },
+  {
+   "id": "fire_junction_box",
+   "file": "291_F_PLAN_NFPA170_junction_box.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Junction box",
+    "es": "Caja de conexión"
+   },
+   "fixed_texts": [
+    "JB"
+   ]
+  },
+  {
+   "id": "fire_sync_module",
+   "file": "291_F_PLAN_NFPA170_sync_module.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Sync adapter module (strobe synchronization)",
+    "es": "Módulo de sincronización de luces"
+   },
+   "fixed_texts": [
+    "SA"
+   ]
+  },
+  {
+   "id": "fire_watchman_station",
+   "file": "291_F_PLAN_NFPA170_watchman_station.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "related equipment",
+   "standard_table": "8.5",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Watchman's tour station",
+    "es": "Estación de ronda de vigilancia"
+   },
+   "fixed_texts": [
+    "WT"
+   ]
+  }
+ ]
+}

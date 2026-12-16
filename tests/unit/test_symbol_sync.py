@@ -61,9 +61,17 @@ class SymbolSyncTest(unittest.TestCase):
         self.assertEqual(record["ports"], RECORD["ports"])
         self.assertIn("Generated from S.dxf", svg)
 
+    def test_circles_and_arcs_are_written_in_svg_axes(self):
+        dxf = _block(("CIRCLE", [("8", "0"), ("10", "1"), ("20", "2"), ("40", "1.5")]),
+                     ("ARC", [("8", "0"), ("10", "0"), ("20", "0"), ("40", "2"), ("50", "0"), ("51", "90")]))
+        svg, record = symbol_from_dxf(dxf, "S", RECORD)
+        self.assertIn('<circle cx="1" cy="-2" r="1.5" fill="none"', svg)
+        self.assertIn('d="M2 0 A2 2 0 0 0 0 -2"', svg)
+        self.assertEqual(record["viewBox"]["y"], -3.5)
+
     def test_an_unsupported_entity_is_an_error(self):
-        dxf = _block(("CIRCLE", [("8", "0"), ("10", "0"), ("20", "0"), ("40", "1")]))
-        with self.assertRaisesRegex(SymbolError, "CIRCLE"):
+        dxf = _block(("ELLIPSE", [("8", "0"), ("10", "0"), ("20", "0")]))
+        with self.assertRaisesRegex(SymbolError, "ELLIPSE"):
             symbol_from_dxf(dxf, "S", RECORD)
 
     def test_a_block_that_is_not_there_is_an_error(self):
