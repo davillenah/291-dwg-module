@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_agent_container_hybrid_water.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.9 -2.1 9.104 6.25" width="9.104mm" height="6.25mm" role="img" aria-label="Contenedor de agua de sistema híbrido (agua y gas inerte)">
+  <title>Contenedor de agua de sistema híbrido (agua y gas inerte)</title>
+  <g id="fire_agent_container_hybrid_water" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <polygon points="-2.6,1.8 -1,1.8 -1,-1.8 -2.6,-1.8" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-2" y1="1.8" x2="-2" y2="-1.8" stroke="#000000" stroke-width="0.18" />
+    <path d="M-0.91 1.8 A1.8 1.8 0 0 0 -0.91 -1.8" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-1" y1="-1.8" x2="-0.91" y2="-1.8" stroke="#000000" stroke-width="0.18" />
+    <line x1="-1" y1="1.8" x2="-0.91" y2="1.8" stroke="#000000" stroke-width="0.18" />
+    <text x="0.72" y="3.4" font-size="1.8" text-anchor="start" fill="#000000">HY-W</text>
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

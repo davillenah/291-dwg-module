@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_exit_sign_single.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.9 -1.9 3.8 5.2" width="3.8mm" height="5.2mm" role="img" aria-label="Cartel de salida iluminado, una cara (indicar sentido)">
+  <title>Cartel de salida iluminado, una cara (indicar sentido)</title>
+  <g id="fire_exit_sign_single" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <circle cx="0" cy="0" r="1.6" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="0" x2="1.1314" y2="-1.1314" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="0" x2="-1.1314" y2="-1.1314" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="0" x2="-1.1314" y2="1.1314" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="0" x2="1.1314" y2="1.1314" stroke="#000000" stroke-width="0.18" />
+    <path d="M0 0 L-1.1314 1.1314 L-1.0069 1.2434 L-0.8714 1.3419 L-0.7264 1.4256 L-0.5734 1.4937 L-0.4141 1.5455 L-0.2503 1.5803 L-0.0837 1.5978 L0.0837 1.5978 L0.2503 1.5803 L0.4141 1.5455 L0.5734 1.4937 L0.7264 1.4256 L0.8714 1.3419 L1.0069 1.2434 L1.1314 1.1314 Z" fill="#000000" stroke="none" />
+    <line x1="-0.8" y1="2.6" x2="0.6" y2="2.6" stroke="#000000" stroke-width="0.18" />
+    <path d="M1.2 2.6 L0.2 3 L0.2 2.2 Z" fill="#000000" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_emergency_light_battery.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.1 -2.5 10.2 4" width="10.2mm" height="4mm" role="img" aria-label="Luz de emergencia autónoma (indicar número de lámparas)">
+  <title>Luz de emergencia autónoma (indicar número de lámparas)</title>
+  <g id="fire_emergency_light_battery" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <polygon points="-4,0 4,0 4,-2.2 -4,-2.2" fill="none" stroke="#000000" stroke-width="0.18" />
+    <polygon points="-4.8,0 -3.6,0 -4.2,1.2" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-0.6" y1="0" x2="0" y2="1.2" stroke="#000000" stroke-width="0.18" stroke-dasharray="0.6 0.4" />
+    <line x1="0" y1="1.2" x2="0.6" y2="0" stroke="#000000" stroke-width="0.18" stroke-dasharray="0.6 0.4" />
+    <line x1="3.6" y1="0" x2="4.2" y2="1.2" stroke="#000000" stroke-width="0.18" stroke-dasharray="0.6 0.4" />
+    <line x1="4.2" y1="1.2" x2="4.8" y2="0" stroke="#000000" stroke-width="0.18" stroke-dasharray="0.6 0.4" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

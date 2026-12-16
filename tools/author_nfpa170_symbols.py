@@ -1190,6 +1190,191 @@ def building_features():
              "Automated external defibrillator (AED) location", "Ubicación de desfibrilador externo automático (DEA)")]
 
 
+# ---------------------------------------------------------------- emergency lighting, exit marking and alarms (7.4, 7.5)
+def x_circle(r=1.6, quarters=()):
+    """A circle with an X; the listed quarters (bottom, top, left, right) are filled."""
+    out = [circle(0, 0, r)] + rays(0, 0, 0, r)
+    centre = {"right": 0, "top": 90, "left": 180, "bottom": 270}
+    for q in quarters:
+        a = centre[q]
+        out.append(fill([(0, 0)] + [(r * math.cos(math.radians(a - 45 + 6 * k)), r * math.sin(math.radians(a - 45 + 6 * k))) for k in range(16)]))
+    return out
+
+
+def battery_unit(centre=None):
+    out = [poly([(-4, 0), (4, 0), (4, 2.2), (-4, 2.2)]), poly([(-4.8, 0), (-3.6, 0), (-4.2, -1.2)])]
+    for x in (0.0, 4.2):
+        if x == 0.0 and centre:
+            continue
+        out += [line(x - 0.6, 0, x, -1.2, dashed=True), line(x, -1.2, x + 0.6, 0, dashed=True)]
+    if centre:
+        out += [circle(0, 0.6, 0.9)] + rays(0, 0.6, 0, 0.9) + [fill([(0, 0.6), (-0.64, -0.04), (0.64, -0.04)])]
+    return out
+
+
+def wall_line(x0=-6, x1=6):
+    return [line(x0, 0, x1, 0), line(x0, -0.8, x1, -0.8), line(x0 + 0.3, 0.4, x0 - 0.3, -1.2), line(x1 + 0.3, 0.4, x1 - 0.3, -1.2)]
+
+
+def lighting():
+    sounder = [poly([(-1.8, 0), (0, 1.8), (1.8, 0), (0, -1.8)]), centred(0, 0, "E", 1.8), line(2.6, -1.4, 2.6, 1.4), arrow_head(2.6, 2.0, 90)]
+    return [("emergency_light_battery", battery_unit(), "Emergency light, battery-powered (indicate number of lamps)",
+             "Luz de emergencia autónoma (indicar número de lámparas)"),
+            ("exit_sign_single", x_circle(quarters=("bottom",)) + [line(-0.8, -2.6, 0.6, -2.6), arrow_head(1.2, -2.6, 0)],
+             "Illuminated exit sign, single face (indicate flow direction)", "Cartel de salida iluminado, una cara (indicar sentido)"),
+            ("exit_sign_double", x_circle(quarters=("bottom", "top")) + [line(-0.8, -2.6, 0.6, -2.6), arrow_head(1.2, -2.6, 0),
+                                                                        line(-0.8, 2.6, 0.6, 2.6), arrow_head(1.2, 2.6, 0)],
+             "Illuminated exit sign, double face (indicate flow direction)", "Cartel de salida iluminado, dos caras (indicar sentido)"),
+            ("emergency_light_exit_sign", battery_unit(centre=True), "Combined battery-powered emergency light and exit sign",
+             "Luz de emergencia autónoma con cartel de salida"),
+            ("exit_lighting", x_circle(quarters=("left", "bottom")) + [line(1.6, 0, 2.6, 0), line(2.6, -1.2, 2.6, 1.2),
+                                                                       line(-2.6, -1.2, -2.6, 1.0), arrow_head(-2.6, 1.6, 90)],
+             "Exit lighting (fixture, arrows and exit face as on drawings)", "Iluminación de salida (equipo, flechas y cara según planos)"),
+            ("emergency_luminaire", [circle(0, 0, 1.4), fill([(1.4 * math.cos(math.radians(a)), 1.4 * math.sin(math.radians(a))) for a in range(45, 226, 10)])],
+             "Luminaire providing emergency illumination", "Luminaria con iluminación de emergencia"),
+            ("directional_sounder_wall", [line(-3.4, -1.2, -3.4, 1.2), line(-3.4, 0, -1.8, 0)] + sounder,
+             "Directional sounder, exit marking audible appliance, wall mounted", "Sonador direccional de señalización de salida, de pared"),
+            ("directional_sounder_ceiling", sounder, "Directional sounder, exit marking audible appliance, ceiling mounted",
+             "Sonador direccional de señalización de salida, de techo"),
+            ("exit_strip_lighting", [line(-2.2, -1.4, -2.2, 1.4), line(2.2, -1.4, 2.2, 1.4), line(-2.2, 0, 1.0, 0), arrow_head(1.8, 0, 0), centred(0, 1.8, "E", 1.8)],
+             "Directional exit indicating strip lighting", "Banda luminosa direccional de salida"),
+            ("water_motor_gong", wall_line() + [fill([(1.2 * math.cos(math.radians(a)), 1.2 * math.sin(math.radians(a))) for a in range(0, 181, 15)]),
+                                                arc(0, 0, 2.0, 40, 140), centred(0, 3.4, "W", 2.0)],
+             "Water motor alarm (water motor gong)", "Alarma hidromecánica (campana hidráulica)"),
+            ("electric_bell", wall_line() + [fill([(1.2 * math.cos(math.radians(a)), 1.2 * math.sin(math.radians(a))) for a in range(0, 181, 15)]),
+                                             centred(0, 2.6, "E", 2.0)], "Electric bell", "Campana eléctrica")]
+
+
+# ---------------------------------------------------------------- special extinguishing equipment (7.9)
+def container(code="", big=False):
+    r = 1.8 if big else 1.3
+    out = [poly([(-2.6, -r), (-1.0, -r), (-1.0, r), (-2.6, r)]), line(-2.0, -r, -2.0, r), arc(-1.0 + r * 0.05, 0, r, -90, 90),
+           line(-1.0, r, -1.0 + r * 0.05, r), line(-1.0, -r, -1.0 + r * 0.05, -r)]
+    return out + sub_at(r * 0.4, -r - 1.6, code)
+
+
+def special_equipment():
+    link = [arc(-2.2, 0, 1.2, 90, 270), arc(2.2, 0, 1.2, 270, 90), line(-2.2, 1.2, 2.2, 1.2), line(-2.2, -1.2, 2.2, -1.2),
+            circle(-2.2, 0, 0.3), circle(2.2, 0, 0.3), poly([(-0.4, 1.2), (0.3, 0.1), (-0.3, -0.1), (0.4, -1.2)], closed=False)]
+    rows = [("agent_container", container(), "Agent storage container (specify agent and mounting)", "Contenedor de agente (indicar agente y montaje)")]
+    for key, code, en, es in [("foam", "FO", "foam", "espuma"), ("halon", "HL", "Halon", "halón"), ("co2", "CO₂", "carbon dioxide", "dióxido de carbono"),
+                              ("clean_agent", "CA", "clean agent", "agente limpio"), ("dry_chemical", "DC", "dry chemical", "polvo químico"),
+                              ("water_mist", "WM", "water mist", "agua nebulizada"), ("wet_chemical", "WC", "wet chemical", "químico húmedo")]:
+        rows.append((f"agent_container_{key}", container(code), f"Agent storage container, {en}", f"Contenedor de agente, {es}"))
+    rows += [("agent_container_hybrid_water", container("HY-W", big=True), "Water storage container of a hybrid (water and inert gas) system",
+              "Contenedor de agua de sistema híbrido (agua y gas inerte)"),
+             ("agent_container_hybrid_gas", container("HY-IG", big=True), "Inert gas storage container of a hybrid (water and inert gas) system",
+              "Contenedor de gas inerte de sistema híbrido (agua y gas inerte)"),
+             ("special_spray_nozzle", [line(-5, 0, 5, 0, dashed="long"), line(0, 0, 0, 2.0), arrow_head(0, 2.8, 90)],
+              "Special spray nozzle (specify type, orifice and size)", "Boquilla especial (indicar tipo, orificio y tamaño)"),
+             ("fusible_link", link, "Fusible link (specify degrees)", "Fusible térmico (indicar temperatura)"),
+             ("fusible_link_electrothermal", link + sub_at(3.0, -2.6, "ETL"), "Fusible link with electrothermal feature", "Fusible térmico con disparo electrotérmico"),
+             ("sprinkler_upright_sprig_rated", head("sprig") + [slot("temperature", 1.4, 1.0, "93 °C", SUB)],
+              "Upright sprinkler on sprig with its temperature rating", "Rociador montante sobre derivación con su temperatura"),
+             ("sprinkler_pendent_drop_rated", head("drop") + [slot("temperature", 1.4, 1.0, "141 °C", SUB)],
+              "Pendent sprinkler on drop with its temperature rating", "Rociador colgante sobre bajada con su temperatura")]
+    return rows
+
+
+# ---------------------------------------------------------------- emergency responder radio (8.7)
+def antenna(stem=False):
+    out = [disc(0, 0, 0.3)] + [arc(0, 0, r, a - 40, a + 40) for r in (1.0, 1.7) for a in (0, 180)]
+    if stem:
+        out += [line(0, 0, 0, -2.4), line(-1.0, -2.4, 1.0, -2.4)]
+    return out
+
+
+def radio():
+    return [("arcs", box("ARCS", height=3.6), "In-building auxiliary radio communication system", "Sistema auxiliar de radiocomunicación en el edificio"),
+            ("erces", box("ERCES", height=3.6), "Emergency responder communication enhancement system (ERCES)",
+             "Sistema de refuerzo de comunicaciones para servicios de emergencia (ERCES)"),
+            ("erces_fiber_repeater", box("ERCES", "F", height=3.6), "ERCES fiber repeater", "Repetidor de fibra del ERCES"),
+            ("erces_annunciator", box("ERCES A", height=3.6), "ERCES annunciator", "Anunciador del ERCES"),
+            ("antenna_ceiling", antenna(), "Ceiling-mounted antenna", "Antena de techo"),
+            ("antenna_wall", antenna(stem=True), "Wall-mounted antenna", "Antena de pared"),
+            ("antenna_wall_donor", antenna(stem=True) + sub_at(1.2, -3.4, "D"), "Wall-mounted antenna (donor)", "Antena de pared (donante)"),
+            ("antenna_directional", antenna() + [line(1.6, 2.4, -1.0, 2.4), arrow_head(-1.6, 2.4, 180)], "Directional antenna", "Antena direccional"),
+            ("antenna_omnidirectional", antenna() + [line(-1.0, 2.4, 1.0, 2.4), arrow_head(-1.6, 2.4, 180), arrow_head(1.6, 2.4, 0)],
+             "Omnidirectional antenna", "Antena omnidireccional"),
+            ("splitter", [line(-1.6, 0, 0.6, 0), arrow_head(-2.2, 0, 180), line(0.6, 0, 2.4, 1.2), line(0.6, 0, 2.4, -1.2),
+                          arrow_head(2.9, 1.5, 33.7), arrow_head(2.9, -1.5, -33.7)], "Splitter", "Divisor")]
+
+
+# ---------------------------------------------------------------- pre-incident planning (9.2 to 9.5)
+def plan_triangle(code=""):
+    out = [poly([(-3.0, -2.2), (3.0, -2.2), (0, 3.0)])]
+    return out + ([centred(0, -0.9, code, 1.7 if len(code) > 2 else 1.9)] if code else [])
+
+
+def plan_diamond(code=""):
+    out = [poly([(-3.6, 0), (0, 2.1), (3.6, 0), (0, -2.1)])]
+    return out + ([centred(0, 0, code, 1.8)] if code else [])
+
+
+def plan_circle(code=""):
+    return [circle(0, 0, 2.2)] + ([centred(0, 0, code, 1.6 if len(code) > 2 else 1.9)] if code else [])
+
+
+def plan_square(code=""):
+    return [poly([(-2.2, -2.2), (2.2, -2.2), (2.2, 2.2), (-2.2, 2.2)])] + ([centred(0, 0, code, 1.9)] if code else [])
+
+
+def preplan():
+    rows = [("preplan_feature", plan_triangle(), "Pre-incident plan: access, assessment, ventilation features and utility shutoffs (basic shape)",
+             "Plan de preincendio: accesos, puntos de evaluación, ventilación y cortes de servicios (forma básica)")]
+    for code, key, en, es in [("FD", "access_point", "Fire department access point", "Acceso para bomberos"),
+                              ("K", "key_box", "Fire department key box", "Caja de llaves para bomberos"),
+                              ("RA", "roof_access", "Roof access", "Acceso a la cubierta"),
+                              ("AP", "annunciator", "Fire alarm annunciator panel", "Panel anunciador de alarma"),
+                              ("RP", "reset_panel", "Fire alarm reset panel", "Panel de reposición de alarma"),
+                              ("CP", "voice_panel", "Fire alarm voice communication panel", "Panel de comunicación por voz"),
+                              ("SP", "smoke_control_panel", "Smoke control and pressurization panel", "Panel de control de humo y presurización"),
+                              ("WB", "water_flow_bell", "Sprinkler system water flow bell", "Campana de flujo del sistema de rociadores"),
+                              ("SL", "skylight", "Ventilation feature: skylight", "Ventilación: claraboya"),
+                              ("SV", "smoke_vent", "Ventilation feature: smoke vent", "Ventilación: exutorio de humo"),
+                              ("E", "shutoff_electric", "Utility shutoff: electric", "Corte de servicio: electricidad"),
+                              ("W", "shutoff_water", "Utility shutoff: domestic water", "Corte de servicio: agua"),
+                              ("G", "shutoff_gas", "Utility shutoff: gas", "Corte de servicio: gas"),
+                              ("LPG", "shutoff_lpg", "LP-Gas shutoff", "Corte de GLP"),
+                              ("NG", "shutoff_natural_gas", "Natural gas shutoff", "Corte de gas natural"),
+                              ("CNG", "shutoff_cng", "Compressed natural gas shutoff", "Corte de GNC")]:
+        rows.append((f"preplan_{key}", plan_triangle(code), en, es))
+    rows.append(("preplan_detection", plan_diamond(), "Pre-incident plan: detection and extinguishing equipment (basic shape)",
+                 "Plan de preincendio: detección y extinción (forma básica)"))
+    for code, key, en, es in [("DD", "duct_detector", "Duct detector", "Detector de conducto"), ("HD", "heat_detector", "Heat detector", "Detector de temperatura"),
+                              ("SD", "smoke_detector", "Smoke detector", "Detector de humo"), ("FS", "flow_switch", "Flow switch (water)", "Interruptor de flujo (agua)"),
+                              ("FG", "fuel_gas", "Fuel gas system", "Sistema de gas combustible"),
+                              ("PS", "pull_station", "Manual station (pull station, fire alarm box)", "Pulsador manual"),
+                              ("TS", "tamper_switch", "Tamper switch", "Supervisor de válvula"), ("HL", "halon", "Halon system", "Sistema de halón"),
+                              ("DC", "dry_chemical", "Dry chemical system", "Sistema de polvo químico"),
+                              ("CO₂", "co2", "Carbon dioxide system", "Sistema de dióxido de carbono"),
+                              ("WC", "wet_chemical", "Wet chemical system", "Sistema de químico húmedo"), ("FO", "foam", "Foam system", "Sistema de espuma"),
+                              ("CA", "clean_agent", "Clean agent system", "Sistema de agente limpio"),
+                              ("BSD", "beam_detector", "Beam smoke detector", "Detector de humo lineal")]:
+        rows.append((f"preplan_{key}", plan_diamond(code), en, es))
+    rows.append(("preplan_water", plan_circle(), "Pre-incident plan: water flow control valves and water sources (basic shape)",
+                 "Plan de preincendio: válvulas de control y fuentes de agua (forma básica)"))
+    for code, key, en, es in [("PIV", "post_indicator_valve", "Post-indicator valve", "Válvula con poste indicador"),
+                              ("RV", "riser_valve", "Riser valve", "Válvula de montante"), ("ZV", "zone_valve", "Sprinkler zone valve", "Válvula de zona de rociadores"),
+                              ("SCV", "sectional_valve", "Sectional control valve", "Válvula de sectorización"),
+                              ("HC", "hose_cabinet", "Hose cabinet or connection", "Gabinete o conexión de manguera"),
+                              ("WH", "wall_hydrant", "Wall hydrant", "Hidrante de pared"), ("TH", "test_header", "Test header (fire pump)", "Cabezal de prueba (bomba)"),
+                              ("TC", "inspector_test", "Inspector's test connection", "Conexión de prueba del inspector"),
+                              ("FH", "fire_hydrant", "Fire hydrant", "Hidrante"), ("FDC", "fdc", "Fire department connection", "Boca de impulsión"),
+                              ("DS", "drafting_site", "Drafting site", "Punto de aspiración"), ("WT", "water_tank", "Water tank", "Tanque de agua")]:
+        rows.append((f"preplan_{key}", plan_circle(code), en, es))
+    rows.append(("preplan_room", plan_square(), "Pre-incident plan: equipment room (basic shape)", "Plan de preincendio: sala de equipos (forma básica)"))
+    for code, key, en, es in [("AC", "ac_room", "Air-conditioning equipment room", "Sala de aire acondicionado"),
+                              ("EE", "elevator_room", "Elevator equipment room", "Sala de máquinas de ascensores"),
+                              ("EG", "generator_room", "Emergency generator room", "Sala del grupo electrógeno"),
+                              ("FP", "fire_pump_room", "Fire pump room", "Sala de bombas de incendio"),
+                              ("TE", "telephone_room", "Telephone equipment room", "Sala de equipos telefónicos"),
+                              ("BR", "boiler_room", "Boiler room", "Sala de calderas"),
+                              ("ET", "electrical_room", "Electrical/transformer room", "Sala eléctrica o de transformadores")]:
+        rows.append((f"preplan_{key}", plan_square(code), en, es))
+    return rows
+
+
 GROUPS = [("8.2", "control units", control_units), ("8.3", "initiating devices", initiating),
           ("8.4.2", "notification appliances", lambda: notification()[:19]),
           ("8.4.3", "emergency communications notification", lambda: notification()[19:]),
@@ -1199,7 +1384,13 @@ GROUPS = [("8.2", "control units", control_units), ("8.3", "initiating devices",
           ("7.2", "water supply and distribution", water_supply), ("7.6.1", "extinguishing systems", extinguishing_systems),
           ("7.6.1.5", "fire pumps and pump room", fire_pumps), ("8.6", "smoke control", smoke_control),
           ("6.3.3", "walls", walls), ("6.3.4", "openings, vertical shafts and egress", openings), ("6.3.5", "floors and roofs", floors),
-          ("6.3.6", "building features", building_features)]
+          ("6.3.6", "building features", building_features), ("7.4", "emergency lighting and exit marking", lambda: lighting()[:9]),
+          ("7.5", "alarm indicating appliances", lambda: lighting()[9:]), ("7.9", "special extinguishing equipment", lambda: special_equipment()[:13]),
+          ("A.7.6.2.1", "sprinklers with temperature rating", lambda: special_equipment()[13:]), ("8.7", "emergency responder radio", radio),
+          ("9.2", "pre-incident planning: access, assessment, ventilation and shutoffs", lambda: preplan()[:17]),
+          ("9.3", "pre-incident planning: detection and extinguishing", lambda: preplan()[17:32]),
+          ("9.4", "pre-incident planning: water control and sources", lambda: preplan()[32:45]),
+          ("9.5", "pre-incident planning: equipment rooms", lambda: preplan()[45:])]
 
 
 # ---------------------------------------------------------------- DXF writing

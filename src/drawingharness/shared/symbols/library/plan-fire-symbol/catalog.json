@@ -11678,6 +11678,2301 @@
     "<<",
     ">>"
    ]
+  },
+  {
+   "id": "fire_emergency_light_battery",
+   "file": "291_F_PLAN_NFPA170_emergency_light_battery.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -5.1,
+    "y": -2.5,
+    "w": 10.2,
+    "h": 4.0
+   },
+   "size": {
+    "w": 10.2,
+    "h": 4.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Emergency light, battery-powered (indicate number of lamps)",
+    "es": "Luz de emergencia autónoma (indicar número de lámparas)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_exit_sign_single",
+   "file": "291_F_PLAN_NFPA170_exit_sign_single.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -1.9,
+    "y": -1.9,
+    "w": 3.8,
+    "h": 5.2
+   },
+   "size": {
+    "w": 3.8,
+    "h": 5.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Illuminated exit sign, single face (indicate flow direction)",
+    "es": "Cartel de salida iluminado, una cara (indicar sentido)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_exit_sign_double",
+   "file": "291_F_PLAN_NFPA170_exit_sign_double.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -1.9,
+    "y": -3.3,
+    "w": 3.8,
+    "h": 6.6
+   },
+   "size": {
+    "w": 3.8,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Illuminated exit sign, double face (indicate flow direction)",
+    "es": "Cartel de salida iluminado, dos caras (indicar sentido)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_emergency_light_exit_sign",
+   "file": "291_F_PLAN_NFPA170_emergency_light_exit_sign.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -5.1,
+    "y": -2.5,
+    "w": 10.2,
+    "h": 4.0
+   },
+   "size": {
+    "w": 10.2,
+    "h": 4.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Combined battery-powered emergency light and exit sign",
+    "es": "Luz de emergencia autónoma con cartel de salida"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_exit_lighting",
+   "file": "291_F_PLAN_NFPA170_exit_lighting.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.9,
+    "w": 6.2,
+    "h": 3.8
+   },
+   "size": {
+    "w": 6.2,
+    "h": 3.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Exit lighting (fixture, arrows and exit face as on drawings)",
+    "es": "Iluminación de salida (equipo, flechas y cara según planos)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_emergency_luminaire",
+   "file": "291_F_PLAN_NFPA170_emergency_luminaire.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -1.7,
+    "y": -1.7,
+    "w": 3.4,
+    "h": 3.4
+   },
+   "size": {
+    "w": 3.4,
+    "h": 3.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Luminaire providing emergency illumination",
+    "es": "Luminaria con iluminación de emergencia"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_directional_sounder_wall",
+   "file": "291_F_PLAN_NFPA170_directional_sounder_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -3.7,
+    "y": -2.3,
+    "w": 7.0,
+    "h": 4.4
+   },
+   "size": {
+    "w": 7.0,
+    "h": 4.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Directional sounder, exit marking audible appliance, wall mounted",
+    "es": "Sonador direccional de señalización de salida, de pared"
+   },
+   "fixed_texts": [
+    "E"
+   ]
+  },
+  {
+   "id": "fire_directional_sounder_ceiling",
+   "file": "291_F_PLAN_NFPA170_directional_sounder_ceiling.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.3,
+    "w": 5.4,
+    "h": 4.4
+   },
+   "size": {
+    "w": 5.4,
+    "h": 4.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Directional sounder, exit marking audible appliance, ceiling mounted",
+    "es": "Sonador direccional de señalización de salida, de techo"
+   },
+   "fixed_texts": [
+    "E"
+   ]
+  },
+  {
+   "id": "fire_exit_strip_lighting",
+   "file": "291_F_PLAN_NFPA170_exit_strip_lighting.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency lighting and exit marking",
+   "standard_table": "7.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -3.27,
+    "w": 5.0,
+    "h": 4.97
+   },
+   "size": {
+    "w": 5.0,
+    "h": 4.97
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Directional exit indicating strip lighting",
+    "es": "Banda luminosa direccional de salida"
+   },
+   "fixed_texts": [
+    "E"
+   ]
+  },
+  {
+   "id": "fire_water_motor_gong",
+   "file": "291_F_PLAN_NFPA170_water_motor_gong.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "alarm indicating appliances",
+   "standard_table": "7.5",
+   "viewBox": {
+    "x": -6.6,
+    "y": -5.0,
+    "w": 13.2,
+    "h": 6.5
+   },
+   "size": {
+    "w": 13.2,
+    "h": 6.5
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water motor alarm (water motor gong)",
+    "es": "Alarma hidromecánica (campana hidráulica)"
+   },
+   "fixed_texts": [
+    "W"
+   ]
+  },
+  {
+   "id": "fire_electric_bell",
+   "file": "291_F_PLAN_NFPA170_electric_bell.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "alarm indicating appliances",
+   "standard_table": "7.5",
+   "viewBox": {
+    "x": -6.6,
+    "y": -4.2,
+    "w": 13.2,
+    "h": 5.7
+   },
+   "size": {
+    "w": 13.2,
+    "h": 5.7
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Electric bell",
+    "es": "Campana eléctrica"
+   },
+   "fixed_texts": [
+    "E"
+   ]
+  },
+  {
+   "id": "fire_agent_container",
+   "file": "291_F_PLAN_NFPA170_agent_container.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -1.6,
+    "w": 3.565,
+    "h": 3.2
+   },
+   "size": {
+    "w": 3.565,
+    "h": 3.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Agent storage container (specify agent and mounting)",
+    "es": "Contenedor de agente (indicar agente y montaje)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_agent_container_foam",
+   "file": "291_F_PLAN_NFPA170_agent_container_foam.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -1.6,
+    "w": 6.312,
+    "h": 5.25
+   },
+   "size": {
+    "w": 6.312,
+    "h": 5.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Agent storage container, foam",
+    "es": "Contenedor de agente, espuma"
+   },
+   "fixed_texts": [
+    "FO"
+   ]
+  },
+  {
+   "id": "fire_agent_container_halon",
+   "file": "291_F_PLAN_NFPA170_agent_container_halon.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -1.6,
+    "w": 6.312,
+    "h": 5.25
+   },
+   "size": {
+    "w": 6.312,
+    "h": 5.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Agent storage container, Halon",
+    "es": "Contenedor de agente, halón"
+   },
+   "fixed_texts": [
+    "HL"
+   ]
+  },
+  {
+   "id": "fire_agent_container_co2",
+   "file": "291_F_PLAN_NFPA170_agent_container_co2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -1.6,
+    "w": 7.608,
+    "h": 5.25
+   },
+   "size": {
+    "w": 7.608,
+    "h": 5.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Agent storage container, carbon dioxide",
+    "es": "Contenedor de agente, dióxido de carbono"
+   },
+   "fixed_texts": [
+    "CO₂"
+   ]
+  },
+  {
+   "id": "fire_agent_container_clean_agent",
+   "file": "291_F_PLAN_NFPA170_agent_container_clean_agent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -1.6,
+    "w": 6.312,
+    "h": 5.25
+   },
+   "size": {
+    "w": 6.312,
+    "h": 5.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Agent storage container, clean agent",
+    "es": "Contenedor de agente, agente limpio"
+   },
+   "fixed_texts": [
+    "CA"
+   ]
+  },
+  {
+   "id": "fire_agent_container_dry_chemical",
+   "file": "291_F_PLAN_NFPA170_agent_container_dry_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -1.6,
+    "w": 6.312,
+    "h": 5.25
+   },
+   "size": {
+    "w": 6.312,
+    "h": 5.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Agent storage container, dry chemical",
+    "es": "Contenedor de agente, polvo químico"
+   },
+   "fixed_texts": [
+    "DC"
+   ]
+  },
+  {
+   "id": "fire_agent_container_water_mist",
+   "file": "291_F_PLAN_NFPA170_agent_container_water_mist.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -1.6,
+    "w": 6.312,
+    "h": 5.25
+   },
+   "size": {
+    "w": 6.312,
+    "h": 5.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Agent storage container, water mist",
+    "es": "Contenedor de agente, agua nebulizada"
+   },
+   "fixed_texts": [
+    "WM"
+   ]
+  },
+  {
+   "id": "fire_agent_container_wet_chemical",
+   "file": "291_F_PLAN_NFPA170_agent_container_wet_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -1.6,
+    "w": 6.312,
+    "h": 5.25
+   },
+   "size": {
+    "w": 6.312,
+    "h": 5.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Agent storage container, wet chemical",
+    "es": "Contenedor de agente, químico húmedo"
+   },
+   "fixed_texts": [
+    "WC"
+   ]
+  },
+  {
+   "id": "fire_agent_container_hybrid_water",
+   "file": "291_F_PLAN_NFPA170_agent_container_hybrid_water.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.1,
+    "w": 9.104,
+    "h": 6.25
+   },
+   "size": {
+    "w": 9.104,
+    "h": 6.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water storage container of a hybrid (water and inert gas) system",
+    "es": "Contenedor de agua de sistema híbrido (agua y gas inerte)"
+   },
+   "fixed_texts": [
+    "HY-W"
+   ]
+  },
+  {
+   "id": "fire_agent_container_hybrid_gas",
+   "file": "291_F_PLAN_NFPA170_agent_container_hybrid_gas.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.1,
+    "w": 10.4,
+    "h": 6.25
+   },
+   "size": {
+    "w": 10.4,
+    "h": 6.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Inert gas storage container of a hybrid (water and inert gas) system",
+    "es": "Contenedor de gas inerte de sistema híbrido (agua y gas inerte)"
+   },
+   "fixed_texts": [
+    "HY-IG"
+   ]
+  },
+  {
+   "id": "fire_special_spray_nozzle",
+   "file": "291_F_PLAN_NFPA170_special_spray_nozzle.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -5.3,
+    "y": -3.1,
+    "w": 10.6,
+    "h": 3.4
+   },
+   "size": {
+    "w": 10.6,
+    "h": 3.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Special spray nozzle (specify type, orifice and size)",
+    "es": "Boquilla especial (indicar tipo, orificio y tamaño)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fusible_link",
+   "file": "291_F_PLAN_NFPA170_fusible_link.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -3.7,
+    "y": -1.5,
+    "w": 7.4,
+    "h": 3.0
+   },
+   "size": {
+    "w": 7.4,
+    "h": 3.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fusible link (specify degrees)",
+    "es": "Fusible térmico (indicar temperatura)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fusible_link_electrothermal",
+   "file": "291_F_PLAN_NFPA170_fusible_link_electrothermal.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "special extinguishing equipment",
+   "standard_table": "7.9",
+   "viewBox": {
+    "x": -3.7,
+    "y": -1.5,
+    "w": 10.888,
+    "h": 4.85
+   },
+   "size": {
+    "w": 10.888,
+    "h": 4.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fusible link with electrothermal feature",
+    "es": "Fusible térmico con disparo electrotérmico"
+   },
+   "fixed_texts": [
+    "ETL"
+   ]
+  },
+  {
+   "id": "fire_sprinkler_upright_sprig_rated",
+   "file": "291_F_PLAN_NFPA170_sprinkler_upright_sprig_rated.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers with temperature rating",
+   "standard_table": "A.7.6.2.1",
+   "viewBox": {
+    "x": -1.8,
+    "y": -3.1,
+    "w": 20.348,
+    "h": 4.9
+   },
+   "size": {
+    "w": 20.348,
+    "h": 4.9
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "temperature",
+     "placeholder": "{temperature}",
+     "example": "93 \\U+00B0C",
+     "x": 1.4,
+     "y": -1.0,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Upright sprinkler on sprig with its temperature rating",
+    "es": "Rociador montante sobre derivación con su temperatura"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sprinkler_pendent_drop_rated",
+   "file": "291_F_PLAN_NFPA170_sprinkler_pendent_drop_rated.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers with temperature rating",
+   "standard_table": "A.7.6.2.1",
+   "viewBox": {
+    "x": -1.8,
+    "y": -3.1,
+    "w": 20.348,
+    "h": 4.9
+   },
+   "size": {
+    "w": 20.348,
+    "h": 4.9
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "temperature",
+     "placeholder": "{temperature}",
+     "example": "141 \\U+00B0C",
+     "x": 1.4,
+     "y": -1.0,
+     "anchor": "start",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Pendent sprinkler on drop with its temperature rating",
+    "es": "Rociador colgante sobre bajada con su temperatura"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_arcs",
+   "file": "291_F_PLAN_NFPA170_arcs.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.1,
+    "w": 9.0,
+    "h": 4.2
+   },
+   "size": {
+    "w": 9.0,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "In-building auxiliary radio communication system",
+    "es": "Sistema auxiliar de radiocomunicación en el edificio"
+   },
+   "fixed_texts": [
+    "ARCS"
+   ]
+  },
+  {
+   "id": "fire_erces",
+   "file": "291_F_PLAN_NFPA170_erces.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -5.35,
+    "y": -2.1,
+    "w": 10.7,
+    "h": 4.2
+   },
+   "size": {
+    "w": 10.7,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Emergency responder communication enhancement system (ERCES)",
+    "es": "Sistema de refuerzo de comunicaciones para servicios de emergencia (ERCES)"
+   },
+   "fixed_texts": [
+    "ERCES"
+   ]
+  },
+  {
+   "id": "fire_erces_fiber_repeater",
+   "file": "291_F_PLAN_NFPA170_erces_fiber_repeater.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -5.35,
+    "y": -2.1,
+    "w": 12.396,
+    "h": 6.25
+   },
+   "size": {
+    "w": 12.396,
+    "h": 6.25
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "ERCES fiber repeater",
+    "es": "Repetidor de fibra del ERCES"
+   },
+   "fixed_texts": [
+    "ERCES",
+    "F"
+   ]
+  },
+  {
+   "id": "fire_erces_annunciator",
+   "file": "291_F_PLAN_NFPA170_erces_annunciator.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -7.05,
+    "y": -2.1,
+    "w": 14.1,
+    "h": 4.2
+   },
+   "size": {
+    "w": 14.1,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "ERCES annunciator",
+    "es": "Anunciador del ERCES"
+   },
+   "fixed_texts": [
+    "ERCES A"
+   ]
+  },
+  {
+   "id": "fire_antenna_ceiling",
+   "file": "291_F_PLAN_NFPA170_antenna_ceiling.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -2.0,
+    "y": -1.393,
+    "w": 4.0,
+    "h": 2.785
+   },
+   "size": {
+    "w": 4.0,
+    "h": 2.785
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Ceiling-mounted antenna",
+    "es": "Antena de techo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_antenna_wall",
+   "file": "291_F_PLAN_NFPA170_antenna_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -2.0,
+    "y": -1.393,
+    "w": 4.0,
+    "h": 4.093
+   },
+   "size": {
+    "w": 4.0,
+    "h": 4.093
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall-mounted antenna",
+    "es": "Antena de pared"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_antenna_wall_donor",
+   "file": "291_F_PLAN_NFPA170_antenna_wall_donor.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -2.0,
+    "y": -1.393,
+    "w": 4.796,
+    "h": 5.543
+   },
+   "size": {
+    "w": 4.796,
+    "h": 5.543
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall-mounted antenna (donor)",
+    "es": "Antena de pared (donante)"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_antenna_directional",
+   "file": "291_F_PLAN_NFPA170_antenna_directional.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -2.0,
+    "y": -3.1,
+    "w": 4.0,
+    "h": 4.493
+   },
+   "size": {
+    "w": 4.0,
+    "h": 4.493
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Directional antenna",
+    "es": "Antena direccional"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_antenna_omnidirectional",
+   "file": "291_F_PLAN_NFPA170_antenna_omnidirectional.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -2.0,
+    "y": -3.1,
+    "w": 4.0,
+    "h": 4.493
+   },
+   "size": {
+    "w": 4.0,
+    "h": 4.493
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Omnidirectional antenna",
+    "es": "Antena omnidireccional"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_splitter",
+   "file": "291_F_PLAN_NFPA170_splitter.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "emergency responder radio",
+   "standard_table": "8.7",
+   "viewBox": {
+    "x": -2.5,
+    "y": -1.8,
+    "w": 5.7,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.7,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Splitter",
+    "es": "Divisor"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_preplan_feature",
+   "file": "291_F_PLAN_NFPA170_preplan_feature.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pre-incident plan: access, assessment, ventilation features and utility shutoffs (basic shape)",
+    "es": "Plan de preincendio: accesos, puntos de evaluación, ventilación y cortes de servicios (forma básica)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_preplan_access_point",
+   "file": "291_F_PLAN_NFPA170_preplan_access_point.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire department access point",
+    "es": "Acceso para bomberos"
+   },
+   "fixed_texts": [
+    "FD"
+   ]
+  },
+  {
+   "id": "fire_preplan_key_box",
+   "file": "291_F_PLAN_NFPA170_preplan_key_box.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire department key box",
+    "es": "Caja de llaves para bomberos"
+   },
+   "fixed_texts": [
+    "K"
+   ]
+  },
+  {
+   "id": "fire_preplan_roof_access",
+   "file": "291_F_PLAN_NFPA170_preplan_roof_access.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Roof access",
+    "es": "Acceso a la cubierta"
+   },
+   "fixed_texts": [
+    "RA"
+   ]
+  },
+  {
+   "id": "fire_preplan_annunciator",
+   "file": "291_F_PLAN_NFPA170_preplan_annunciator.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm annunciator panel",
+    "es": "Panel anunciador de alarma"
+   },
+   "fixed_texts": [
+    "AP"
+   ]
+  },
+  {
+   "id": "fire_preplan_reset_panel",
+   "file": "291_F_PLAN_NFPA170_preplan_reset_panel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm reset panel",
+    "es": "Panel de reposición de alarma"
+   },
+   "fixed_texts": [
+    "RP"
+   ]
+  },
+  {
+   "id": "fire_preplan_voice_panel",
+   "file": "291_F_PLAN_NFPA170_preplan_voice_panel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire alarm voice communication panel",
+    "es": "Panel de comunicación por voz"
+   },
+   "fixed_texts": [
+    "CP"
+   ]
+  },
+  {
+   "id": "fire_preplan_smoke_control_panel",
+   "file": "291_F_PLAN_NFPA170_preplan_smoke_control_panel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke control and pressurization panel",
+    "es": "Panel de control de humo y presurización"
+   },
+   "fixed_texts": [
+    "SP"
+   ]
+  },
+  {
+   "id": "fire_preplan_water_flow_bell",
+   "file": "291_F_PLAN_NFPA170_preplan_water_flow_bell.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Sprinkler system water flow bell",
+    "es": "Campana de flujo del sistema de rociadores"
+   },
+   "fixed_texts": [
+    "WB"
+   ]
+  },
+  {
+   "id": "fire_preplan_skylight",
+   "file": "291_F_PLAN_NFPA170_preplan_skylight.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Ventilation feature: skylight",
+    "es": "Ventilación: claraboya"
+   },
+   "fixed_texts": [
+    "SL"
+   ]
+  },
+  {
+   "id": "fire_preplan_smoke_vent",
+   "file": "291_F_PLAN_NFPA170_preplan_smoke_vent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Ventilation feature: smoke vent",
+    "es": "Ventilación: exutorio de humo"
+   },
+   "fixed_texts": [
+    "SV"
+   ]
+  },
+  {
+   "id": "fire_preplan_shutoff_electric",
+   "file": "291_F_PLAN_NFPA170_preplan_shutoff_electric.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Utility shutoff: electric",
+    "es": "Corte de servicio: electricidad"
+   },
+   "fixed_texts": [
+    "E"
+   ]
+  },
+  {
+   "id": "fire_preplan_shutoff_water",
+   "file": "291_F_PLAN_NFPA170_preplan_shutoff_water.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Utility shutoff: domestic water",
+    "es": "Corte de servicio: agua"
+   },
+   "fixed_texts": [
+    "W"
+   ]
+  },
+  {
+   "id": "fire_preplan_shutoff_gas",
+   "file": "291_F_PLAN_NFPA170_preplan_shutoff_gas.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Utility shutoff: gas",
+    "es": "Corte de servicio: gas"
+   },
+   "fixed_texts": [
+    "G"
+   ]
+  },
+  {
+   "id": "fire_preplan_shutoff_lpg",
+   "file": "291_F_PLAN_NFPA170_preplan_shutoff_lpg.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "LP-Gas shutoff",
+    "es": "Corte de GLP"
+   },
+   "fixed_texts": [
+    "LPG"
+   ]
+  },
+  {
+   "id": "fire_preplan_shutoff_natural_gas",
+   "file": "291_F_PLAN_NFPA170_preplan_shutoff_natural_gas.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Natural gas shutoff",
+    "es": "Corte de gas natural"
+   },
+   "fixed_texts": [
+    "NG"
+   ]
+  },
+  {
+   "id": "fire_preplan_shutoff_cng",
+   "file": "291_F_PLAN_NFPA170_preplan_shutoff_cng.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: access, assessment, ventilation and shutoffs",
+   "standard_table": "9.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 5.8
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Compressed natural gas shutoff",
+    "es": "Corte de GNC"
+   },
+   "fixed_texts": [
+    "CNG"
+   ]
+  },
+  {
+   "id": "fire_preplan_detection",
+   "file": "291_F_PLAN_NFPA170_preplan_detection.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pre-incident plan: detection and extinguishing equipment (basic shape)",
+    "es": "Plan de preincendio: detección y extinción (forma básica)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_preplan_duct_detector",
+   "file": "291_F_PLAN_NFPA170_preplan_duct_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Duct detector",
+    "es": "Detector de conducto"
+   },
+   "fixed_texts": [
+    "DD"
+   ]
+  },
+  {
+   "id": "fire_preplan_heat_detector",
+   "file": "291_F_PLAN_NFPA170_preplan_heat_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Heat detector",
+    "es": "Detector de temperatura"
+   },
+   "fixed_texts": [
+    "HD"
+   ]
+  },
+  {
+   "id": "fire_preplan_smoke_detector",
+   "file": "291_F_PLAN_NFPA170_preplan_smoke_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke detector",
+    "es": "Detector de humo"
+   },
+   "fixed_texts": [
+    "SD"
+   ]
+  },
+  {
+   "id": "fire_preplan_flow_switch",
+   "file": "291_F_PLAN_NFPA170_preplan_flow_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Flow switch (water)",
+    "es": "Interruptor de flujo (agua)"
+   },
+   "fixed_texts": [
+    "FS"
+   ]
+  },
+  {
+   "id": "fire_preplan_fuel_gas",
+   "file": "291_F_PLAN_NFPA170_preplan_fuel_gas.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fuel gas system",
+    "es": "Sistema de gas combustible"
+   },
+   "fixed_texts": [
+    "FG"
+   ]
+  },
+  {
+   "id": "fire_preplan_pull_station",
+   "file": "291_F_PLAN_NFPA170_preplan_pull_station.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Manual station (pull station, fire alarm box)",
+    "es": "Pulsador manual"
+   },
+   "fixed_texts": [
+    "PS"
+   ]
+  },
+  {
+   "id": "fire_preplan_tamper_switch",
+   "file": "291_F_PLAN_NFPA170_preplan_tamper_switch.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Tamper switch",
+    "es": "Supervisor de válvula"
+   },
+   "fixed_texts": [
+    "TS"
+   ]
+  },
+  {
+   "id": "fire_preplan_halon",
+   "file": "291_F_PLAN_NFPA170_preplan_halon.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Halon system",
+    "es": "Sistema de halón"
+   },
+   "fixed_texts": [
+    "HL"
+   ]
+  },
+  {
+   "id": "fire_preplan_dry_chemical",
+   "file": "291_F_PLAN_NFPA170_preplan_dry_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry chemical system",
+    "es": "Sistema de polvo químico"
+   },
+   "fixed_texts": [
+    "DC"
+   ]
+  },
+  {
+   "id": "fire_preplan_co2",
+   "file": "291_F_PLAN_NFPA170_preplan_co2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Carbon dioxide system",
+    "es": "Sistema de dióxido de carbono"
+   },
+   "fixed_texts": [
+    "CO₂"
+   ]
+  },
+  {
+   "id": "fire_preplan_wet_chemical",
+   "file": "291_F_PLAN_NFPA170_preplan_wet_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wet chemical system",
+    "es": "Sistema de químico húmedo"
+   },
+   "fixed_texts": [
+    "WC"
+   ]
+  },
+  {
+   "id": "fire_preplan_foam",
+   "file": "291_F_PLAN_NFPA170_preplan_foam.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Foam system",
+    "es": "Sistema de espuma"
+   },
+   "fixed_texts": [
+    "FO"
+   ]
+  },
+  {
+   "id": "fire_preplan_clean_agent",
+   "file": "291_F_PLAN_NFPA170_preplan_clean_agent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Clean agent system",
+    "es": "Sistema de agente limpio"
+   },
+   "fixed_texts": [
+    "CA"
+   ]
+  },
+  {
+   "id": "fire_preplan_beam_detector",
+   "file": "291_F_PLAN_NFPA170_preplan_beam_detector.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: detection and extinguishing",
+   "standard_table": "9.3",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.4,
+    "w": 7.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Beam smoke detector",
+    "es": "Detector de humo lineal"
+   },
+   "fixed_texts": [
+    "BSD"
+   ]
+  },
+  {
+   "id": "fire_preplan_water",
+   "file": "291_F_PLAN_NFPA170_preplan_water.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pre-incident plan: water flow control valves and water sources (basic shape)",
+    "es": "Plan de preincendio: válvulas de control y fuentes de agua (forma básica)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_preplan_post_indicator_valve",
+   "file": "291_F_PLAN_NFPA170_preplan_post_indicator_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Post-indicator valve",
+    "es": "Válvula con poste indicador"
+   },
+   "fixed_texts": [
+    "PIV"
+   ]
+  },
+  {
+   "id": "fire_preplan_riser_valve",
+   "file": "291_F_PLAN_NFPA170_preplan_riser_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Riser valve",
+    "es": "Válvula de montante"
+   },
+   "fixed_texts": [
+    "RV"
+   ]
+  },
+  {
+   "id": "fire_preplan_zone_valve",
+   "file": "291_F_PLAN_NFPA170_preplan_zone_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Sprinkler zone valve",
+    "es": "Válvula de zona de rociadores"
+   },
+   "fixed_texts": [
+    "ZV"
+   ]
+  },
+  {
+   "id": "fire_preplan_sectional_valve",
+   "file": "291_F_PLAN_NFPA170_preplan_sectional_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Sectional control valve",
+    "es": "Válvula de sectorización"
+   },
+   "fixed_texts": [
+    "SCV"
+   ]
+  },
+  {
+   "id": "fire_preplan_hose_cabinet",
+   "file": "291_F_PLAN_NFPA170_preplan_hose_cabinet.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hose cabinet or connection",
+    "es": "Gabinete o conexión de manguera"
+   },
+   "fixed_texts": [
+    "HC"
+   ]
+  },
+  {
+   "id": "fire_preplan_wall_hydrant",
+   "file": "291_F_PLAN_NFPA170_preplan_wall_hydrant.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall hydrant",
+    "es": "Hidrante de pared"
+   },
+   "fixed_texts": [
+    "WH"
+   ]
+  },
+  {
+   "id": "fire_preplan_test_header",
+   "file": "291_F_PLAN_NFPA170_preplan_test_header.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Test header (fire pump)",
+    "es": "Cabezal de prueba (bomba)"
+   },
+   "fixed_texts": [
+    "TH"
+   ]
+  },
+  {
+   "id": "fire_preplan_inspector_test",
+   "file": "291_F_PLAN_NFPA170_preplan_inspector_test.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Inspector's test connection",
+    "es": "Conexión de prueba del inspector"
+   },
+   "fixed_texts": [
+    "TC"
+   ]
+  },
+  {
+   "id": "fire_preplan_fire_hydrant",
+   "file": "291_F_PLAN_NFPA170_preplan_fire_hydrant.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire hydrant",
+    "es": "Hidrante"
+   },
+   "fixed_texts": [
+    "FH"
+   ]
+  },
+  {
+   "id": "fire_preplan_fdc",
+   "file": "291_F_PLAN_NFPA170_preplan_fdc.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire department connection",
+    "es": "Boca de impulsión"
+   },
+   "fixed_texts": [
+    "FDC"
+   ]
+  },
+  {
+   "id": "fire_preplan_drafting_site",
+   "file": "291_F_PLAN_NFPA170_preplan_drafting_site.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Drafting site",
+    "es": "Punto de aspiración"
+   },
+   "fixed_texts": [
+    "DS"
+   ]
+  },
+  {
+   "id": "fire_preplan_water_tank",
+   "file": "291_F_PLAN_NFPA170_preplan_water_tank.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: water control and sources",
+   "standard_table": "9.4",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water tank",
+    "es": "Tanque de agua"
+   },
+   "fixed_texts": [
+    "WT"
+   ]
+  },
+  {
+   "id": "fire_preplan_room",
+   "file": "291_F_PLAN_NFPA170_preplan_room.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: equipment rooms",
+   "standard_table": "9.5",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pre-incident plan: equipment room (basic shape)",
+    "es": "Plan de preincendio: sala de equipos (forma básica)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_preplan_ac_room",
+   "file": "291_F_PLAN_NFPA170_preplan_ac_room.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: equipment rooms",
+   "standard_table": "9.5",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Air-conditioning equipment room",
+    "es": "Sala de aire acondicionado"
+   },
+   "fixed_texts": [
+    "AC"
+   ]
+  },
+  {
+   "id": "fire_preplan_elevator_room",
+   "file": "291_F_PLAN_NFPA170_preplan_elevator_room.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: equipment rooms",
+   "standard_table": "9.5",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Elevator equipment room",
+    "es": "Sala de máquinas de ascensores"
+   },
+   "fixed_texts": [
+    "EE"
+   ]
+  },
+  {
+   "id": "fire_preplan_generator_room",
+   "file": "291_F_PLAN_NFPA170_preplan_generator_room.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: equipment rooms",
+   "standard_table": "9.5",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Emergency generator room",
+    "es": "Sala del grupo electrógeno"
+   },
+   "fixed_texts": [
+    "EG"
+   ]
+  },
+  {
+   "id": "fire_preplan_fire_pump_room",
+   "file": "291_F_PLAN_NFPA170_preplan_fire_pump_room.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: equipment rooms",
+   "standard_table": "9.5",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire pump room",
+    "es": "Sala de bombas de incendio"
+   },
+   "fixed_texts": [
+    "FP"
+   ]
+  },
+  {
+   "id": "fire_preplan_telephone_room",
+   "file": "291_F_PLAN_NFPA170_preplan_telephone_room.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: equipment rooms",
+   "standard_table": "9.5",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Telephone equipment room",
+    "es": "Sala de equipos telefónicos"
+   },
+   "fixed_texts": [
+    "TE"
+   ]
+  },
+  {
+   "id": "fire_preplan_boiler_room",
+   "file": "291_F_PLAN_NFPA170_preplan_boiler_room.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: equipment rooms",
+   "standard_table": "9.5",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Boiler room",
+    "es": "Sala de calderas"
+   },
+   "fixed_texts": [
+    "BR"
+   ]
+  },
+  {
+   "id": "fire_preplan_electrical_room",
+   "file": "291_F_PLAN_NFPA170_preplan_electrical_room.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "pre-incident planning: equipment rooms",
+   "standard_table": "9.5",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Electrical/transformer room",
+    "es": "Sala eléctrica o de transformadores"
+   },
+   "fixed_texts": [
+    "ET"
+   ]
   }
  ]
 }
