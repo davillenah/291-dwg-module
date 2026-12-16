@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_monitor_nozzle_dry.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.3 -1.9 5.6 3" width="5.6mm" height="3mm" role="img" aria-label="Monitor, seco (indicar orificio)">
+  <title>Monitor, seco (indicar orificio)</title>
+  <g id="fire_monitor_nozzle_dry" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <line x1="-2" y1="0" x2="-0.8" y2="0" stroke="#000000" stroke-width="0.18" />
+    <circle cx="0" cy="0" r="0.8" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="0.7" y1="-0.4" x2="3" y2="-1.6" stroke="#000000" stroke-width="0.18" />
+    <path d="M3 -1.6 L2.2977 -0.7834 L1.9283 -1.4931 Z" fill="#000000" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

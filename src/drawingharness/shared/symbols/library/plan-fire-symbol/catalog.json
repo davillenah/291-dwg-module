@@ -4859,6 +4859,2522 @@
    "fixed_texts": [
     "WT"
    ]
+  },
+  {
+   "id": "fire_upright",
+   "file": "291_F_PLAN_NFPA170_upright.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 3.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Upright sprinkler",
+    "es": "Rociador montante"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pendent",
+   "file": "291_F_PLAN_NFPA170_pendent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 3.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pendent sprinkler (note DP where dry pendent sprinklers are used)",
+    "es": "Rociador colgante (indicar DP si es colgante seco)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_upright_sprig",
+   "file": "291_F_PLAN_NFPA170_upright_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 3.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Upright sprinkler on sprig",
+    "es": "Rociador montante sobre derivación vertical"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_upright_riser_nipple",
+   "file": "291_F_PLAN_NFPA170_upright_riser_nipple.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -2.5,
+    "y": -3.8,
+    "w": 11.8,
+    "h": 7.6
+   },
+   "size": {
+    "w": 11.8,
+    "h": 7.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Upright sprinkler on top of riser nipple",
+    "es": "Rociador montante sobre niple de subida"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_upright_sprig_riser_nipple",
+   "file": "291_F_PLAN_NFPA170_upright_sprig_riser_nipple.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -2.5,
+    "y": -3.8,
+    "w": 11.8,
+    "h": 7.6
+   },
+   "size": {
+    "w": 11.8,
+    "h": 7.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Upright sprinkler on sprig on top of riser nipple",
+    "es": "Rociador montante sobre derivación en niple de subida"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pendent_drop",
+   "file": "291_F_PLAN_NFPA170_pendent_drop.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 3.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pendent sprinkler on drop nipple",
+    "es": "Rociador colgante sobre bajada"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sidewall",
+   "file": "291_F_PLAN_NFPA170_sidewall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.6,
+    "w": 3.6,
+    "h": 3.2
+   },
+   "size": {
+    "w": 3.6,
+    "h": 3.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Sidewall sprinkler",
+    "es": "Rociador de pared"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_upright_sprig_extended",
+   "file": "291_F_PLAN_NFPA170_upright_sprig_extended.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.997,
+    "y": -1.997,
+    "w": 3.994,
+    "h": 3.994
+   },
+   "size": {
+    "w": 3.994,
+    "h": 3.994
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Upright on sprig, extended coverage",
+    "es": "Montante sobre derivación, cobertura extendida"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pendent_drop_extended",
+   "file": "291_F_PLAN_NFPA170_pendent_drop_extended.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.997,
+    "y": -1.997,
+    "w": 3.994,
+    "h": 3.994
+   },
+   "size": {
+    "w": 3.994,
+    "h": 3.994
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pendent drop, extended coverage",
+    "es": "Colgante en bajada, cobertura extendida"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_upright_sprig_extended_guard",
+   "file": "291_F_PLAN_NFPA170_upright_sprig_extended_guard.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.997,
+    "y": -1.997,
+    "w": 6.281,
+    "h": 3.994
+   },
+   "size": {
+    "w": 6.281,
+    "h": 3.994
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Upright on sprig, extended coverage with guard",
+    "es": "Montante sobre derivación, cobertura extendida con protector"
+   },
+   "fixed_texts": [
+    "G"
+   ]
+  },
+  {
+   "id": "fire_pendent_drop_extended_guard",
+   "file": "291_F_PLAN_NFPA170_pendent_drop_extended_guard.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.997,
+    "y": -1.997,
+    "w": 6.281,
+    "h": 3.994
+   },
+   "size": {
+    "w": 6.281,
+    "h": 3.994
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pendent drop, extended coverage with guard",
+    "es": "Colgante en bajada, cobertura extendida con protector"
+   },
+   "fixed_texts": [
+    "G"
+   ]
+  },
+  {
+   "id": "fire_dry_upright_sprig",
+   "file": "291_F_PLAN_NFPA170_dry_upright_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 5.684,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.684,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry upright on sprig",
+    "es": "Montante seco sobre derivación"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_pendent_drop",
+   "file": "291_F_PLAN_NFPA170_dry_pendent_drop.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 5.684,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.684,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry pendent drop",
+    "es": "Colgante seco en bajada"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_upright_sprig_extended",
+   "file": "291_F_PLAN_NFPA170_dry_upright_sprig_extended.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.997,
+    "y": -1.997,
+    "w": 6.281,
+    "h": 3.994
+   },
+   "size": {
+    "w": 6.281,
+    "h": 3.994
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry upright on sprig, extended coverage",
+    "es": "Montante seco sobre derivación, cobertura extendida"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_pendent_drop_extended",
+   "file": "291_F_PLAN_NFPA170_dry_pendent_drop_extended.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.997,
+    "y": -1.997,
+    "w": 6.281,
+    "h": 3.994
+   },
+   "size": {
+    "w": 6.281,
+    "h": 3.994
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry pendent drop, extended coverage",
+    "es": "Colgante seco en bajada, cobertura extendida"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_horizontal_sidewall",
+   "file": "291_F_PLAN_NFPA170_dry_horizontal_sidewall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 5.684,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.684,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry horizontal sidewall",
+    "es": "Rociador seco de pared horizontal"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_horizontal_sidewall_alt",
+   "file": "291_F_PLAN_NFPA170_dry_horizontal_sidewall_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 5.684,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.684,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry horizontal sidewall, alternate symbol",
+    "es": "Rociador seco de pared horizontal, símbolo alternativo"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_horizontal_sidewall_extended",
+   "file": "291_F_PLAN_NFPA170_dry_horizontal_sidewall_extended.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 7.284,
+    "h": 3.6
+   },
+   "size": {
+    "w": 7.284,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry horizontal sidewall, extended coverage",
+    "es": "Rociador seco de pared horizontal, cobertura extendida"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_horizontal_sidewall_extended_alt",
+   "file": "291_F_PLAN_NFPA170_dry_horizontal_sidewall_extended_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 7.284,
+    "h": 3.6
+   },
+   "size": {
+    "w": 7.284,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry horizontal sidewall, extended coverage, alternate symbol",
+    "es": "Rociador seco de pared horizontal, cobertura extendida, alternativo"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_vertical_sidewall",
+   "file": "291_F_PLAN_NFPA170_dry_vertical_sidewall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 6.084,
+    "h": 3.6
+   },
+   "size": {
+    "w": 6.084,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry vertical sidewall sprinkler",
+    "es": "Rociador seco de pared vertical"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_dry_vertical_sidewall_alt",
+   "file": "291_F_PLAN_NFPA170_dry_vertical_sidewall_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 6.084,
+    "h": 3.6
+   },
+   "size": {
+    "w": 6.084,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry vertical sidewall sprinkler, alternate symbol",
+    "es": "Rociador seco de pared vertical, símbolo alternativo"
+   },
+   "fixed_texts": [
+    "D"
+   ]
+  },
+  {
+   "id": "fire_attic_upright",
+   "file": "291_F_PLAN_NFPA170_attic_upright.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic upright sprinkler",
+    "es": "Rociador de ático montante"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_upright_alt",
+   "file": "291_F_PLAN_NFPA170_attic_upright_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic upright sprinkler, alternate symbol",
+    "es": "Rociador de ático montante, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_upright_sprig",
+   "file": "291_F_PLAN_NFPA170_attic_upright_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic upright sprinkler on sprig",
+    "es": "Rociador de ático montante sobre derivación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_upright_sprig_alt",
+   "file": "291_F_PLAN_NFPA170_attic_upright_sprig_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic upright sprinkler on sprig, alternate symbol",
+    "es": "Rociador de ático montante sobre derivación, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_back_to_back",
+   "file": "291_F_PLAN_NFPA170_attic_back_to_back.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.8,
+    "w": 6.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic back to back",
+    "es": "Rociador de ático doble opuesto"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_back_to_back_alt",
+   "file": "291_F_PLAN_NFPA170_attic_back_to_back_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.8,
+    "w": 6.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic back to back, alternate symbol",
+    "es": "Rociador de ático doble opuesto, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_single",
+   "file": "291_F_PLAN_NFPA170_attic_single.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 5.1,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.1,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic single directional",
+    "es": "Rociador de ático direccional"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_single_alt",
+   "file": "291_F_PLAN_NFPA170_attic_single_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 5.1,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.1,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic single directional, alternate symbol",
+    "es": "Rociador de ático direccional, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_hip_single",
+   "file": "291_F_PLAN_NFPA170_attic_hip_single.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 4.7,
+    "h": 3.6
+   },
+   "size": {
+    "w": 4.7,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic hip single directional",
+    "es": "Rociador de ático de limatesa direccional"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_hip_single_alt",
+   "file": "291_F_PLAN_NFPA170_attic_hip_single_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 4.7,
+    "h": 3.6
+   },
+   "size": {
+    "w": 4.7,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic hip single directional, alternate symbol",
+    "es": "Rociador de ático de limatesa direccional, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_back_to_back_sprig",
+   "file": "291_F_PLAN_NFPA170_attic_back_to_back_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.8,
+    "w": 6.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic back to back on sprig",
+    "es": "Rociador de ático doble opuesto sobre derivación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_back_to_back_sprig_alt",
+   "file": "291_F_PLAN_NFPA170_attic_back_to_back_sprig_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.8,
+    "w": 6.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic back to back on sprig, alternate symbol",
+    "es": "Rociador de ático doble opuesto sobre derivación, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_single_sprig",
+   "file": "291_F_PLAN_NFPA170_attic_single_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 5.1,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.1,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic single directional on sprig",
+    "es": "Rociador de ático direccional sobre derivación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_single_sprig_alt",
+   "file": "291_F_PLAN_NFPA170_attic_single_sprig_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 5.1,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.1,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic single directional on sprig, alternate symbol",
+    "es": "Rociador de ático direccional sobre derivación, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_hip_single_sprig",
+   "file": "291_F_PLAN_NFPA170_attic_hip_single_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 4.7,
+    "h": 3.6
+   },
+   "size": {
+    "w": 4.7,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic hip single directional on sprig",
+    "es": "Rociador de ático de limatesa direccional sobre derivación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_attic_hip_single_sprig_alt",
+   "file": "291_F_PLAN_NFPA170_attic_hip_single_sprig_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 4.7,
+    "h": 3.6
+   },
+   "size": {
+    "w": 4.7,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Attic hip single directional on sprig, alternate symbol",
+    "es": "Rociador de ático de limatesa direccional sobre derivación, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_vertical_sidewall",
+   "file": "291_F_PLAN_NFPA170_vertical_sidewall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 4.0,
+    "h": 3.6
+   },
+   "size": {
+    "w": 4.0,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Vertical sidewall sprinkler",
+    "es": "Rociador de pared vertical"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_vertical_sidewall_alt",
+   "file": "291_F_PLAN_NFPA170_vertical_sidewall_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 4.0,
+    "h": 3.6
+   },
+   "size": {
+    "w": 4.0,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Vertical sidewall sprinkler, alternate symbol",
+    "es": "Rociador de pared vertical, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_concealed",
+   "file": "291_F_PLAN_NFPA170_concealed.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Concealed space sprinkler",
+    "es": "Rociador para espacio oculto"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_concealed_alt",
+   "file": "291_F_PLAN_NFPA170_concealed_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Concealed space sprinkler, alternate symbol",
+    "es": "Rociador para espacio oculto, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_concealed_sprig",
+   "file": "291_F_PLAN_NFPA170_concealed_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Concealed space sprinkler on sprig",
+    "es": "Rociador para espacio oculto sobre derivación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_concealed_sprig_alt",
+   "file": "291_F_PLAN_NFPA170_concealed_sprig_alt.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.3,
+    "w": 6.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Concealed space sprinkler on sprig, alternate symbol",
+    "es": "Rociador para espacio oculto sobre derivación, alternativo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_outside",
+   "file": "291_F_PLAN_NFPA170_outside.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 3.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Outside sprinkler (specify type and orifice size)",
+    "es": "Rociador exterior (indicar tipo y orificio)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_open_branch_line",
+   "file": "291_F_PLAN_NFPA170_open_branch_line.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -7.3,
+    "y": -1.5,
+    "w": 15.8,
+    "h": 3.0
+   },
+   "size": {
+    "w": 15.8,
+    "h": 3.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open sprinkler on branch line",
+    "es": "Rociador abierto en ramal"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_open_branch_line_sprig",
+   "file": "291_F_PLAN_NFPA170_open_branch_line_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -7.3,
+    "y": -1.5,
+    "w": 15.8,
+    "h": 3.0
+   },
+   "size": {
+    "w": 15.8,
+    "h": 3.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open sprinkler on branch line with sprig",
+    "es": "Rociador abierto en ramal con derivación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_open_upright",
+   "file": "291_F_PLAN_NFPA170_open_upright.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open upright sprinkler",
+    "es": "Rociador abierto montante"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_open_pendent",
+   "file": "291_F_PLAN_NFPA170_open_pendent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open pendent sprinkler",
+    "es": "Rociador abierto colgante"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_open_upright_sprig",
+   "file": "291_F_PLAN_NFPA170_open_upright_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open upright sprinkler on sprig",
+    "es": "Rociador abierto montante sobre derivación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_open_pendent_drop",
+   "file": "291_F_PLAN_NFPA170_open_pendent_drop.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open pendent sprinkler on drop",
+    "es": "Rociador abierto colgante en bajada"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_spray_nozzle",
+   "file": "291_F_PLAN_NFPA170_spray_nozzle.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -3.3,
+    "w": 3.6,
+    "h": 5.1
+   },
+   "size": {
+    "w": 3.6,
+    "h": 5.1
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open directional spray nozzle",
+    "es": "Boquilla pulverizadora direccional abierta"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_spray_nozzle_sprig",
+   "file": "291_F_PLAN_NFPA170_spray_nozzle_sprig.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -3.3,
+    "w": 3.6,
+    "h": 6.2
+   },
+   "size": {
+    "w": 3.6,
+    "h": 6.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open directional spray nozzle on sprig",
+    "es": "Boquilla pulverizadora direccional sobre derivación"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_spray_nozzle_drop",
+   "file": "291_F_PLAN_NFPA170_spray_nozzle_drop.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -3.3,
+    "w": 3.6,
+    "h": 6.2
+   },
+   "size": {
+    "w": 3.6,
+    "h": 6.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open directional spray nozzle on drop",
+    "es": "Boquilla pulverizadora direccional en bajada"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_water_spray_nozzle",
+   "file": "291_F_PLAN_NFPA170_water_spray_nozzle.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -6.3,
+    "y": -3.1,
+    "w": 12.6,
+    "h": 3.4
+   },
+   "size": {
+    "w": 12.6,
+    "h": 3.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water spray nozzle",
+    "es": "Boquilla de agua pulverizada"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_window",
+   "file": "291_F_PLAN_NFPA170_window.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "sprinklers",
+   "standard_table": "7.6.2",
+   "viewBox": {
+    "x": -7.3,
+    "y": -1.6,
+    "w": 15.9,
+    "h": 3.2
+   },
+   "size": {
+    "w": 15.9,
+    "h": 3.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Window sprinklers",
+    "es": "Rociadores de ventana"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pipe",
+   "file": "291_F_PLAN_NFPA170_pipe.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 0.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 0.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Sprinkler piping and branch line (indicate pipe size)",
+    "es": "Cañería y ramal de rociadores (indicar diámetro)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pipe_existing",
+   "file": "291_F_PLAN_NFPA170_pipe_existing.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 0.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 0.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Existing sprinkler piping and branch line",
+    "es": "Cañería y ramal de rociadores existentes"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pipe_demolished",
+   "file": "291_F_PLAN_NFPA170_pipe_demolished.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -7.3,
+    "y": -1.73,
+    "w": 11.592,
+    "h": 3.35
+   },
+   "size": {
+    "w": 11.592,
+    "h": 3.35
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Demolished sprinkler piping and branch line",
+    "es": "Cañería y ramal de rociadores a demoler"
+   },
+   "fixed_texts": [
+    "X",
+    "X",
+    "X"
+   ]
+  },
+  {
+   "id": "fire_pipe_underground",
+   "file": "291_F_PLAN_NFPA170_pipe_underground.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -7.3,
+    "y": -1.73,
+    "w": 11.592,
+    "h": 3.35
+   },
+   "size": {
+    "w": 11.592,
+    "h": 3.35
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Underground sprinkler supply piping",
+    "es": "Cañería enterrada de alimentación de rociadores"
+   },
+   "fixed_texts": [
+    "F",
+    "F",
+    "F"
+   ]
+  },
+  {
+   "id": "fire_pipe_trace_heater",
+   "file": "291_F_PLAN_NFPA170_pipe_trace_heater.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -4.3,
+    "y": -0.9,
+    "w": 8.6,
+    "h": 1.8
+   },
+   "size": {
+    "w": 8.6,
+    "h": 1.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pipe trace heater",
+    "es": "Calefactor de traza de cañería"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_mechanical_coupling",
+   "file": "291_F_PLAN_NFPA170_mechanical_coupling.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.1,
+    "w": 12.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Mechanical coupling",
+    "es": "Acople mecánico"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pipe_cap",
+   "file": "291_F_PLAN_NFPA170_pipe_cap.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.8,
+    "w": 6.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pipe cap (specify size)",
+    "es": "Tapa de cañería (indicar diámetro)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pipe_hanger",
+   "file": "291_F_PLAN_NFPA170_pipe_hanger.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -1.3,
+    "y": -1.5,
+    "w": 2.6,
+    "h": 3.0
+   },
+   "size": {
+    "w": 2.6,
+    "h": 3.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pipe hanger (diagonal stroke on the pipe it supports)",
+    "es": "Soporte de cañería (trazo diagonal sobre la cañería que sostiene)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_lateral_brace",
+   "file": "291_F_PLAN_NFPA170_lateral_brace.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -5.3,
+    "y": -3.1,
+    "w": 10.6,
+    "h": 3.9
+   },
+   "size": {
+    "w": 10.6,
+    "h": 3.9
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Lateral brace",
+    "es": "Arriostramiento lateral"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_longitudinal_brace",
+   "file": "291_F_PLAN_NFPA170_longitudinal_brace.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -5.3,
+    "y": -2.4,
+    "w": 10.6,
+    "h": 3.2
+   },
+   "size": {
+    "w": 10.6,
+    "h": 3.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Longitudinal brace",
+    "es": "Arriostramiento longitudinal"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_four_way_brace",
+   "file": "291_F_PLAN_NFPA170_four_way_brace.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Four-way brace (risers only)",
+    "es": "Arriostramiento en cuatro direcciones (solo montantes)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_riser_brace",
+   "file": "291_F_PLAN_NFPA170_riser_brace.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -4.1,
+    "y": -1.8,
+    "w": 8.2,
+    "h": 3.1
+   },
+   "size": {
+    "w": 8.2,
+    "h": 3.1
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Vertical rise brace",
+    "es": "Arriostramiento de montante"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_cable_restraint",
+   "file": "291_F_PLAN_NFPA170_cable_restraint.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -1.5,
+    "y": -1.5,
+    "w": 3.0,
+    "h": 2.3
+   },
+   "size": {
+    "w": 3.0,
+    "h": 2.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Branch line cable restraint",
+    "es": "Sujeción de ramal con cable"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_angle_valve",
+   "file": "291_F_PLAN_NFPA170_angle_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.7,
+    "y": -1.9,
+    "w": 5.4,
+    "h": 4.8
+   },
+   "size": {
+    "w": 5.4,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Angle valve (angle hose valve)",
+    "es": "Válvula angular (válvula de manguera)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_angle_valve_cabinet",
+   "file": "291_F_PLAN_NFPA170_angle_valve_cabinet.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -3.6,
+    "y": -2.7,
+    "w": 7.2,
+    "h": 6.4
+   },
+   "size": {
+    "w": 7.2,
+    "h": 6.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Angle valve (angle hose valve) within cabinet",
+    "es": "Válvula angular dentro de gabinete"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_zone_control_valve",
+   "file": "291_F_PLAN_NFPA170_zone_control_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.676,
+    "y": -3.93,
+    "w": 5.352,
+    "h": 5.03
+   },
+   "size": {
+    "w": 5.352,
+    "h": 5.03
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Floor/zone control valve assembly",
+    "es": "Válvula de control de piso o zona"
+   },
+   "fixed_texts": [
+    "F/Z"
+   ]
+  },
+  {
+   "id": "fire_check_valve",
+   "file": "291_F_PLAN_NFPA170_check_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 4.8
+   },
+   "size": {
+    "w": 3.6,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Check valve (general)",
+    "es": "Válvula de retención"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_riser_check_valve",
+   "file": "291_F_PLAN_NFPA170_riser_check_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -1.9,
+    "y": -4.3,
+    "w": 4.284,
+    "h": 7.3
+   },
+   "size": {
+    "w": 4.284,
+    "h": 7.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Riser check valve (general)",
+    "es": "Válvula de retención de montante"
+   },
+   "fixed_texts": [
+    "R"
+   ]
+  },
+  {
+   "id": "fire_alarm_check_valve",
+   "file": "291_F_PLAN_NFPA170_alarm_check_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -1.9,
+    "y": -4.3,
+    "w": 4.284,
+    "h": 7.3
+   },
+   "size": {
+    "w": 4.284,
+    "h": 7.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Alarm check valve",
+    "es": "Válvula de alarma"
+   },
+   "fixed_texts": [
+    "A"
+   ]
+  },
+  {
+   "id": "fire_water_flow_indicator",
+   "file": "291_F_PLAN_NFPA170_water_flow_indicator.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -1.1,
+    "y": -3.3,
+    "w": 2.2,
+    "h": 4.8
+   },
+   "size": {
+    "w": 2.2,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water flow indicator",
+    "es": "Indicador de flujo de agua"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_dry_pipe_valve",
+   "file": "291_F_PLAN_NFPA170_dry_pipe_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -3.9,
+    "w": 5.6,
+    "h": 5.7
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.7
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry pipe valve",
+    "es": "Válvula de tubería seca"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_dry_pipe_valve_quick",
+   "file": "291_F_PLAN_NFPA170_dry_pipe_valve_quick.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -4.2,
+    "w": 5.6,
+    "h": 6.0
+   },
+   "size": {
+    "w": 5.6,
+    "h": 6.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry pipe valve with quick opening device (accelerator or exhauster)",
+    "es": "Válvula de tubería seca con dispositivo de apertura rápida"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_dry_pipe_valve_nitrogen",
+   "file": "291_F_PLAN_NFPA170_dry_pipe_valve_nitrogen.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -3.9,
+    "w": 5.6,
+    "h": 8.42
+   },
+   "size": {
+    "w": 5.6,
+    "h": 8.42
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry pipe valve, nitrogen charged",
+    "es": "Válvula de tubería seca, cargada con nitrógeno"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_dry_pipe_valve_quick_nitrogen",
+   "file": "291_F_PLAN_NFPA170_dry_pipe_valve_quick_nitrogen.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -4.2,
+    "w": 5.6,
+    "h": 8.72
+   },
+   "size": {
+    "w": 5.6,
+    "h": 8.72
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry pipe valve with quick opening device, nitrogen charged",
+    "es": "Válvula de tubería seca con apertura rápida, cargada con nitrógeno"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_deluge_valve",
+   "file": "291_F_PLAN_NFPA170_deluge_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.7,
+    "w": 6.6,
+    "h": 3.4
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Deluge valve",
+    "es": "Válvula de diluvio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_preaction_valve",
+   "file": "291_F_PLAN_NFPA170_preaction_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.7,
+    "w": 6.6,
+    "h": 3.4
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Preaction valve",
+    "es": "Válvula de preacción"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_preaction_valve_nitrogen",
+   "file": "291_F_PLAN_NFPA170_preaction_valve_nitrogen.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.7,
+    "w": 6.6,
+    "h": 6.22
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.22
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Preaction valve, nitrogen charged",
+    "es": "Válvula de preacción, cargada con nitrógeno"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_air_vent",
+   "file": "291_F_PLAN_NFPA170_air_vent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -1.8,
+    "w": 5.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Air vent",
+    "es": "Purga de aire"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_test_drain_sight_glass",
+   "file": "291_F_PLAN_NFPA170_test_drain_sight_glass.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.5,
+    "w": 7.6,
+    "h": 4.3
+   },
+   "size": {
+    "w": 7.6,
+    "h": 4.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Test and drain with sight glass",
+    "es": "Prueba y drenaje con visor"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sight_glass",
+   "file": "291_F_PLAN_NFPA170_sight_glass.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -2.3,
+    "y": -1.8,
+    "w": 4.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 4.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Sight glass",
+    "es": "Visor"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pressure_gauge",
+   "file": "291_F_PLAN_NFPA170_pressure_gauge.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "piping and valves",
+   "standard_table": "7.6.3",
+   "viewBox": {
+    "x": -1.5,
+    "y": -3.0,
+    "w": 3.0,
+    "h": 5.3
+   },
+   "size": {
+    "w": 3.0,
+    "h": 5.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pressure gauge",
+    "es": "Manómetro"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_extinguisher",
+   "file": "291_F_PLAN_NFPA170_extinguisher.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "portable fire extinguishers",
+   "standard_table": "7.7",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.16,
+    "w": 4.6,
+    "h": 4.06
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.06
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Portable fire extinguisher, basic shape",
+    "es": "Extintor portátil, forma básica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_extinguisher_water",
+   "file": "291_F_PLAN_NFPA170_extinguisher_water.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "portable fire extinguishers",
+   "standard_table": "7.7",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.16,
+    "w": 4.6,
+    "h": 4.06
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.06
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water extinguisher",
+    "es": "Extintor de agua"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_extinguisher_foam",
+   "file": "291_F_PLAN_NFPA170_extinguisher_foam.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "portable fire extinguishers",
+   "standard_table": "7.7",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.16,
+    "w": 4.6,
+    "h": 4.06
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.06
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Foam extinguisher",
+    "es": "Extintor de espuma"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_extinguisher_bc",
+   "file": "291_F_PLAN_NFPA170_extinguisher_bc.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "portable fire extinguishers",
+   "standard_table": "7.7",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.16,
+    "w": 4.6,
+    "h": 4.06
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.06
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry chemical extinguisher for liquid, gas or electrical fires (BC)",
+    "es": "Extintor de polvo BC"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_extinguisher_abc",
+   "file": "291_F_PLAN_NFPA170_extinguisher_abc.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "portable fire extinguishers",
+   "standard_table": "7.7",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.16,
+    "w": 4.6,
+    "h": 4.06
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.06
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry chemical extinguisher for fires of all types except metals (ABC)",
+    "es": "Extintor de polvo ABC"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_extinguisher_co2",
+   "file": "291_F_PLAN_NFPA170_extinguisher_co2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "portable fire extinguishers",
+   "standard_table": "7.7",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.16,
+    "w": 4.6,
+    "h": 4.06
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.06
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "CO₂ extinguisher",
+    "es": "Extintor de CO₂"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_extinguisher_clean_agent",
+   "file": "291_F_PLAN_NFPA170_extinguisher_clean_agent.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "portable fire extinguishers",
+   "standard_table": "7.7",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.16,
+    "w": 4.6,
+    "h": 4.06
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.06
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Halon or clean agent extinguisher",
+    "es": "Extintor de halón o agente limpio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_extinguisher_metal",
+   "file": "291_F_PLAN_NFPA170_extinguisher_metal.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "portable fire extinguishers",
+   "standard_table": "7.7",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.16,
+    "w": 4.6,
+    "h": 4.06
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.06
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Extinguisher for metal fires",
+    "es": "Extintor para fuegos de metales"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_equipment",
+   "file": "291_F_PLAN_NFPA170_equipment.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.7,
+    "y": -2.7,
+    "w": 5.4,
+    "h": 5.4
+   },
+   "size": {
+    "w": 5.4,
+    "h": 5.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Firefighting equipment, basic shape",
+    "es": "Equipo de bomberos, forma básica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_reel_co2",
+   "file": "291_F_PLAN_NFPA170_reel_co2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.7,
+    "y": -3.3,
+    "w": 6.2,
+    "h": 6.0
+   },
+   "size": {
+    "w": 6.2,
+    "h": 6.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "CO₂ reel station",
+    "es": "Devanadera de CO₂"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_reel_dry_chemical",
+   "file": "291_F_PLAN_NFPA170_reel_dry_chemical.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.7,
+    "y": -3.3,
+    "w": 6.2,
+    "h": 6.0
+   },
+   "size": {
+    "w": 6.2,
+    "h": 6.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry chemical reel station",
+    "es": "Devanadera de polvo químico"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hose_valve_connection",
+   "file": "291_F_PLAN_NFPA170_hose_valve_connection.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.3,
+    "y": -1.3,
+    "w": 4.5,
+    "h": 2.3
+   },
+   "size": {
+    "w": 4.5,
+    "h": 2.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire hose valve connection (specify thread size)",
+    "es": "Conexión de válvula de manguera (indicar rosca)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_reel_foam",
+   "file": "291_F_PLAN_NFPA170_reel_foam.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.7,
+    "y": -3.3,
+    "w": 6.2,
+    "h": 6.0
+   },
+   "size": {
+    "w": 6.2,
+    "h": 6.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Foam reel station",
+    "es": "Devanadera de espuma"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hose_station_dry",
+   "file": "291_F_PLAN_NFPA170_hose_station_dry.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.7,
+    "y": -3.3,
+    "w": 6.2,
+    "h": 6.0
+   },
+   "size": {
+    "w": 6.2,
+    "h": 6.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hose station, dry standpipe",
+    "es": "Puesto de manguera, columna seca"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hose_station_wet",
+   "file": "291_F_PLAN_NFPA170_hose_station_wet.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.7,
+    "y": -3.3,
+    "w": 6.2,
+    "h": 6.0
+   },
+   "size": {
+    "w": 6.2,
+    "h": 6.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hose station, wet standpipe",
+    "es": "Puesto de manguera, columna húmeda"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_monitor_nozzle_dry",
+   "file": "291_F_PLAN_NFPA170_monitor_nozzle_dry.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.3,
+    "y": -1.9,
+    "w": 5.6,
+    "h": 3.0
+   },
+   "size": {
+    "w": 5.6,
+    "h": 3.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Monitor nozzle, dry (specify orifice size)",
+    "es": "Monitor, seco (indicar orificio)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_monitor_nozzle_charged",
+   "file": "291_F_PLAN_NFPA170_monitor_nozzle_charged.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "firefighting equipment",
+   "standard_table": "7.8",
+   "viewBox": {
+    "x": -2.3,
+    "y": -1.9,
+    "w": 5.6,
+    "h": 3.0
+   },
+   "size": {
+    "w": 5.6,
+    "h": 3.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Monitor nozzle, charged (specify orifice size)",
+    "es": "Monitor, cargado (indicar orificio)"
+   },
+   "fixed_texts": []
   }
  ]
 }

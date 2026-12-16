@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_outside.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.8 -1.8 3.6 3.6" width="3.6mm" height="3.6mm" role="img" aria-label="Rociador exterior (indicar tipo y orificio)">
+  <title>Rociador exterior (indicar tipo y orificio)</title>
+  <g id="fire_outside" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <path d="M-1.5 0 A1.5 1.5 0 0 0 1.5 0" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-1.5" y1="0" x2="1.5" y2="0" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

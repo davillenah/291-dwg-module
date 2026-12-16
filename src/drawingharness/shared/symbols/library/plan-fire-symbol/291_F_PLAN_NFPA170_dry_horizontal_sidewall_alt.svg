@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_dry_horizontal_sidewall_alt.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.8 -1.8 5.684 3.6" width="5.684mm" height="3.6mm" role="img" aria-label="Rociador seco de pared horizontal, símbolo alternativo">
+  <title>Rociador seco de pared horizontal, símbolo alternativo</title>
+  <g id="fire_dry_horizontal_sidewall_alt" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <path d="M-1.5 0 L1.5 -1.5 L1.5 1.5 Z" fill="#000000" stroke="none" />
+    <text x="2" y="0.75" font-size="2.2" text-anchor="start" fill="#000000">D</text>
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

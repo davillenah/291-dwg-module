@@ -14,9 +14,9 @@ class SymbolLibraryTest(unittest.TestCase):
         cls.library = default_library()
 
     def test_library_holds_every_ported_symbol(self):
-        self.assertEqual(len(self.library.records), 433)
-        self.assertEqual(len(set(self.library.ids())), 433)
-        self.assertEqual(len(self.library.ids(domain="fire-protection", view="plan")), 181)
+        self.assertEqual(len(self.library.records), 536)
+        self.assertEqual(len(set(self.library.ids())), 536)
+        self.assertEqual(len(self.library.ids(domain="fire-protection", view="plan")), 284)
         self.assertEqual(len(self.library.ids(domain="architecture", view="plan")), 25)
 
     def test_domain_and_view_come_from_the_catalogue(self):

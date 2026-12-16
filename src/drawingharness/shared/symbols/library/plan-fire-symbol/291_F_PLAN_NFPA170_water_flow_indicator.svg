@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_water_flow_indicator.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.1 -3.3 2.2 4.8" width="2.2mm" height="4.8mm" role="img" aria-label="Indicador de flujo de agua">
+  <title>Indicador de flujo de agua</title>
+  <g id="fire_water_flow_indicator" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <circle cx="0" cy="-2.4" r="0.6" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="-1.8" x2="0" y2="-1.2" stroke="#000000" stroke-width="0.18" />
+    <polygon points="0,-1.2 0.8,0 0,1.2 -0.8,0" fill="none" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

@@ -1,4 +1,5 @@
-"""Authors the DXF blocks of the NFPA 170 fire alarm symbols (tables 8.2 to 8.5) that the library does not have yet.
+"""Authors the DXF blocks of the NFPA 170 symbols that the library does not have yet: fire alarm (tables 8.2 to 8.5),
+sprinklers, piping and valves, extinguishers and firefighting equipment (7.6.2 to 7.8).
 
 The standard prints its symbols as pictures; each one is redrawn here from basic shapes (rectangle, hexagon, circle,
 triangle) and its letters. The tool only creates a DXF that is missing and adds its catalogue record: once written, the
@@ -21,13 +22,15 @@ H, SUB = 2.5, 1.8  # text heights of the letters inside a shape and of a subscri
 R = 3.2  # circumradius of the hexagon of detectors and modules
 BOX_H = 5.0
 DASH = "SVG_0p6_0p4"
+LONG_DASH = "SVG_2_1"
+PIPE = 50  # lineweight of a pipe run
 WEIGHT = 18  # lineweight in hundredths of a millimetre, thin enough for symbols a few millimetres wide
 MARGIN = 0.3
 
 
 # ---------------------------------------------------------------- primitives (DXF axes: y up, origin at the centre)
-def line(x1, y1, x2, y2, dashed=False):
-    return ("LINE", dict(x1=x1, y1=y1, x2=x2, y2=y2, dashed=dashed))
+def line(x1, y1, x2, y2, dashed=False, weight=None):
+    return ("LINE", dict(x1=x1, y1=y1, x2=x2, y2=y2, dashed=dashed, weight=weight))
 
 
 def poly(points, closed=True):
@@ -427,10 +430,293 @@ def related():
             ("watchman_station", box("WT"), "Watchman's tour station", "Estación de ronda de vigilancia")]
 
 
+# ---------------------------------------------------------------- sprinklers (7.6.2)
+S_R = 1.5  # radius of a sprinkler head
+
+
+def head(kind):
+    """open (upright), solid (pendent), sprig (upright on sprig: two circles), drop (pendent on drop: circle and dot),
+    ring (dry pendent drop: a thick ring)."""
+    if kind == "open":
+        return [circle(0, 0, S_R)]
+    if kind == "solid":
+        return [disc(0, 0, S_R)]
+    if kind == "sprig":
+        return [circle(0, 0, S_R), circle(0, 0, 0.8)]
+    if kind == "drop":
+        return [circle(0, 0, S_R), disc(0, 0, 0.7)]
+    return [disc(0, 0, S_R), fill(ring(0, 0, 0.8), WHITE)]
+
+
+def cross_behind():
+    return rays(0, 0, S_R, 2.4)
+
+
+def letter(x, content):
+    return [text(x, -0.75, content, 2.2, "start")]
+
+
+def wing(direction, solid, inward=True, hip=False):
+    """A triangle beside a head; inward wings point at the head, outward ones away from it."""
+    a = math.radians(direction)
+    ux, uy, vx, vy = math.cos(a), math.sin(a), -math.sin(a), math.cos(a)
+    near, far = (0.6, 2.6) if hip else (S_R, 3.0)
+    if inward:
+        apex, base = near, far
+    else:
+        apex, base = far, S_R
+    points = [(ux * apex, uy * apex), (ux * base + vx * 1.2, uy * base + vy * 1.2), (ux * base - vx * 1.2, uy * base - vy * 1.2)]
+    return fill(points) if solid else poly(points)
+
+
+def side_triangle(solid, apex_x=-S_R, base_x=S_R):
+    points = [(apex_x, 0), (base_x, S_R), (base_x, -S_R)]
+    return fill(points) if solid else poly(points)
+
+
+def notch(solid_disc):
+    """Vertical sidewall: a head with a triangle cut from its centre to the right."""
+    triangle = [(0, 0), (1.9, 1.5), (1.9, -1.5)]
+    if solid_disc:
+        return [disc(0, 0, S_R), fill(triangle, WHITE), poly(triangle)]
+    return [circle(0, 0, S_R), fill(triangle)]
+
+
+def diamond(cx=0.0, cy=0.0, half=2.2, solid=False, inner=None):
+    points = [(cx - half, cy), (cx, cy + half), (cx + half, cy), (cx, cy - half)]
+    out = [fill(points) if solid else poly(points)]
+    if inner == "circle":
+        out.append(circle(cx, cy, half * 0.45))
+    if inner == "white":
+        out.append(fill(ring(cx, cy, half * 0.45), WHITE))
+    return out
+
+
+def nozzle(below=None):
+    out = [poly([(-1.5, 0), (1.5, 0), (0, 3.0)]), line(0, 0, 0, -1.5 if below is None else -0.6)]
+    if below == "sprig":
+        out += [circle(0, -1.6, 1.0), line(0, -0.6, 0, -1.6)]
+    if below == "drop":
+        out.append(disc(0, -1.6, 1.0))
+    return out
+
+
+def sprinklers():
+    rows = [("upright", head("open"), "Upright sprinkler", "Rociador montante"),
+            ("pendent", head("solid"), "Pendent sprinkler (note DP where dry pendent sprinklers are used)", "Rociador colgante (indicar DP si es colgante seco)"),
+            ("upright_sprig", head("sprig"), "Upright sprinkler on sprig", "Rociador montante sobre derivación vertical"),
+            ("upright_riser_nipple", head("open") + [line(0, -3.5, 0, 3.5), arc(0, 0, 2.2, 100, 260), line(S_R, 0, 9.0, 0)],
+             "Upright sprinkler on top of riser nipple", "Rociador montante sobre niple de subida"),
+            ("upright_sprig_riser_nipple", head("sprig") + [line(0, -3.5, 0, 3.5), arc(0, 0, 2.2, 100, 260), line(S_R, 0, 9.0, 0)],
+             "Upright sprinkler on sprig on top of riser nipple", "Rociador montante sobre derivación en niple de subida"),
+            ("pendent_drop", head("drop"), "Pendent sprinkler on drop nipple", "Rociador colgante sobre bajada"),
+            ("sidewall", [poly([(-1.5, 1.3), (1.5, 1.3), (0, -1.3)])], "Sidewall sprinkler", "Rociador de pared"),
+            ("upright_sprig_extended", head("sprig") + cross_behind(), "Upright on sprig, extended coverage", "Montante sobre derivación, cobertura extendida"),
+            ("pendent_drop_extended", head("solid") + cross_behind(), "Pendent drop, extended coverage", "Colgante en bajada, cobertura extendida"),
+            ("upright_sprig_extended_guard", head("sprig") + cross_behind() + letter(2.4, "G"),
+             "Upright on sprig, extended coverage with guard", "Montante sobre derivación, cobertura extendida con protector"),
+            ("pendent_drop_extended_guard", head("solid") + cross_behind() + letter(2.4, "G"),
+             "Pendent drop, extended coverage with guard", "Colgante en bajada, cobertura extendida con protector"),
+            ("dry_upright_sprig", head("sprig") + letter(2.0, "D"), "Dry upright on sprig", "Montante seco sobre derivación"),
+            ("dry_pendent_drop", head("ring") + letter(2.0, "D"), "Dry pendent drop", "Colgante seco en bajada"),
+            ("dry_upright_sprig_extended", head("sprig") + cross_behind() + letter(2.4, "D"),
+             "Dry upright on sprig, extended coverage", "Montante seco sobre derivación, cobertura extendida"),
+            ("dry_pendent_drop_extended", head("ring") + cross_behind() + letter(2.4, "D"),
+             "Dry pendent drop, extended coverage", "Colgante seco en bajada, cobertura extendida"),
+            ("dry_horizontal_sidewall", [side_triangle(False)] + letter(2.0, "D"), "Dry horizontal sidewall", "Rociador seco de pared horizontal"),
+            ("dry_horizontal_sidewall_alt", [side_triangle(True)] + letter(2.0, "D"), "Dry horizontal sidewall, alternate symbol",
+             "Rociador seco de pared horizontal, símbolo alternativo"),
+            ("dry_horizontal_sidewall_extended", [side_triangle(False), line(1.9, 0.6, 3.1, -0.6), line(1.9, -0.6, 3.1, 0.6)] + letter(3.6, "D"),
+             "Dry horizontal sidewall, extended coverage", "Rociador seco de pared horizontal, cobertura extendida"),
+            ("dry_horizontal_sidewall_extended_alt", [side_triangle(True), line(1.9, 0.6, 3.1, -0.6), line(1.9, -0.6, 3.1, 0.6)] + letter(3.6, "D"),
+             "Dry horizontal sidewall, extended coverage, alternate symbol", "Rociador seco de pared horizontal, cobertura extendida, alternativo"),
+            ("dry_vertical_sidewall", notch(False) + letter(2.4, "D"), "Dry vertical sidewall sprinkler", "Rociador seco de pared vertical"),
+            ("dry_vertical_sidewall_alt", notch(True) + letter(2.4, "D"), "Dry vertical sidewall sprinkler, alternate symbol",
+             "Rociador seco de pared vertical, símbolo alternativo")]
+    four = (0, 90, 180, 270)
+    attic = [("attic_upright", "solid", four, False, False, "Attic upright sprinkler", "Rociador de ático montante"),
+             ("attic_upright_alt", "open", four, True, False, "Attic upright sprinkler, alternate symbol", "Rociador de ático montante, alternativo"),
+             ("attic_upright_sprig", "ring", four, False, False, "Attic upright sprinkler on sprig", "Rociador de ático montante sobre derivación"),
+             ("attic_upright_sprig_alt", "sprig", four, True, False, "Attic upright sprinkler on sprig, alternate symbol",
+              "Rociador de ático montante sobre derivación, alternativo"),
+             ("attic_back_to_back", "open", (0, 180), True, False, "Attic back to back", "Rociador de ático doble opuesto"),
+             ("attic_back_to_back_alt", "solid", (0, 180), False, False, "Attic back to back, alternate symbol", "Rociador de ático doble opuesto, alternativo"),
+             ("attic_single", "open", (0,), True, False, "Attic single directional", "Rociador de ático direccional"),
+             ("attic_single_alt", "solid", (0,), False, False, "Attic single directional, alternate symbol", "Rociador de ático direccional, alternativo"),
+             ("attic_hip_single", "open", (0,), False, True, "Attic hip single directional", "Rociador de ático de limatesa direccional"),
+             ("attic_hip_single_alt", "solid", (0,), True, True, "Attic hip single directional, alternate symbol",
+              "Rociador de ático de limatesa direccional, alternativo"),
+             ("attic_back_to_back_sprig", "drop", (0, 180), True, False, "Attic back to back on sprig", "Rociador de ático doble opuesto sobre derivación"),
+             ("attic_back_to_back_sprig_alt", "ring", (0, 180), False, False, "Attic back to back on sprig, alternate symbol",
+              "Rociador de ático doble opuesto sobre derivación, alternativo"),
+             ("attic_single_sprig", "drop", (0,), True, False, "Attic single directional on sprig", "Rociador de ático direccional sobre derivación"),
+             ("attic_single_sprig_alt", "ring", (0,), False, False, "Attic single directional on sprig, alternate symbol",
+              "Rociador de ático direccional sobre derivación, alternativo"),
+             ("attic_hip_single_sprig", "drop", (0,), False, True, "Attic hip single directional on sprig",
+              "Rociador de ático de limatesa direccional sobre derivación"),
+             ("attic_hip_single_sprig_alt", "ring", (0,), True, True, "Attic hip single directional on sprig, alternate symbol",
+              "Rociador de ático de limatesa direccional sobre derivación, alternativo")]
+    for key, kind, sides, solid, hip, en, es in attic:
+        wings = [wing(a, solid, hip=hip) for a in sides]
+        rows.append((key, (head(kind) + wings) if not hip else (wings + head(kind) if not solid else head(kind) + wings), en, es))
+    rows += [("vertical_sidewall", notch(False), "Vertical sidewall sprinkler", "Rociador de pared vertical"),
+             ("vertical_sidewall_alt", notch(True), "Vertical sidewall sprinkler, alternate symbol", "Rociador de pared vertical, alternativo")]
+    concealed = [("concealed", "open", True, "Concealed space sprinkler", "Rociador para espacio oculto"),
+                 ("concealed_alt", "solid", False, "Concealed space sprinkler, alternate symbol", "Rociador para espacio oculto, alternativo"),
+                 ("concealed_sprig", "sprig", True, "Concealed space sprinkler on sprig", "Rociador para espacio oculto sobre derivación"),
+                 ("concealed_sprig_alt", "ring", False, "Concealed space sprinkler on sprig, alternate symbol",
+                  "Rociador para espacio oculto sobre derivación, alternativo")]
+    for key, kind, solid, en, es in concealed:
+        rows.append((key, head(kind) + [wing(a, solid, inward=False) for a in four], en, es))
+    rows += [("outside", [arc(0, 0, S_R, 180, 360), line(-S_R, 0, S_R, 0)], "Outside sprinkler (specify type and orifice size)",
+              "Rociador exterior (indicar tipo y orificio)"),
+             ("open_branch_line", [line(-7, 0, 5.8, 0)] + diamond(-4, 0, 1.2) + diamond(7, 0, 1.2), "Open sprinkler on branch line",
+              "Rociador abierto en ramal"),
+             ("open_branch_line_sprig", [line(-7, 0, 5.8, 0)] + diamond(-4, 0, 1.2, inner="circle") + diamond(7, 0, 1.2, inner="circle"),
+              "Open sprinkler on branch line with sprig", "Rociador abierto en ramal con derivación"),
+             ("open_upright", diamond(), "Open upright sprinkler", "Rociador abierto montante"),
+             ("open_pendent", diamond(solid=True), "Open pendent sprinkler", "Rociador abierto colgante"),
+             ("open_upright_sprig", diamond(inner="circle"), "Open upright sprinkler on sprig", "Rociador abierto montante sobre derivación"),
+             ("open_pendent_drop", diamond(solid=True, inner="white"), "Open pendent sprinkler on drop", "Rociador abierto colgante en bajada"),
+             ("spray_nozzle", nozzle(), "Open directional spray nozzle", "Boquilla pulverizadora direccional abierta"),
+             ("spray_nozzle_sprig", nozzle("sprig"), "Open directional spray nozzle on sprig", "Boquilla pulverizadora direccional sobre derivación"),
+             ("spray_nozzle_drop", nozzle("drop"), "Open directional spray nozzle on drop", "Boquilla pulverizadora direccional en bajada"),
+             ("water_spray_nozzle", [line(-6, 0, 6, 0), line(0, 0, 0, 0.8), poly([(-1.2, 0.8), (1.2, 0.8), (0, 2.8)])],
+              "Water spray nozzle", "Boquilla de agua pulverizada"),
+             ("window", [line(-7, 0, 5.7, 0), circle(-4, 0, 1.3), circle(7, 0, 1.3), line(-4.8, 0.9, -4, 0), line(-4, 0, -3.2, 0.9),
+                         line(6.2, 0.9, 7, 0), line(7, 0, 7.8, 0.9)], "Window sprinklers", "Rociadores de ventana")]
+    return rows
+
+
+def check_valve(y=0.0):
+    return [poly([(-1.5, y - 1.5), (-1.5, y + 1.5), (1.5, y - 1.5), (1.5, y + 1.5)], closed=False),
+            line(-1.0, y - 2.3, 0.6, y - 2.3), arrow_head(1.2, y - 2.3, 0)]
+
+
+def bowtie(solid=False):
+    left, right = [(-2.5, 1.5), (-2.5, -1.5), (0, 0)], [(2.5, 1.5), (2.5, -1.5), (0, 0)]
+    if solid:
+        return [fill(left), fill(right)]
+    return [poly([(-2.5, 1.5), (2.5, -1.5), (2.5, 1.5), (-2.5, -1.5)])]
+
+
+def dry_pipe_valve(quick=False, nitrogen=False):
+    out = bowtie() + [line(0, 0, 0, 2.0), circle(0, 2.8, 0.8)]
+    if quick:
+        out.append(line(-1.1, 3.9, 1.1, 1.7))
+    if nitrogen:
+        out.append(centred(0, -2.9, "N", 2.2))
+    return out
+
+
+def piping():
+    hooks = lambda x0, x1: [line(x0, 0, x1, 0), line(x0, -0.5, x0, 0.5), line(x1, -0.5, x1, 0.5)]
+    marked = lambda mark: [line(-7, 0, -5.4, 0), centred(-4.4, 0, mark, 2.2), line(-3.4, 0, -1.6, 0), centred(-0.6, 0, mark, 2.2),
+                           line(0.4, 0, 2.2, 0), centred(3.2, 0, mark, 2.2)]
+    rows = [("pipe", [line(-6, 0, 6, 0, weight=PIPE)], "Sprinkler piping and branch line (indicate pipe size)", "Cañería y ramal de rociadores (indicar diámetro)"),
+            ("pipe_existing", [line(-6, 0, 6, 0, dashed="long", weight=PIPE)], "Existing sprinkler piping and branch line",
+             "Cañería y ramal de rociadores existentes"),
+            ("pipe_demolished", marked("X"), "Demolished sprinkler piping and branch line", "Cañería y ramal de rociadores a demoler"),
+            ("pipe_underground", marked("F"), "Underground sprinkler supply piping", "Cañería enterrada de alimentación de rociadores"),
+            ("pipe_trace_heater", [poly([(-4 + 0.5 * k, 0.6 if k % 2 else -0.6) for k in range(17)], closed=False)],
+             "Pipe trace heater", "Calefactor de traza de cañería"),
+            ("mechanical_coupling", [line(-6, 0, -0.4, 0), line(0.4, 0, 6, 0), poly([(-0.4, -0.8), (0.4, -0.8), (0.4, 0.8), (-0.4, 0.8)])],
+             "Mechanical coupling", "Acople mecánico"),
+            ("pipe_cap", [line(-6, 0, 0, 0), line(0, -1.5, 0, 1.5), line(-0.6, 1.5, 0, 1.5), line(-0.6, -1.5, 0, -1.5)],
+             "Pipe cap (specify size)", "Tapa de cañería (indicar diámetro)"),
+            ("pipe_hanger", [line(-1.0, 1.2, 1.0, -1.2)], "Pipe hanger (diagonal stroke on the pipe it supports)",
+             "Soporte de cañería (trazo diagonal sobre la cañería que sostiene)"),
+            ("lateral_brace", hooks(-5, 5) + [poly([(0.2, 0.8), (-0.2, 1.8), (0.3, 1.6), (0, 2.8)], closed=False)],
+             "Lateral brace", "Arriostramiento lateral"),
+            ("longitudinal_brace", hooks(-5, 5) + [poly([(-1.2, 1.6), (1.2, 1.6), (0.6, 2.1)], closed=False),
+                                                    poly([(1.2, 1.1), (-1.2, 1.1), (-0.6, 0.6)], closed=False)],
+             "Longitudinal brace", "Arriostramiento longitudinal"),
+            ("four_way_brace", [line(-1.8, 0, 1.8, 0), line(0, -1.8, 0, 1.8), line(1.8, 0, 1.4, 0.4), line(-1.8, 0, -1.4, -0.4),
+                                line(0, 1.8, -0.4, 1.4), line(0, -1.8, 0.4, -1.4)], "Four-way brace (risers only)", "Arriostramiento en cuatro direcciones (solo montantes)"),
+            ("riser_brace", [poly([(-3.8, -1), (-3, -1), (0, 1.5), (3, -1), (3.8, -1)], closed=False), circle(0, 0.6, 0.5)],
+             "Vertical rise brace", "Arriostramiento de montante"),
+            ("cable_restraint", [arc(0, 0.6, 0.6, 0, 180), line(-0.6, 0.6, -1.2, -0.5), line(0.6, 0.6, 1.2, -0.5)],
+             "Branch line cable restraint", "Sujeción de ramal con cable"),
+            ("angle_valve", [poly([(-2.4, 1.6), (-2.4, -1.6), (0, 0)]), poly([(-1.4, -2.6), (1.4, -2.6), (0, 0)]), line(0, 0, 2.4, 0),
+                             line(2.4, -0.9, 2.4, 0.9)], "Angle valve (angle hose valve)", "Válvula angular (válvula de manguera)"),
+            ("angle_valve_cabinet", [poly([(-2.4, 1.6), (-2.4, -1.6), (0, 0)]), poly([(-1.4, -2.6), (1.4, -2.6), (0, 0)]), line(0, 0, 2.4, 0),
+                                     line(2.4, -0.9, 2.4, 0.9), poly([(-3.3, -3.4), (3.3, -3.4), (3.3, 2.4), (-3.3, 2.4)])],
+             "Angle valve (angle hose valve) within cabinet", "Válvula angular dentro de gabinete"),
+            ("zone_control_valve", [line(-2, 0, 2, 0), line(-2, -0.7, -2, 0.7), line(2, -0.7, 2, 0.7), disc(0, 0, 0.8), centred(0, 2.2, "F/Z", 2.2)],
+             "Floor/zone control valve assembly", "Válvula de control de piso o zona"),
+            ("check_valve", check_valve(), "Check valve (general)", "Válvula de retención"),
+            ("riser_check_valve", check_valve() + [disc(-0.7, 2.6, 0.9), text(0.5, 1.8, "R", 2.2, "start")],
+             "Riser check valve (general)", "Válvula de retención de montante"),
+            ("alarm_check_valve", check_valve() + [disc(-0.7, 2.6, 0.9), text(0.5, 1.8, "A", 2.2, "start")],
+             "Alarm check valve", "Válvula de alarma"),
+            ("water_flow_indicator", [circle(0, 2.4, 0.6), line(0, 1.8, 0, 1.2), poly([(0, 1.2), (0.8, 0), (0, -1.2), (-0.8, 0)])],
+             "Water flow indicator", "Indicador de flujo de agua"),
+            ("dry_pipe_valve", dry_pipe_valve(), "Dry pipe valve", "Válvula de tubería seca"),
+            ("dry_pipe_valve_quick", dry_pipe_valve(quick=True), "Dry pipe valve with quick opening device (accelerator or exhauster)",
+             "Válvula de tubería seca con dispositivo de apertura rápida"),
+            ("dry_pipe_valve_nitrogen", dry_pipe_valve(nitrogen=True), "Dry pipe valve, nitrogen charged", "Válvula de tubería seca, cargada con nitrógeno"),
+            ("dry_pipe_valve_quick_nitrogen", dry_pipe_valve(quick=True, nitrogen=True), "Dry pipe valve with quick opening device, nitrogen charged",
+             "Válvula de tubería seca con apertura rápida, cargada con nitrógeno"),
+            ("deluge_valve", [poly([(-3, 0), (0, 1.4), (3, 0), (0, -1.4)])], "Deluge valve", "Válvula de diluvio"),
+            ("preaction_valve", [poly([(-3, 0), (0, 1.4), (3, 0), (0, -1.4)]), line(0, -1.4, 0, 1.4)], "Preaction valve", "Válvula de preacción"),
+            ("preaction_valve_nitrogen", [poly([(-3, 0), (0, 1.4), (3, 0), (0, -1.4)]), line(0, -1.4, 0, 1.4), centred(0, -2.9, "N", 2.2)],
+             "Preaction valve, nitrogen charged", "Válvula de preacción, cargada con nitrógeno"),
+            ("air_vent", bowtie(solid=True), "Air vent", "Purga de aire"),
+            ("test_drain_sight_glass", bowtie() + [line(0, 0, 0, 2.2), line(0, 2.2, 1.2, 2.2), line(2.5, 0, 2.9, 0), circle(3.7, 0, 0.8)],
+             "Test and drain with sight glass", "Prueba y drenaje con visor"),
+            ("sight_glass", [poly([(-2, -1.5), (2, -1.5), (2, 1.5), (-2, 1.5)]), circle(0, 0, 1.2)], "Sight glass", "Visor"),
+            ("pressure_gauge", [circle(0, 1.5, 1.2), line(0, 0.3, 0, -2), line(0, 1.5, 0, 2.3), line(0, 1.5, -0.7, 1.1), line(0, 1.5, 0.7, 1.1)],
+             "Pressure gauge", "Manómetro")]
+    return rows
+
+
+def triangle_points(scale=1.0, dy=0.0):
+    return [(-2.0 * scale, -1.6 * scale + dy), (2.0 * scale, -1.6 * scale + dy), (0, 1.86 * scale + dy)]
+
+
+def extinguishers():
+    base = [poly(triangle_points())]
+    sq = [(-0.55, -1.6), (0.55, -1.6), (0.55, -0.5), (-0.55, -0.5)]
+    mid = [(-1.0, 0.13), (1.0, 0.13), (0, -1.6)]
+    return [("extinguisher", base, "Portable fire extinguisher, basic shape", "Extintor portátil, forma básica"),
+            ("extinguisher_water", list(base), "Water extinguisher", "Extintor de agua"),
+            ("extinguisher_foam", base + [circle(0, -0.55, 0.75), line(-0.53, -1.08, 0.53, -0.02), line(-0.53, -0.02, 0.53, -1.08)],
+             "Foam extinguisher", "Extintor de espuma"),
+            ("extinguisher_bc", base + [poly(sq)], "Dry chemical extinguisher for liquid, gas or electrical fires (BC)", "Extintor de polvo BC"),
+            ("extinguisher_abc", base + [fill(sq)], "Dry chemical extinguisher for fires of all types except metals (ABC)", "Extintor de polvo ABC"),
+            ("extinguisher_co2", base + [fill(triangle_points(0.55, -0.72))], "CO₂ extinguisher", "Extintor de CO₂"),
+            ("extinguisher_clean_agent", base + [poly(triangle_points(0.55, -0.72))], "Halon or clean agent extinguisher", "Extintor de halón o agente limpio"),
+            ("extinguisher_metal", base + [poly(mid)], "Extinguisher for metal fires", "Extintor para fuegos de metales")]
+
+
+def reel(inner):
+    out = [arc(0, 0, 2.4, 0, 180), line(-2.4, 0, 2.4, 0), line(0, 1.0, 3.2, 3.0), arrow_head(3.2, 3.0, math.degrees(math.atan2(2.0, 3.2)))]
+    return out + inner
+
+
+def equipment():
+    sq = [(-0.8, 0), (0.8, 0), (0.8, 1.6), (-0.8, 1.6)]
+    return [("equipment", [arc(0, 0, 2.4, 0, 180), line(-2.4, 0, 2.4, 0)], "Firefighting equipment, basic shape", "Equipo de bomberos, forma básica"),
+            ("reel_co2", reel([fill([(-1.0, 0), (1.0, 0), (0, 1.8)])]), "CO₂ reel station", "Devanadera de CO₂"),
+            ("reel_dry_chemical", reel([poly(sq)]), "Dry chemical reel station", "Devanadera de polvo químico"),
+            ("hose_valve_connection", [line(-2, 0, 1.5, 0), line(-0.3, 0, -0.3, 1.0), line(-0.9, 1.0, 0.3, 1.0),
+                                       fill([(1.5, -0.7), (1.9, -0.7), (1.9, 0.7), (1.5, 0.7)])],
+             "Fire hose valve connection (specify thread size)", "Conexión de válvula de manguera (indicar rosca)"),
+            ("reel_foam", reel([circle(0, 0.9, 0.85), line(-0.6, 0.3, 0.6, 1.5), line(-0.6, 1.5, 0.6, 0.3)]), "Foam reel station", "Devanadera de espuma"),
+            ("hose_station_dry", reel([circle(0, 0.95, 0.95)]), "Hose station, dry standpipe", "Puesto de manguera, columna seca"),
+            ("hose_station_wet", reel([disc(0, 0.95, 0.95)]), "Hose station, wet standpipe", "Puesto de manguera, columna húmeda"),
+            ("monitor_nozzle_dry", [line(-2.0, 0, -0.8, 0), circle(0, 0, 0.8), line(0.7, 0.4, 3.0, 1.6), arrow_head(3.0, 1.6, 27.5)],
+             "Monitor nozzle, dry (specify orifice size)", "Monitor, seco (indicar orificio)"),
+            ("monitor_nozzle_charged", [line(-2.0, 0, -0.8, 0), disc(0, 0, 0.8), line(0.7, 0.4, 3.0, 1.6), arrow_head(3.0, 1.6, 27.5)],
+             "Monitor nozzle, charged (specify orifice size)", "Monitor, cargado (indicar orificio)")]
+
+
 GROUPS = [("8.2", "control units", control_units), ("8.3", "initiating devices", initiating),
           ("8.4.2", "notification appliances", lambda: notification()[:19]),
           ("8.4.3", "emergency communications notification", lambda: notification()[19:]),
-          ("8.5", "related equipment", related)]
+          ("8.5", "related equipment", related),
+          ("7.6.2", "sprinklers", sprinklers), ("7.6.3", "piping and valves", piping),
+          ("7.7", "portable fire extinguishers", extinguishers), ("7.8", "firefighting equipment", equipment)]
 
 
 # ---------------------------------------------------------------- DXF writing
@@ -446,9 +732,9 @@ def _escape(value):
 def _entity(kind, d):
     head = [("0", kind), ("8", "0"), ("100", "AcDbEntity")]
     if kind == "LINE":
-        out = head + [("420", d.get("colour", BLACK)), ("370", WEIGHT)]
+        out = head + [("420", d.get("colour", BLACK)), ("370", d["weight"] or WEIGHT)]
         if d["dashed"]:
-            out.append(("6", DASH))
+            out.append(("6", LONG_DASH if d["dashed"] == "long" else DASH))
         return out + [("100", "AcDbLine"), ("10", d["x1"]), ("20", d["y1"]), ("30", 0), ("11", d["x2"]), ("21", d["y2"]), ("31", 0)]
     if kind == "LWPOLYLINE":
         out = head + [("420", BLACK), ("370", WEIGHT), ("100", "AcDbPolyline"), ("90", len(d["points"])), ("70", 1 if d["closed"] else 0)]
@@ -482,9 +768,10 @@ def dxf_text(name, entities):
     pairs = [("0", "SECTION"), ("2", "HEADER"), ("9", "$ACADVER"), ("1", "AC1015"), ("9", "$DWGCODEPAGE"), ("3", "ANSI_1252"),
              ("9", "$INSUNITS"), ("70", 4), ("9", "$MEASUREMENT"), ("70", 1), ("0", "ENDSEC"),
              ("0", "SECTION"), ("2", "TABLES"),
-             ("0", "TABLE"), ("2", "LTYPE"), ("70", 2),
+             ("0", "TABLE"), ("2", "LTYPE"), ("70", 3),
              ("0", "LTYPE"), ("2", "CONTINUOUS"), ("70", 0), ("3", "Solid line"), ("72", 65), ("73", 0), ("40", "0.0"),
              ("0", "LTYPE"), ("2", DASH), ("70", 0), ("3", "SVG dash"), ("72", 65), ("73", 2), ("40", "1.0"), ("49", "0.6"), ("49", "-0.4"),
+             ("0", "LTYPE"), ("2", LONG_DASH), ("70", 0), ("3", "SVG dash"), ("72", 65), ("73", 2), ("40", "3.0"), ("49", "2.0"), ("49", "-1.0"),
              ("0", "ENDTAB"),
              ("0", "TABLE"), ("2", "LAYER"), ("70", 1), ("0", "LAYER"), ("2", "0"), ("70", 0), ("62", 7), ("6", "CONTINUOUS"), ("0", "ENDTAB"),
              ("0", "TABLE"), ("2", "STYLE"), ("70", 1), ("0", "STYLE"), ("2", "ARIAL"), ("70", 0), ("40", "0.0"), ("41", "1.0"), ("50", "0.0"),

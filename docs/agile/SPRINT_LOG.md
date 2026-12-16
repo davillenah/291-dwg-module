@@ -57,3 +57,5 @@ Counts and spacings are derived, every dimension of the survey is declared. Chec
 - Fire alarm plan symbols of NFPA 170 (CHG-030): the standard prints its symbols as pictures, so 181 of them (tables
   8.2 to 8.5) were redrawn as DXF blocks from basic shapes and letters, and `symbols sync` wrote their SVGs. Circles and
   arcs are now read from a DXF and followed by the SVG-to-DXF converter. The remaining NFPA 170 tables are CHG-031.
+- NFPA 170 sprinklers, piping and valves, extinguishers and firefighting equipment (CHG-031): 103 more DXF blocks,
+  284 fire symbols in all; pipes use a heavier lineweight and the existing piping a long dash.

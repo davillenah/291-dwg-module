@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_riser_check_valve.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.9 -4.3 4.284 7.3" width="4.284mm" height="7.3mm" role="img" aria-label="Válvula de retención de montante">
+  <title>Válvula de retención de montante</title>
+  <g id="fire_riser_check_valve" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <polyline points="-1.5,1.5 -1.5,-1.5 1.5,1.5 1.5,-1.5" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-1" y1="2.3" x2="0.6" y2="2.3" stroke="#000000" stroke-width="0.18" />
+    <path d="M1.2 2.3 L0.2 2.7 L0.2 1.9 Z" fill="#000000" stroke="none" />
+    <path d="M0.2 -2.6 L0.1827 -2.7756 L0.1315 -2.9444 L0.0483 -3.1 L-0.0636 -3.2364 L-0.2 -3.3483 L-0.3556 -3.4315 L-0.5244 -3.4827 L-0.7 -3.5 L-0.8756 -3.4827 L-1.0444 -3.4315 L-1.2 -3.3483 L-1.3364 -3.2364 L-1.4483 -3.1 L-1.5315 -2.9444 L-1.5827 -2.7756 L-1.6 -2.6 L-1.5827 -2.4244 L-1.5315 -2.2556 L-1.4483 -2.1 L-1.3364 -1.9636 L-1.2 -1.8517 L-1.0444 -1.7685 L-0.8756 -1.7173 L-0.7 -1.7 L-0.5244 -1.7173 L-0.3556 -1.7685 L-0.2 -1.8517 L-0.0636 -1.9636 L0.0483 -2.1 L0.1315 -2.2556 L0.1827 -2.4244 Z" fill="#000000" stroke="none" />
+    <text x="0.5" y="-1.8" font-size="2.2" text-anchor="start" fill="#000000">R</text>
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

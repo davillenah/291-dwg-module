@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_upright_sprig_riser_nipple.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -3.8 11.8 7.6" width="11.8mm" height="7.6mm" role="img" aria-label="Rociador montante sobre derivación en niple de subida">
+  <title>Rociador montante sobre derivación en niple de subida</title>
+  <g id="fire_upright_sprig_riser_nipple" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <circle cx="0" cy="0" r="1.5" fill="none" stroke="#000000" stroke-width="0.18" />
+    <circle cx="0" cy="0" r="0.8" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="3.5" x2="0" y2="-3.5" stroke="#000000" stroke-width="0.18" />
+    <path d="M-0.382 -2.1666 A2.2 2.2 0 0 0 -0.382 2.1666" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="1.5" y1="0" x2="9" y2="0" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>
