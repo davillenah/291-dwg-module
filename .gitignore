@@ -12,6 +12,8 @@ CLAUDE.local.md
 *.doc*
 *.xls*
 *.dxf
+# except the master drawing of every library symbol, which is harness material
+!src/drawingharness/shared/symbols/library/**/*.dxf
 *.dwg
 *.png
 *.jpg

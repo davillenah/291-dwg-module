@@ -17,3 +17,10 @@ In the ported SVG the group with the symbol id holds only the lines; the fixed t
 ## FND-004 R12 DXF text is read in the code page of the file
 Written as UTF-8, accents showed as two characters. `shared/dxf` now declares the Windows Latin code page (`ANSI_1252`) in the header, writes the file in it and escapes
 the characters it lacks as U+XXXX sequences. Seen by rendering the example DXF with `ezdxf` and `matplotlib`.
+
+## FND-005: the DXF files of the symbol library were ignored by git
+
+`.gitignore` ignores every `*.dxf` and `tools/check_privacy.py` refused them, so the 227 DXF blocks added on
+2026-12-15 (commit 628ddbb) stayed only on the local disk while the tests passed there. Both now allow DXF files
+under `src/drawingharness/shared/symbols/library/` only. A test that needs files must be checked against
+`git ls-files`, not only against the working tree.

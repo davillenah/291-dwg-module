@@ -24,7 +24,8 @@ Modules never import each other: they exchange data only through published outpu
 ## Shared packages
 `shared/` holds drawing domain knowledge used by several modules (cable and conductor data, short-circuit
 helpers, protection curves). It depends on no module. Pure code, except the loaders that read its own data files (`symbols/library`, `styles/data`).
-Holds so far: `symbols` (IEC 60617 SVG library with its catalogues), `styles` (layer catalogue, text style, linetypes, disciplines), `titleblock` (IRAM sheets) and `dxf` (R12 writer, ADR 0007) and `diagrams` (scene primitives, labels and page rendering shared by the diagram modules).
+Holds so far: `symbols` (IEC 60617 library with its catalogues; the DXF block of each electrical symbol is its master
+drawing and its SVG is generated from it, ADR 0008), `styles` (layer catalogue, text style, linetypes, disciplines), `titleblock` (IRAM sheets) and `dxf` (R12 writer, ADR 0007) and `diagrams` (scene primitives, labels and page rendering shared by the diagram modules).
 
 ## Design patterns in use
 | Pattern | Where | Why |

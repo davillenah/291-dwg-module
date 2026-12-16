@@ -34,22 +34,58 @@
     }
    ],
    "fixed_texts": [
-    "L",
     "I>>",
     "I>",
-    "ACB",
+    "L",
     "1",
-    "2"
+    "2",
+    "ACB"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -14.461,
-     "y": 18.454,
+     "x": -14.525,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -115,25 +151,63 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "N",
     "I>>",
     "I>",
-    "ACB",
+    "L",
+    "I>>",
+    "I>",
+    "N",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "ACB"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -15.99,
-     "y": 18.454,
+     "x": -14.525,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -219,28 +293,68 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
     "I>>",
     "I>",
-    "ACB",
+    "L1",
+    "I>>",
+    "I>",
+    "L2",
+    "I>>",
+    "I>",
+    "L3",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "ACB"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -15.99,
-     "y": 18.454,
+     "x": -14.525,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -346,13 +460,18 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "N",
     "I>>",
     "I>",
-    "ACB",
+    "L1",
+    "I>>",
+    "I>",
+    "L2",
+    "I>>",
+    "I>",
+    "L3",
+    "I>>",
+    "I>",
+    "N",
     "1",
     "2",
     "3",
@@ -360,17 +479,54 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "ACB"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -15.99,
-     "y": 18.454,
+     "x": -14.525,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -14.525,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -14.525,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -14.525,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -451,6 +607,8 @@
     "I>>",
     "I>",
     "L",
+    "1",
+    "2",
     "ACB"
    ],
    "label_slots": [
@@ -567,6 +725,10 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
     "ACB"
    ],
    "label_slots": [
@@ -706,6 +868,12 @@
     "I>>",
     "I>",
     "L3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
     "ACB"
    ],
    "label_slots": [
@@ -868,6 +1036,14 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
     "ACB"
    ],
    "label_slots": [
@@ -993,6 +1169,8 @@
     "I>>",
     "I>",
     "L",
+    "1",
+    "2",
     "I>>>",
     "I>>",
     "ACB"
@@ -1111,6 +1289,10 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
     "I>>>",
     "I>>",
     "I>>>",
@@ -1254,6 +1436,12 @@
     "I>>",
     "I>",
     "L3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
     "I>>>",
     "I>>",
     "I>>>",
@@ -1422,6 +1610,14 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
     "I>>>",
     "I>>",
     "I>>>",
@@ -1555,6 +1751,8 @@
     "I>>",
     "I>",
     "L",
+    "1",
+    "2",
     "I>>>",
     "I>>",
     "ACB"
@@ -1673,6 +1871,10 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
     "I>>>",
     "I>>",
     "I>>>",
@@ -1816,6 +2018,12 @@
     "I>>",
     "I>",
     "L3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
     "I>>>",
     "I>>",
     "I>>>",
@@ -1984,6 +2192,14 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
     "I>>>",
     "I>>",
     "I>>>",
@@ -2118,6 +2334,8 @@
     "I>>",
     "I>",
     "L",
+    "1",
+    "2",
     "I>>>",
     "I>>",
     "ACB"
@@ -2237,6 +2455,10 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
     "I>>>",
     "I>>",
     "I>>>",
@@ -2381,6 +2603,12 @@
     "I>>",
     "I>",
     "L3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
     "I>>>",
     "I>>",
     "I>>>",
@@ -2550,6 +2778,14 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
     "I>>>",
     "I>>",
     "I>>>",
@@ -2684,6 +2920,8 @@
     "I>>",
     "I>",
     "L",
+    "1",
+    "2",
     "I>>>",
     "I>>",
     "ACB"
@@ -2803,6 +3041,10 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
     "I>>>",
     "I>>",
     "I>>>",
@@ -2947,6 +3189,12 @@
     "I>>",
     "I>",
     "L3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
     "I>>>",
     "I>>",
     "I>>>",
@@ -3116,6 +3364,14 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
     "I>>>",
     "I>>",
     "I>>>",
@@ -3246,41 +3502,59 @@
     }
    ],
    "fixed_texts": [
-    "L",
+    "M",
     "I>>",
     "I>",
-    "M",
-    "ACB",
+    "L",
     "1",
-    "2"
+    "2",
+    "ACB"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -19.593,
-     "y": 13.265,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -24.966,
+     "y": 3.832,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "2000 A",
-     "x": -19.598,
-     "y": 23.456,
+     "x": -24.966,
+     "y": 10.632,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "66 kA",
-     "x": -19.608,
-     "y": 28.206,
+     "x": -24.966,
+     "y": 13.632,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -24.966,
+     "y": 16.632,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -24.966,
+     "y": 19.632,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -3346,44 +3620,64 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "N",
+    "M",
     "I>>",
     "I>",
-    "M",
-    "ACB",
+    "L",
+    "I>>",
+    "I>",
+    "N",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "ACB"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -19.593,
-     "y": 13.265,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -24.966,
+     "y": 3.832,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "2000 A",
-     "x": -19.598,
-     "y": 23.456,
+     "x": -24.966,
+     "y": 10.632,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "66 kA",
-     "x": -19.608,
-     "y": 28.217,
+     "x": -24.966,
+     "y": 13.632,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -24.966,
+     "y": 16.632,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -24.966,
+     "y": 19.632,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -3469,47 +3763,69 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
+    "M",
     "I>>",
     "I>",
-    "M",
-    "ACB",
+    "L1",
+    "I>>",
+    "I>",
+    "L2",
+    "I>>",
+    "I>",
+    "L3",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "ACB"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -19.593,
-     "y": 13.265,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -24.966,
+     "y": 3.832,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "2000 A",
-     "x": -19.598,
-     "y": 23.456,
+     "x": -24.966,
+     "y": 10.632,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "66 kA",
-     "x": -19.608,
-     "y": 28.217,
+     "x": -24.966,
+     "y": 13.632,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -24.966,
+     "y": 16.632,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -24.966,
+     "y": 19.632,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -3615,14 +3931,19 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "N",
+    "M",
     "I>>",
     "I>",
-    "M",
-    "ACB",
+    "L1",
+    "I>>",
+    "I>",
+    "L2",
+    "I>>",
+    "I>",
+    "L3",
+    "I>>",
+    "I>",
+    "N",
     "1",
     "2",
     "3",
@@ -3630,35 +3951,54 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "ACB"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -19.593,
-     "y": 13.265,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -24.966,
+     "y": 3.832,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "2000 A",
-     "x": -19.598,
-     "y": 23.456,
+     "x": -24.966,
+     "y": 10.632,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "66 kA",
-     "x": -19.608,
-     "y": 28.217,
+     "x": -24.966,
+     "y": 13.632,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -24.966,
+     "y": 16.632,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -24.966,
+     "y": 19.632,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -3740,6 +4080,8 @@
     "I>>",
     "I>",
     "L",
+    "1",
+    "2",
     "ACB"
    ],
    "label_slots": [
@@ -3857,6 +4199,10 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
     "ACB"
    ],
    "label_slots": [
@@ -3997,6 +4343,12 @@
     "I>>",
     "I>",
     "L3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
     "ACB"
    ],
    "label_slots": [
@@ -4160,6 +4512,14 @@
     "I>>",
     "I>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
     "ACB"
    ],
    "label_slots": [
@@ -4330,7 +4690,6 @@
     "S2-L1",
     "S2-L2",
     "S2-L3",
-    "ATS",
     "1",
     "4",
     "2",
@@ -4344,28 +4703,46 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q0",
-     "x": -6.5,
-     "y": 11.812,
+     "x": -7.0,
+     "y": -5.3,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "250 A",
-     "x": -6.5,
-     "y": 16.222,
+     "x": -7.0,
+     "y": 1.5,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "voltage",
      "placeholder": "{voltage}",
      "example": "400 V",
-     "x": -6.5,
-     "y": 20.632,
+     "x": -7.0,
+     "y": 4.5,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -7.0,
+     "y": 7.5,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 10.5,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -4475,7 +4852,6 @@
     "S2-L2",
     "S2-L3",
     "S2-N",
-    "ATS",
     "1",
     "5",
     "2",
@@ -4491,28 +4867,46 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q0",
-     "x": -6.5,
-     "y": 11.812,
+     "x": -7.0,
+     "y": -5.3,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "630 A",
-     "x": -6.5,
-     "y": 16.222,
+     "x": -7.0,
+     "y": 1.5,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "voltage",
      "placeholder": "{voltage}",
      "example": "400 V",
-     "x": -6.5,
-     "y": 20.632,
+     "x": -7.0,
+     "y": 4.5,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -7.0,
+     "y": 7.5,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 10.5,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -4581,23 +4975,50 @@
     "L1",
     "L2",
     "L3",
-    "BUS",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "BUS"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q7",
-     "x": -6.0,
-     "y": 9.332,
+     "x": -6.412,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "current",
+     "placeholder": "{current}",
+     "example": "100 A",
+     "x": -6.412,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -6.412,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -6.412,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -4679,7 +5100,6 @@
     "L2",
     "L3",
     "N",
-    "BUS",
     "1",
     "2",
     "3",
@@ -4687,17 +5107,45 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "BUS"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q7",
-     "x": -6.0,
-     "y": 9.332,
+     "x": -6.412,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "current",
+     "placeholder": "{current}",
+     "example": "100 A",
+     "x": -6.412,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -6.412,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -6.412,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -4755,28 +5203,37 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -5.8,
-     "y": 18.132,
+     "x": -7.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "kvar",
      "placeholder": "{kvar}",
      "example": "100 kVAr",
-     "x": -5.8,
-     "y": 22.542,
+     "x": -7.0,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "voltage",
      "placeholder": "{voltage}",
      "example": "400 V",
-     "x": -5.8,
-     "y": 26.952,
+     "x": -7.0,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -4820,20 +5277,44 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "CONTACTOR",
-    "1/L1",
-    "2/T1"
+    "KM"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.373,
-     "y": 9.314,
+     "x": -4.5,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.5,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -4.5,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.5,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -4899,23 +5380,44 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "N",
-    "CONTACTOR",
-    "1/L1",
-    "2/T1",
-    "3",
-    "4"
+    "KM"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.373,
-     "y": 9.314,
+     "x": -4.5,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.5,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -4.5,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.5,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5001,26 +5503,44 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "CONTACTOR",
-    "1/L1",
-    "2/T1",
-    "3/L2",
-    "4/T2",
-    "5/L3",
-    "6/T3"
+    "KM"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.373,
-     "y": 9.314,
+     "x": -4.5,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.5,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -4.5,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.5,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5126,29 +5646,44 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "N",
-    "CONTACTOR",
-    "1/L1",
-    "2/T1",
-    "3/L2",
-    "4/T2",
-    "5/L3",
-    "6/T3",
-    "7",
-    "8"
+    "KM"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.373,
-     "y": 9.314,
+     "x": -4.5,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.5,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -4.5,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.5,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5226,20 +5761,44 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "FUSE",
-    "1",
-    "2"
+    "FUSE"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -3.676,
-     "y": 9.314,
+     "x": -3.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -3.0,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -3.0,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -3.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5303,23 +5862,44 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "N",
-    "FUSE",
-    "1",
-    "2",
-    "3",
-    "4"
+    "FUSE"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -3.676,
-     "y": 9.314,
+     "x": -3.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -3.0,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -3.0,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -3.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5403,26 +5983,44 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "FUSE",
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6"
+    "FUSE"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -3.676,
-     "y": 9.314,
+     "x": -3.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -3.0,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -3.0,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -3.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5526,29 +6124,44 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "N",
-    "FUSE",
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6",
-    "7",
-    "8"
+    "FUSE"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -3.676,
-     "y": 9.314,
+     "x": -3.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -3.0,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -3.0,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -3.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5625,37 +6238,55 @@
    ],
    "fixed_texts": [
     "L",
-    "NH00",
     "1",
-    "2"
+    "2",
+    "NH00"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -15.284,
-     "y": 3.615,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -3.632,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "50 A",
-     "x": -15.304,
-     "y": 15.32,
+     "x": -3.632,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "100 kA",
-     "x": -15.294,
-     "y": 21.81,
+     "x": -3.632,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -3.632,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -3.632,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5721,39 +6352,57 @@
    "fixed_texts": [
     "L",
     "N",
-    "NH00",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "NH00"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -15.284,
-     "y": 4.299,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -3.632,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "50 A",
-     "x": -15.304,
-     "y": 15.618,
+     "x": -3.632,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "100 kA",
-     "x": -15.294,
-     "y": 21.838,
+     "x": -3.632,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -3.632,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -3.632,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5840,41 +6489,59 @@
     "L1",
     "L2",
     "L3",
-    "NH00",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "NH00"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -15.284,
-     "y": 4.299,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -3.632,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "50 A",
-     "x": -15.304,
-     "y": 15.618,
+     "x": -3.632,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "100 kA",
-     "x": -15.294,
-     "y": 21.838,
+     "x": -3.632,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -3.632,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -3.632,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -5982,7 +6649,6 @@
     "L2",
     "L3",
     "N",
-    "NH00",
     "1",
     "2",
     "3",
@@ -5990,35 +6656,54 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "NH00"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -15.284,
-     "y": 4.299,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -3.632,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "50 A",
-     "x": -15.304,
-     "y": 15.618,
+     "x": -3.632,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "100 kA",
-     "x": -15.294,
-     "y": 21.838,
+     "x": -3.632,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -3.632,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -3.632,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6102,10 +6787,37 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -4.608,
-     "y": 21.324,
+     "x": -4.647,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.647,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -4.647,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.647,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6168,10 +6880,37 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -4.608,
-     "y": 21.324,
+     "x": -4.647,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.647,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -4.647,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.647,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6247,10 +6986,37 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -4.608,
-     "y": 21.559,
+     "x": -4.647,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.647,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -4.647,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.647,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6339,10 +7105,37 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -4.608,
-     "y": 21.559,
+     "x": -4.647,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.647,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -4.647,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.647,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6385,19 +7178,46 @@
    ],
    "fixed_texts": [
     "L",
-    "FS",
     "1",
-    "2"
+    "2",
+    "FS"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.961,
-     "y": 19.608,
+     "x": -7.025,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -7.025,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -7.025,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.025,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6465,21 +7285,48 @@
    "fixed_texts": [
     "L",
     "N",
-    "FS",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "FS"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.961,
-     "y": 19.815,
+     "x": -7.025,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -7.025,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -7.025,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.025,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6568,23 +7415,50 @@
     "L1",
     "L2",
     "L3",
-    "FS",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "FS"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.961,
-     "y": 19.815,
+     "x": -7.025,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -7.025,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -7.025,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.025,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6694,7 +7568,6 @@
     "L2",
     "L3",
     "N",
-    "FS",
     "1",
     "2",
     "3",
@@ -6702,17 +7575,45 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "FS"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.961,
-     "y": 19.815,
+     "x": -7.025,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -7.025,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "breaking_capacity",
+     "placeholder": "{breaking_capacity}",
+     "example": "10 kA",
+     "x": -7.025,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.025,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6808,28 +7709,37 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-G1",
-     "x": -5.8,
-     "y": 10.312,
+     "x": -7.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "power",
      "placeholder": "{power}",
      "example": "500 kVA",
-     "x": -5.8,
-     "y": 14.722,
+     "x": -7.0,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "voltage",
      "placeholder": "{voltage}",
      "example": "400 V",
-     "x": -5.8,
-     "y": 19.132,
+     "x": -7.0,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6874,28 +7784,64 @@
    ],
    "fixed_texts": [
     "L",
-    "MCB",
     "1",
-    "2"
+    "2",
+    "MCB"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -10.613,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "curve_rating",
      "placeholder": "{curve_rating}",
      "example": "C32",
-     "x": -11.304,
-     "y": 12.691,
+     "x": -10.613,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "6kA",
-     "x": -11.314,
-     "y": 17.235,
+     "x": -10.613,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -10.613,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -10.613,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -10.613,
+     "y": 21.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -6963,30 +7909,66 @@
    "fixed_texts": [
     "L",
     "N",
-    "MCB",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "MCB"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -10.613,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "curve_rating",
      "placeholder": "{curve_rating}",
      "example": "C32",
-     "x": -11.304,
-     "y": 12.683,
+     "x": -10.613,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "6kA",
-     "x": -11.314,
-     "y": 17.186,
+     "x": -10.613,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -10.613,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -10.613,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -10.613,
+     "y": 21.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -7075,32 +8057,68 @@
     "L1",
     "L2",
     "L3",
-    "MCB",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "MCB"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -10.613,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "curve_rating",
      "placeholder": "{curve_rating}",
      "example": "C32",
-     "x": -11.304,
-     "y": 12.683,
+     "x": -10.613,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "6kA",
-     "x": -11.314,
-     "y": 17.186,
+     "x": -10.613,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -10.613,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -10.613,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -10.613,
+     "y": 21.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -7210,7 +8228,6 @@
     "L2",
     "L3",
     "N",
-    "MCB",
     "1",
     "2",
     "3",
@@ -7218,26 +8235,63 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "MCB"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -10.613,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "curve_rating",
      "placeholder": "{curve_rating}",
      "example": "C32",
-     "x": -11.304,
-     "y": 12.683,
+     "x": -10.613,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "6kA",
-     "x": -11.314,
-     "y": 17.186,
+     "x": -10.613,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -10.613,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -10.613,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -10.613,
+     "y": 21.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -7320,55 +8374,55 @@
     "I>>>",
     "I>>",
     "L",
-    "MCCB",
     "1",
-    "2"
+    "2",
+    "MCCB"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -14.461,
-     "y": 19.608,
+     "x": -14.525,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
-    },
-    {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -14.461,
-     "y": 24.137,
-     "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "250 A",
-     "x": -14.461,
-     "y": 28.667,
+     "x": -14.525,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "36 kA",
-     "x": -14.461,
-     "y": 33.196,
+     "x": -14.525,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "trip_unit",
      "placeholder": "{trip_unit}",
      "example": "MicroLogic 5.2",
-     "x": -14.461,
-     "y": 37.725,
+     "x": -14.525,
+     "y": 15.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -7445,57 +8499,57 @@
     "I>>>",
     "I>>",
     "N",
-    "MCCB",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "MCCB"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -15.99,
-     "y": 18.824,
+     "x": -14.525,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
-    },
-    {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -15.99,
-     "y": 23.172,
-     "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "250 A",
-     "x": -15.99,
-     "y": 27.52,
+     "x": -14.525,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "36 kA",
-     "x": -15.99,
-     "y": 33.196,
+     "x": -14.525,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "trip_unit",
      "placeholder": "{trip_unit}",
      "example": "MicroLogic 5.2",
-     "x": -15.99,
-     "y": 37.725,
+     "x": -14.525,
+     "y": 15.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -7597,59 +8651,59 @@
     "I>>>",
     "I>>",
     "L3",
-    "MCCB",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "MCCB"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -15.99,
-     "y": 18.824,
+     "x": -14.525,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
-    },
-    {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -15.99,
-     "y": 23.172,
-     "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "250 A",
-     "x": -15.99,
-     "y": 27.52,
+     "x": -14.525,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "36 kA",
-     "x": -15.99,
-     "y": 33.196,
+     "x": -14.525,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "trip_unit",
      "placeholder": "{trip_unit}",
      "example": "MicroLogic 5.2",
-     "x": -15.99,
-     "y": 37.725,
+     "x": -14.525,
+     "y": 15.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -7776,7 +8830,6 @@
     "I>>>",
     "I>>",
     "N",
-    "MCCB",
     "1",
     "2",
     "3",
@@ -7784,53 +8837,54 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "MCCB"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -15.99,
-     "y": 18.824,
+     "x": -14.525,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
-    },
-    {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -15.99,
-     "y": 23.172,
-     "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "250 A",
-     "x": -15.99,
-     "y": 27.52,
+     "x": -14.525,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "36 kA",
-     "x": -15.99,
-     "y": 33.196,
+     "x": -14.525,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "trip_unit",
      "placeholder": "{trip_unit}",
      "example": "MicroLogic 5.2",
-     "x": -15.99,
-     "y": 37.725,
+     "x": -14.525,
+     "y": 15.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -14.525,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -7914,6 +8968,8 @@
     "I>>>",
     "I>>",
     "L",
+    "1",
+    "2",
     "MCCB"
    ],
    "label_slots": [
@@ -8034,6 +9090,10 @@
     "I>>>",
     "I>>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
     "MCCB"
    ],
    "label_slots": [
@@ -8179,6 +9239,12 @@
     "I>>>",
     "I>>",
     "L3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
     "MCCB"
    ],
    "label_slots": [
@@ -8349,6 +9415,14 @@
     "I>>>",
     "I>>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
     "MCCB"
    ],
    "label_slots": [
@@ -8471,43 +9545,61 @@
     }
    ],
    "fixed_texts": [
-    "L",
+    "M",
     "I>>",
     "I>>>",
     "I>",
     "I>>",
-    "M",
-    "MCCB",
+    "L",
     "1",
-    "2"
+    "2",
+    "MCCB"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -19.559,
-     "y": 13.265,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -24.966,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "800 A",
-     "x": -19.569,
-     "y": 24.471,
+     "x": -24.966,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "50 kA",
-     "x": -19.559,
-     "y": 30.706,
+     "x": -24.966,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -24.966,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -24.966,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -8573,46 +9665,68 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "N",
+    "M",
     "I>>",
     "I>>>",
     "I>",
     "I>>",
-    "M",
-    "MCCB",
+    "L",
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "N",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "MCCB"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -19.559,
-     "y": 13.265,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -24.966,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "800 A",
-     "x": -19.569,
-     "y": 24.471,
+     "x": -24.966,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "50 kA",
-     "x": -19.559,
-     "y": 30.706,
+     "x": -24.966,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -24.966,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -24.966,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -8698,49 +9812,75 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
+    "M",
     "I>>",
     "I>>>",
     "I>",
     "I>>",
-    "M",
-    "MCCB",
+    "L1",
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "L2",
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "L3",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "MCCB"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -19.559,
-     "y": 13.265,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -24.966,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "800 A",
-     "x": -19.569,
-     "y": 24.471,
+     "x": -24.966,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "50 kA",
-     "x": -19.559,
-     "y": 30.706,
+     "x": -24.966,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -24.966,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -24.966,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -8846,16 +9986,27 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "N",
+    "M",
     "I>>",
     "I>>>",
     "I>",
     "I>>",
-    "M",
-    "MCCB",
+    "L1",
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "L2",
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "L3",
+    "I>>",
+    "I>>>",
+    "I>",
+    "I>>",
+    "N",
     "1",
     "2",
     "3",
@@ -8863,35 +10014,54 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "MCCB"
    ],
    "label_slots": [
     {
-     "key": "manufacturer",
-     "placeholder": "{manufacturer}",
-     "example": "Sch. Electric",
-     "x": -19.559,
-     "y": 13.265,
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -24.966,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "800 A",
-     "x": -19.569,
-     "y": 24.471,
+     "x": -24.966,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "50 kA",
-     "x": -19.559,
-     "y": 30.706,
+     "x": -24.966,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "trip_unit",
+     "placeholder": "{trip_unit}",
+     "example": "TM/ETU",
+     "x": -24.966,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Sch. Electric",
+     "x": -24.966,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -8975,6 +10145,8 @@
     "I>",
     "I>>",
     "L",
+    "1",
+    "2",
     "MCCB"
    ],
    "label_slots": [
@@ -9096,6 +10268,10 @@
     "I>",
     "I>>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
     "MCCB"
    ],
    "label_slots": [
@@ -9242,6 +10418,12 @@
     "I>",
     "I>>",
     "L3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
     "MCCB"
    ],
    "label_slots": [
@@ -9413,6 +10595,14 @@
     "I>",
     "I>>",
     "N",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
     "MCCB"
    ],
    "label_slots": [
@@ -9553,28 +10743,55 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-M1",
-     "x": -5.8,
-     "y": 18.132,
+     "x": -7.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "32 A",
-     "x": -5.8,
-     "y": 22.542,
+     "x": -7.0,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "power",
      "placeholder": "{power}",
      "example": "15 kW",
-     "x": -5.8,
-     "y": 26.952,
+     "x": -7.0,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "power_kw",
+     "placeholder": "{power_kw}",
+     "example": "15 kW",
+     "x": -7.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -7.0,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 21.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -9628,10 +10845,28 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-N1",
-     "x": -5.5,
-     "y": 9.312,
+     "x": -5.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -5.0,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -5.0,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -9676,46 +10911,64 @@
     "I",
     "Δ",
     "L",
-    "RCBO",
     "1",
-    "2"
+    "2",
+    "RCBO"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -10.613,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "curve_rating",
      "placeholder": "{curve_rating}",
      "example": "C32",
-     "x": -11.314,
-     "y": 8.162,
+     "x": -10.613,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "sensitivity",
      "placeholder": "{sensitivity}",
      "example": "30mA",
-     "x": -11.314,
-     "y": 12.691,
+     "x": -10.613,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "6kA",
-     "x": -11.314,
-     "y": 17.221,
+     "x": -10.613,
+     "y": 15.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
-     "key": "tag",
-     "placeholder": "{tag}",
-     "example": "-Q1",
-     "x": -11.314,
-     "y": 21.75,
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -10.613,
+     "y": 18.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -10.613,
+     "y": 21.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -9787,48 +11040,66 @@
     "I",
     "Δ",
     "N",
-    "RCBO",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "RCBO"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -10.613,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "curve_rating",
      "placeholder": "{curve_rating}",
      "example": "C32",
-     "x": -11.314,
-     "y": 8.162,
+     "x": -10.613,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "sensitivity",
      "placeholder": "{sensitivity}",
      "example": "30mA",
-     "x": -11.314,
-     "y": 12.691,
+     "x": -10.613,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "6kA",
-     "x": -11.314,
-     "y": 17.205,
+     "x": -10.613,
+     "y": 15.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
-     "key": "tag",
-     "placeholder": "{tag}",
-     "example": "-Q1",
-     "x": -11.314,
-     "y": 21.683,
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -10.613,
+     "y": 18.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -10.613,
+     "y": 21.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -9934,7 +11205,6 @@
     "I",
     "Δ",
     "N",
-    "RCBO",
     "1",
     "2",
     "3",
@@ -9942,44 +11212,63 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "RCBO"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "-Q1",
+     "x": -10.613,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "curve_rating",
      "placeholder": "{curve_rating}",
      "example": "C32",
-     "x": -11.314,
-     "y": 8.162,
+     "x": -10.613,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "sensitivity",
      "placeholder": "{sensitivity}",
      "example": "30mA",
-     "x": -11.314,
-     "y": 12.691,
+     "x": -10.613,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "breaking_capacity",
      "placeholder": "{breaking_capacity}",
      "example": "6kA",
-     "x": -11.314,
-     "y": 17.205,
+     "x": -10.613,
+     "y": 15.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
-     "key": "tag",
-     "placeholder": "{tag}",
-     "example": "-Q1",
-     "x": -11.314,
-     "y": 21.683,
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -10.613,
+     "y": 18.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -10.613,
+     "y": 21.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10059,31 +11348,58 @@
     }
    ],
    "fixed_texts": [
-    "L",
     "Δ",
     "I",
-    "RCCB",
+    "L",
     "1",
-    "2"
+    "2",
+    "RCCB"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -6.505,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "25A",
-     "x": -11.309,
-     "y": 12.853,
+     "x": -6.505,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "sensitivity",
      "placeholder": "{sensitivity}",
      "example": "30mA",
-     "x": -11.304,
-     "y": 17.382,
+     "x": -6.505,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -6.505,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -6.505,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10148,33 +11464,60 @@
    ],
    "fixed_texts": [
     "L",
-    "N",
     "Δ",
     "I",
-    "RCCB",
+    "N",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "RCCB"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -6.505,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "25A",
-     "x": -11.309,
-     "y": 12.853,
+     "x": -6.505,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "sensitivity",
      "placeholder": "{sensitivity}",
      "example": "30mA",
-     "x": -11.304,
-     "y": 17.351,
+     "x": -6.505,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -6.505,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -6.505,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10273,10 +11616,9 @@
     "L1",
     "L2",
     "L3",
-    "N",
     "Δ",
     "I",
-    "RCCB",
+    "N",
     "1",
     "2",
     "3",
@@ -10284,26 +11626,54 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "RCCB"
    ],
    "label_slots": [
+    {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -6.505,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "25A",
-     "x": -11.309,
-     "y": 12.853,
+     "x": -6.505,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "sensitivity",
      "placeholder": "{sensitivity}",
      "example": "30mA",
-     "x": -11.304,
-     "y": 17.351,
+     "x": -6.505,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "poles",
+     "placeholder": "{poles}",
+     "example": "3P",
+     "x": -6.505,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -6.505,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10420,28 +11790,46 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.5,
-     "y": 11.312,
+     "x": -7.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "22 A",
-     "x": -6.5,
-     "y": 15.722,
+     "x": -7.0,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "power_kw",
      "placeholder": "{power_kw}",
      "example": "11 kW",
-     "x": -6.5,
-     "y": 20.132,
+     "x": -7.0,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -7.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10488,22 +11876,49 @@
    ],
    "label_slots": [
     {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -5.426,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
      "key": "class",
      "placeholder": "{class}",
      "example": "Type II",
-     "x": -15.289,
-     "y": 11.961,
+     "x": -5.426,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "impulse_current",
      "placeholder": "{impulse_current}",
      "example": "65 kA",
-     "x": -15.299,
-     "y": 18.196,
+     "x": -5.426,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -5.426,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -5.426,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10563,22 +11978,49 @@
    ],
    "label_slots": [
     {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -5.426,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
      "key": "class",
      "placeholder": "{class}",
      "example": "Type II",
-     "x": -15.289,
-     "y": 11.912,
+     "x": -5.426,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "impulse_current",
      "placeholder": "{impulse_current}",
      "example": "65 kA",
-     "x": -15.299,
-     "y": 18.147,
+     "x": -5.426,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -5.426,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -5.426,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10651,22 +12093,49 @@
    ],
    "label_slots": [
     {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -5.426,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
      "key": "class",
      "placeholder": "{class}",
      "example": "Type II",
-     "x": -15.289,
-     "y": 11.912,
+     "x": -5.426,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "impulse_current",
      "placeholder": "{impulse_current}",
      "example": "65 kA",
-     "x": -15.299,
-     "y": 18.147,
+     "x": -5.426,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -5.426,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -5.426,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10752,22 +12221,49 @@
    ],
    "label_slots": [
     {
+     "key": "tag",
+     "placeholder": "{tag}",
+     "example": "TAG-01",
+     "x": -5.426,
+     "y": 2.2,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
      "key": "class",
      "placeholder": "{class}",
      "example": "Type II",
-     "x": -15.289,
-     "y": 11.912,
+     "x": -5.426,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "impulse_current",
      "placeholder": "{impulse_current}",
      "example": "65 kA",
-     "x": -15.299,
-     "y": 18.147,
+     "x": -5.426,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -5.426,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -5.426,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10809,20 +12305,44 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "SW",
-    "1",
-    "2"
+    "SW"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.373,
-     "y": 9.804,
+     "x": -4.5,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.5,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -4.5,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.5,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10888,23 +12408,44 @@
     }
    ],
    "fixed_texts": [
-    "L",
-    "N",
-    "SW",
-    "1",
-    "2",
-    "3",
-    "4"
+    "SW"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.373,
-     "y": 9.804,
+     "x": -4.5,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.5,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -4.5,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.5,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -10990,26 +12531,44 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "SW",
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6"
+    "SW"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.373,
-     "y": 9.804,
+     "x": -4.5,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.5,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -4.5,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.5,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -11115,29 +12674,44 @@
     }
    ],
    "fixed_texts": [
-    "L1",
-    "L2",
-    "L3",
-    "N",
-    "SW",
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6",
-    "7",
-    "8"
+    "SW"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -6.373,
-     "y": 9.804,
+     "x": -4.5,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.5,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -4.5,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.5,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -11216,19 +12790,46 @@
    ],
    "fixed_texts": [
     "L",
-    "OL",
     "1",
-    "2"
+    "2",
+    "OL"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -4.412,
-     "y": 8.333,
+     "x": -4.451,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.451,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "setting",
+     "placeholder": "{setting}",
+     "example": "0,8 In",
+     "x": -4.451,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.451,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -11294,21 +12895,48 @@
    "fixed_texts": [
     "L",
     "N",
-    "OL",
     "1",
     "2",
     "3",
-    "4"
+    "4",
+    "OL"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -8.49,
-     "y": 8.333,
+     "x": -4.451,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.451,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "setting",
+     "placeholder": "{setting}",
+     "example": "0,8 In",
+     "x": -4.451,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.451,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -11395,23 +13023,50 @@
     "L1",
     "L2",
     "L3",
-    "OL",
     "1",
     "2",
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "OL"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -8.49,
-     "y": 8.333,
+     "x": -4.451,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.451,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "setting",
+     "placeholder": "{setting}",
+     "example": "0,8 In",
+     "x": -4.451,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.451,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -11519,7 +13174,6 @@
     "L2",
     "L3",
     "N",
-    "OL",
     "1",
     "2",
     "3",
@@ -11527,17 +13181,45 @@
     "5",
     "6",
     "7",
-    "8"
+    "8",
+    "OL"
    ],
    "label_slots": [
     {
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-Q1",
-     "x": -8.49,
-     "y": 8.333,
+     "x": -4.451,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
+    },
+    {
+     "key": "rated_current",
+     "placeholder": "{rated_current}",
+     "example": "63 A",
+     "x": -4.451,
+     "y": 9.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "setting",
+     "placeholder": "{setting}",
+     "example": "0,8 In",
+     "x": -4.451,
+     "y": 12.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -4.451,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -11640,7 +13322,6 @@
     "L1",
     "L2",
     "L3",
-    "UPS",
     "1",
     "4",
     "2",
@@ -11654,28 +13335,37 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-UF1",
-     "x": -6.5,
-     "y": 11.312,
+     "x": -7.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "power_kva",
      "placeholder": "{power_kva}",
      "example": "10 kVA",
-     "x": -6.5,
-     "y": 15.722,
+     "x": -7.0,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "voltage",
      "placeholder": "{voltage}",
      "example": "400 V",
-     "x": -6.5,
-     "y": 20.132,
+     "x": -7.0,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -11744,7 +13434,6 @@
     "L1",
     "L2",
     "L3",
-    "VFD",
     "1",
     "4",
     "2",
@@ -11758,28 +13447,46 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-UF1",
-     "x": -6.5,
-     "y": 11.312,
+     "x": -7.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "6 A",
-     "x": -6.5,
-     "y": 15.722,
+     "x": -7.0,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "power_kw",
      "placeholder": "{power_kw}",
      "example": "3 kW",
-     "x": -6.5,
-     "y": 20.132,
+     "x": -7.0,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -7.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",
@@ -11861,7 +13568,6 @@
     "L2",
     "L3",
     "N",
-    "VFD",
     "1",
     "5",
     "2",
@@ -11877,28 +13583,46 @@
      "key": "tag",
      "placeholder": "{tag}",
      "example": "-UF1",
-     "x": -6.5,
-     "y": 11.312,
+     "x": -7.0,
+     "y": 2.2,
      "anchor": "end",
-     "size": 3.47
+     "size": 2.5
     },
     {
      "key": "rated_current",
      "placeholder": "{rated_current}",
      "example": "6 A",
-     "x": -6.5,
-     "y": 15.722,
+     "x": -7.0,
+     "y": 9.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
     },
     {
      "key": "power_kw",
      "placeholder": "{power_kw}",
      "example": "3 kW",
-     "x": -6.5,
-     "y": 20.132,
+     "x": -7.0,
+     "y": 12.0,
      "anchor": "end",
-     "size": 3.47
+     "size": 1.7
+    },
+    {
+     "key": "voltage",
+     "placeholder": "{voltage}",
+     "example": "400 V",
+     "x": -7.0,
+     "y": 15.0,
+     "anchor": "end",
+     "size": 1.7
+    },
+    {
+     "key": "manufacturer",
+     "placeholder": "{manufacturer}",
+     "example": "Fabricante",
+     "x": -7.0,
+     "y": 18.0,
+     "anchor": "end",
+     "size": 1.7
     }
    ],
    "diagram_type": "MLD",

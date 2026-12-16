@@ -51,3 +51,6 @@ Counts and spacings are derived, every dimension of the survey is declared. Chec
 
 - The library held only SVG drawings. Added the DXF block of every electrical symbol (multi-line LV 102, single-line LV 88, single-line MV 37), from the installed symbol generator plugin and, for the six PV and IMD symbols, from deleted copies; none carries project identity. The identity test reads DXF files with their code page; a new test requires the DXF of every electrical symbol.
 - 16 LSIG multi-line drafts and two plan symbols kept as reference in `docs/legacy-reference/symbol-drafts/` (CHG-028).
+- The DXF is now the master drawing of each electrical symbol (CHG-029, ADR 0008): `harness.py symbols sync` writes
+  the SVG and catalogue from it, and a test fails while any SVG is out of date. The DXFs, ignored by git until now
+  (FND-005), are versioned.

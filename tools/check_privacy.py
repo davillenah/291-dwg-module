@@ -13,6 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FORBIDDEN_FOLDERS = ("projects/", "simulations/", "library/")
 ALLOWED_FILES = ()
+# the DXF blocks of the symbol library are harness material: the master drawing of each symbol
+ALLOWED_DRAWINGS = ("src/drawingharness/shared/symbols/library/",)
+ALLOWED_DRAWING_SUFFIX = ".dxf"
 FORBIDDEN_SUFFIXES = (".pdf", ".doc", ".docx", ".xls", ".xlsx", ".dxf", ".dwg", ".png", ".jpg", ".jpeg", ".zip",
                       ".env")
 
@@ -35,6 +38,8 @@ def private_terms(root):
 
 def forbidden_path(name):
     if name in ALLOWED_FILES:
+        return False
+    if name.startswith(ALLOWED_DRAWINGS) and name.lower().endswith(ALLOWED_DRAWING_SUFFIX):
         return False
     return name.startswith(FORBIDDEN_FOLDERS) or name.lower().endswith(FORBIDDEN_SUFFIXES)
 

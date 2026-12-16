@@ -7,7 +7,7 @@ from pathlib import Path
 
 from drawingharness.contracts.envelope import load_envelope
 from drawingharness.core.council import DECISIONS, Council
-from drawingharness.core.errors import HarnessError, ProjectError
+from drawingharness.core.errors import HarnessError, ProjectError, SymbolError
 from drawingharness.core.handover import write_handover
 from drawingharness.core.language import DEFAULT, LANGUAGES
 from drawingharness.core import questionnaire, scaffold
@@ -22,6 +22,7 @@ from drawingharness.knowledge.library import FOLDER as LIBRARY_FOLDER
 from drawingharness.knowledge.library import BLOCK_PAGES, Library
 from drawingharness.knowledge.standards import Standards
 from drawingharness.knowledge.repository import STATUSES, KnowledgeBase
+from drawingharness.shared.symbols import sync as symbol_sync
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_KNOWLEDGE = ROOT / "knowledge" / "research.json"
@@ -109,6 +110,10 @@ def build_parser():
     check.add_argument("file")
     _add_library(commands)
     _add_standards(commands)
+    symbols = commands.add_parser("symbols", help="symbol library: the DXF of each symbol is its master drawing")
+    symbol_steps = symbols.add_subparsers(dest="action", required=True)
+    symbol_steps.add_parser("sync", help="write every SVG and catalogue record again from its DXF").add_argument(
+        "--check", action="store_true", help="only list the SVG files that differ from their DXF")
     for add_commands in (_add_council, _add_questionnaire):
         add_commands(commands)
     knowledge = commands.add_parser("knowledge", help="research knowledge base")
@@ -307,9 +312,22 @@ def _knowledge(arguments):
         print(f"saved {entry.id}")
 
 
+def _symbols(arguments):
+    if arguments.check:
+        stale = symbol_sync.stale()
+        for path in stale:
+            print(f"out of date: {path.name}")
+        if stale:
+            raise SymbolError(f"{len(stale)} SVG files differ from their DXF: run 'harness.py symbols sync'")
+        print("every SVG matches its DXF")
+        return
+    written = symbol_sync.sync()
+    print(f"{len(written)} SVG files written from their DXF")
+
+
 HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "new": _new, "simulate": _simulate, "status": _status,
             "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "knowledge": _knowledge,
-            "council": _council, "questionnaire": _questionnaire}
+            "council": _council, "questionnaire": _questionnaire, "symbols": _symbols}
 
 
 def main(argv=None):
