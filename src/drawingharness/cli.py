@@ -10,7 +10,7 @@ from drawingharness.core.council import DECISIONS, Council
 from drawingharness.core.errors import HarnessError, ProjectError, SymbolError
 from drawingharness.core.handover import write_handover
 from drawingharness.core.language import DEFAULT, LANGUAGES
-from drawingharness.core import questionnaire, scaffold
+from drawingharness.core import job as job_folder, questionnaire, scaffold
 from drawingharness.core.pipeline import STATUS_FILE, Pipeline
 from drawingharness.core.project import DEFAULT_SYSTEM, SYSTEM_TYPES, Project
 from drawingharness.core.registry import Registry
@@ -98,6 +98,7 @@ def build_parser():
     run.add_argument("--offline", action="store_true", help="use only cached external data")
     run.add_argument("--all", action="store_true", help="calculate every module again, even the unchanged ones")
     run.add_argument("--lang", default=DEFAULT, choices=sorted(LANGUAGES), help="report language")
+    run.add_argument("--job", help="job folder given by the coordinator: the DXF sheets (and their PDF) are published in it")
     _add_project_files(commands)
     simulation = commands.add_parser("simulate", help="run the design, in every language, into the next numbered simulation folder")
     simulation.add_argument("project", help="project directory")
@@ -158,6 +159,13 @@ def _run(arguments):
             print(f"     published: {path}")
     for module_id, reason in pipeline.skipped.items():
         print(f"[skipped] {module_id}: {reason}")
+    if arguments.job:
+        names = (read_json(project.directory / "project.json").get("job") or {}).get("names") or {}
+        written, warnings = job_folder.publish(project.build_path, arguments.job, arguments.lang, names=names)
+        for path in written:
+            print(f"     published: {path}")
+        for warning in warnings:
+            print("     WARNING: " + warning)
     print(f"Build directory: {project.build_path}")
 
 

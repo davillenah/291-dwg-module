@@ -17,4 +17,4 @@ drawingharness = "drawingharness.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-"*" = ["manifest.json", "template*.md", "clauses.*.json", "phases.*.json", "notes.*.json", "words.*.json", "installation.*.json", "earthing.*.json", "example.*.json", "thermal_sets.json", "forms/*", "data/*.json", "labels.json", "library/*/catalog.json", "library/*/*.svg"]
+"*" = ["manifest.json", "template*.md", "clauses.*.json", "phases.*.json", "notes.*.json", "words.*.json", "installation.*.json", "earthing.*.json", "example.*.json", "thermal_sets.json", "forms/*", "data/*.json", "labels.json", "delivery/*.json", "library/*/catalog.json", "library/*/*.svg"]
