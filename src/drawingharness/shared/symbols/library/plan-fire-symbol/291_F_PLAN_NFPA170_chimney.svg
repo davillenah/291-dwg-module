@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_chimney.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -2.5 5 5" width="5mm" height="5mm" role="img" aria-label="Chimenea (indicar altura y construcción)">
+  <title>Chimenea (indicar altura y construcción)</title>
+  <g id="fire_chimney" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <circle cx="0" cy="0" r="2.2" fill="none" stroke="#000000" stroke-width="0.18" />
+    <path d="M0.7 0 L0.6865 -0.1366 L0.6467 -0.2679 L0.582 -0.3889 L0.495 -0.495 L0.3889 -0.582 L0.2679 -0.6467 L0.1366 -0.6865 L0 -0.7 L-0.1366 -0.6865 L-0.2679 -0.6467 L-0.3889 -0.582 L-0.495 -0.495 L-0.582 -0.3889 L-0.6467 -0.2679 L-0.6865 -0.1366 L-0.7 0 L-0.6865 0.1366 L-0.6467 0.2679 L-0.582 0.3889 L-0.495 0.495 L-0.3889 0.582 L-0.2679 0.6467 L-0.1366 0.6865 L0 0.7 L0.1366 0.6865 L0.2679 0.6467 L0.3889 0.582 L0.495 0.495 L0.582 0.3889 L0.6467 0.2679 L0.6865 0.1366 Z" fill="#000000" stroke="none" />
+    <line x1="0.35" y1="-0.6062" x2="1.1" y2="-1.9053" stroke="#000000" stroke-width="0.18" />
+    <line x1="-0.6578" y1="0.2394" x2="-2.0673" y2="0.7524" stroke="#000000" stroke-width="0.18" />
+    <line x1="0.5362" y1="0.45" x2="1.6853" y2="1.4141" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

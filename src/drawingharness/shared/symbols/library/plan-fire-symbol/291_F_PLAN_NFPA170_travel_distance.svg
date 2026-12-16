@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_travel_distance.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26.7 -1.9 44.4 3.725" width="44.4mm" height="3.725mm" role="img" aria-label="Distancia de recorrido (al componente de egreso y a la salida)">
+  <title>Distancia de recorrido (al componente de egreso y a la salida)</title>
+  <g id="fire_travel_distance" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <text x="0" y="0.9" font-size="2.5" text-anchor="middle" fill="#000000">&gt;</text>
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+    <text id="slot_to_component" data-key="to_component" data-example="30" x="-1.2" y="0.9" font-size="2.5" text-anchor="end" fill="#000000">{to_component}</text>
+    <text id="slot_to_exit" data-key="to_exit" data-example="45" x="1.2" y="0.9" font-size="2.5" text-anchor="start" fill="#000000">{to_exit}</text>
+  </g>
+</svg>

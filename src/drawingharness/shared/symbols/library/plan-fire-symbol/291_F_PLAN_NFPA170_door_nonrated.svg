@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_door_nonrated.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.7 -7.471 9.4 8.371" width="9.4mm" height="8.371mm" role="img" aria-label="Puerta sin resistencia al fuego">
+  <title>Puerta sin resistencia al fuego</title>
+  <g id="fire_door_nonrated" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <line x1="-4" y1="-0.3" x2="4" y2="-0.3" stroke="#000000" stroke-width="0.18" />
+    <line x1="-4" y1="0.3" x2="4" y2="0.3" stroke="#000000" stroke-width="0.18" />
+    <line x1="-4.4" y1="0.6" x2="-4" y2="-0.6" stroke="#000000" stroke-width="0.18" />
+    <line x1="4" y1="0.6" x2="4.4" y2="-0.6" stroke="#000000" stroke-width="0.18" />
+    <line x1="-3.6" y1="-0.3" x2="-3.6" y2="-7" stroke="#000000" stroke-width="0.18" stroke-dasharray="0.6 0.4" />
+    <line x1="-3.6" y1="-7" x2="-2.8" y2="-7" stroke="#000000" stroke-width="0.18" />
+    <path d="M3.4 -0.3 A7 7 0 0 0 3.3478 -1.1531" fill="none" stroke="#000000" stroke-width="0.18" />
+    <path d="M3.247 -1.7554 A7 7 0 0 0 3.0186 -2.579" fill="none" stroke="#000000" stroke-width="0.18" />
+    <path d="M2.7948 -3.1472 A7 7 0 0 0 2.4002 -3.9053" fill="none" stroke="#000000" stroke-width="0.18" />
+    <path d="M2.0631 -4.4145 A7 7 0 0 0 1.5195 -5.074" fill="none" stroke="#000000" stroke-width="0.18" />
+    <path d="M1.0839 -5.502 A7 7 0 0 0 0.415 -6.0341" fill="none" stroke="#000000" stroke-width="0.18" />
+    <path d="M-0.1 -6.3622 A7 7 0 0 0 -0.8649 -6.7435" fill="none" stroke="#000000" stroke-width="0.18" />
+    <path d="M-1.4369 -6.9574 A7 7 0 0 0 -2.2643 -7.1714" fill="none" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

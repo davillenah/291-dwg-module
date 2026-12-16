@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_wall_fire_halfh.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6.3 -1.1 12.6 2.2" width="12.6mm" height="2.2mm" role="img" aria-label="Muro con resistencia al fuego de ½ h">
+  <title>Muro con resistencia al fuego de ½ h</title>
+  <g id="fire_wall_fire_halfh" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <line x1="-6" y1="0" x2="6" y2="0" stroke="#000000" stroke-width="0.18" />
+    <path d="M-1.6 -0.8 L-0.8 0 L-1.6 0.8 Z" fill="#000000" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_stairs_fire_rated_shaft.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.9 -3.4 9.8 6.8" width="9.8mm" height="6.8mm" role="img" aria-label="Escalera en caja resistente al fuego">
+  <title>Escalera en caja resistente al fuego</title>
+  <g id="fire_stairs_fire_rated_shaft" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <line x1="-4.6" y1="3.1" x2="4.6" y2="3.1" stroke="#000000" stroke-width="0.18" />
+    <line x1="4.6" y1="3.1" x2="4.6" y2="-3.1" stroke="#000000" stroke-width="0.18" />
+    <line x1="4.6" y1="-3.1" x2="-4.6" y2="-3.1" stroke="#000000" stroke-width="0.18" />
+    <line x1="-4.6" y1="-3.1" x2="-4.6" y2="3.1" stroke="#000000" stroke-width="0.18" />
+    <polygon points="-4,2.5 4,2.5 4,-2.5 -4,-2.5" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-3.2" y1="2.5" x2="-3.2" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="-2.4" y1="2.5" x2="-2.4" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="-1.6" y1="2.5" x2="-1.6" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="-0.8" y1="2.5" x2="-0.8" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="2.5" x2="0" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="0.8" y1="2.5" x2="0.8" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="1.6" y1="2.5" x2="1.6" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="2.4" y1="2.5" x2="2.4" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="3.2" y1="2.5" x2="3.2" y2="-2.5" stroke="#000000" stroke-width="0.18" />
+    <line x1="-4" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

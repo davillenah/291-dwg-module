@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_fire_escape.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.3 -4.3 4.2 8.6" width="4.2mm" height="8.6mm" role="img" aria-label="Escalera exterior de escape">
+  <title>Escalera exterior de escape</title>
+  <g id="fire_fire_escape" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <line x1="0" y1="4" x2="0" y2="-4" stroke="#000000" stroke-width="0.18" stroke-dasharray="2 1" />
+    <polygon points="0,-1.6 3,0.4 3.6,-0.4 0.6,-2.4" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="0.6" y1="-1.2" x2="1.2" y2="-2" stroke="#000000" stroke-width="0.18" />
+    <line x1="1.2" y1="-0.8" x2="1.8" y2="-1.6" stroke="#000000" stroke-width="0.18" />
+    <line x1="1.8" y1="-0.4" x2="2.4" y2="-1.2" stroke="#000000" stroke-width="0.18" />
+    <line x1="2.4" y1="0" x2="3" y2="-0.8" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

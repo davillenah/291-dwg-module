@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_governing_capacity.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9.3 -1.9 18.6 3.725" width="18.6mm" height="3.725mm" role="img" aria-label="Capacidad del componente que gobierna (personas)">
+  <title>Capacidad del componente que gobierna (personas)</title>
+  <g id="fire_governing_capacity" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <text x="-5.6" y="0.9" font-size="2.5" text-anchor="middle" fill="#000000">&lt;&lt;</text>
+    <text x="5.6" y="0.9" font-size="2.5" text-anchor="middle" fill="#000000">&gt;&gt;</text>
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+    <text id="slot_capacity" data-key="capacity" data-example="100" x="0" y="0.9" font-size="2.5" text-anchor="middle" fill="#000000">{capacity}</text>
+  </g>
+</svg>

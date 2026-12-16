@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_hazardous_class1_div1.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.8 -2.3 7.6 4.6" width="7.6mm" height="4.6mm" role="img" aria-label="Área clasificada Clase I, División 1 o Zona 0 (relleno)">
+  <title>Área clasificada Clase I, División 1 o Zona 0 (relleno)</title>
+  <g id="fire_hazardous_class1_div1" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <path d="M-3.5 2 L3.5 2 L3.5 -2 L-3.5 -2 Z" fill="#d0d0d0" stroke="none" />
+    <polygon points="-3.5,2 3.5,2 3.5,-2 -3.5,-2" fill="none" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

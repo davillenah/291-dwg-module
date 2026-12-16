@@ -1013,6 +1013,183 @@ def smoke_control():
              "Ventilation opening (orient for intake or exhaust)", "Abertura de ventilación (orientar según admisión o extracción)")]
 
 
+# ---------------------------------------------------------------- walls, openings and building features (6.3.x)
+RATINGS = [("half", "1/2", "½"), ("three_quarter", "3/4", "¾"), ("1", "1", "1"), ("one_and_half", "1 1/2", "1½"),
+           ("2", "2", "2"), ("3", "3", "3"), ("4", "4", "4")]
+
+
+def rating_marks(rating, x0, y=0.0, h=0.8):
+    """Solid marks of a fire rating from left to right; returns the drawing and the x where it ends."""
+    def diamond_at(x):
+        return fill([(x, y), (x + h, y + h), (x + 2 * h, y), (x + h, y - h)])
+    if rating == "half":
+        return [fill([(x0, y + h), (x0 + h, y), (x0, y - h)])], x0 + h
+    if rating == "three_quarter":
+        return [fill([(x0 + h, y), (x0 + h, y + h), (x0 + 2 * h, y), (x0 + h, y - h), (x0, y)])], x0 + 2 * h
+    if rating == "one_and_half":
+        return [diamond_at(x0), fill([(x0 + 2 * h, y), (x0 + 3 * h, y + h), (x0 + 3 * h, y - h)])], x0 + 3 * h
+    n = int(rating)
+    return [diamond_at(x0 + 2 * h * k) for k in range(n)], x0 + 2 * h * n
+
+
+def wall(rating=None, smoke=False, fire_wall=False):
+    out = [line(-6, 0, 6, 0)]
+    end = -1.0
+    if rating:
+        marks, end = rating_marks(rating, -1.6)
+        out += marks
+    if smoke:
+        out.append(text(end + 0.3, -0.7, "S", 1.8, "start"))
+    if fire_wall:
+        out.append(text(end + 0.3, 0.5, "F", 1.8, "start"))
+    return out
+
+
+def door(rating=None, smoke=False):
+    """A door swing seen in plan: frame, dashed quarter arc, threshold double line; the rating marks inside."""
+    out = [line(-4, 0.3, 4, 0.3), line(-4, -0.3, 4, -0.3), line(-4.4, -0.6, -4.0, 0.6), line(4.0, -0.6, 4.4, 0.6),
+           line(-3.6, 0.3, -3.6, 7.0, dashed=True), line(-3.6, 7.0, -2.8, 7.0)]
+    out += [arc(-3.6, 0.3, 7.0, a, a + 7) for a in range(0, 84, 12)]
+    end = -1.8
+    if rating:
+        marks, end = rating_marks(rating, -1.8, 2.6)
+        out += marks
+    if smoke:
+        out.append(text(end + 0.3, 1.9, "S", 1.8, "start"))
+    return out
+
+
+def brackets(w, h, dashed=False, corners=False):
+    """A shaft outline: a full rectangle, or only its corners."""
+    x, y = w / 2, h / 2
+    if not corners:
+        return [line(-x, -y, x, -y, dashed), line(x, -y, x, y, dashed), line(x, y, -x, y, dashed), line(-x, y, -x, -y, dashed)]
+    c = min(w, h) * 0.3
+    out = []
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            out += [line(sx * x, sy * y, sx * (x - c), sy * y, dashed), line(sx * x, sy * y, sx * x, sy * (y - c), dashed)]
+    return out
+
+
+def stairs(outline_dashed=None, open_shaft=False):
+    w, h = (8.0, 1.6) if open_shaft else (8.0, 5.0)
+    out = [] if outline_dashed is None else brackets(w + 1.2, h + 1.2, dashed=outline_dashed)
+    out += [poly([(-w / 2, -h / 2), (w / 2, -h / 2), (w / 2, h / 2), (-w / 2, h / 2)])]
+    out += [line(-w / 2 + k * w / 10, -h / 2, -w / 2 + k * w / 10, h / 2) for k in range(1, 10)]
+    if not open_shaft:
+        out.append(line(-w / 2, 0, w / 2, 0))
+    return out
+
+
+def tank(w, h, dashed=False):
+    r = h / 2
+    pts = [(w / 2 - r + r * math.cos(math.radians(a)), r * math.sin(math.radians(a))) for a in range(-90, 91, 15)]
+    pts += [(-w / 2 + r + r * math.cos(math.radians(a)), r * math.sin(math.radians(a))) for a in range(90, 271, 15)]
+    return [line(*pts[k], *pts[(k + 1) % len(pts)], dashed) for k in range(len(pts))] if dashed else [poly(pts)]
+
+
+def heart(cx, cy, s):
+    pts = []
+    for k in range(48):
+        t = 2 * math.pi * k / 48
+        pts.append((cx + s * 16 * math.sin(t) ** 3 / 16, cy + s * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)) / 16))
+    return poly(pts)
+
+
+def walls():
+    rows = [("wall", wall(), "Wall (basic shape)", "Muro (forma básica)"),
+            ("wall_smoke", [line(-6, 0, 6, 0), centred(0, 0.9, "S", 1.8)], "Smoke-rated wall", "Muro cortahumo")]
+    for key, en_h, es_h in RATINGS:
+        if key == "one_and_half":
+            continue
+        rows.append((f"wall_fire_{key}h", wall(key), f"{en_h}-hour fire-rated wall", f"Muro con resistencia al fuego de {es_h} h"))
+        if key in ("2", "3", "4"):
+            rows.append((f"fire_wall_{key}h", wall(key, fire_wall=True), f"{en_h}-hour fire wall", f"Muro cortafuego de {es_h} h"))
+        rows.append((f"wall_fire_smoke_{key}h", wall(key, smoke=True), f"{en_h}-hour fire/smoke-rated wall",
+                     f"Muro cortafuego y cortahumo de {es_h} h"))
+    rows.append(("parapet", [line(0, -2.5, 0, 2.5), line(0, 0, 4.5, 0)] + [line(x, -0.7, x, 0.7) for x in (1.3, 2.4, 3.5)],
+                 "Parapet (one cross for each 150 mm above the roof)", "Parapeto (una marca por cada 150 mm sobre la cubierta)"))
+    return rows
+
+
+def openings():
+    rows = [("wall_opening", [line(-6, 0, -1.8, 0), line(1.8, 0, 6, 0)], "Opening in wall", "Abertura en muro"),
+            ("wall_fire_door", [line(-6, 0, -1.8, 0), line(-1.8, 0, 0.4, 1.4), line(1.8, 0, 6, 0)],
+             "Rated fire door in wall (less than 3 hours)", "Puerta cortafuego en muro (menos de 3 h)"),
+            ("wall_fire_door_3h", [line(-6, 0, -1.8, 0), poly([(-1.8, 0), (0.4, 1.4), (0.7, 1.0), (-1.4, -0.3)]), line(1.8, 0, 6, 0)],
+             "Fire door in wall (3-hour rated)", "Puerta cortafuego en muro (3 h)"),
+            ("elevator_combustible_shaft", brackets(5, 5, dashed=True) + [centred(0, 0, "E")], "Elevator in combustible shaft", "Ascensor en pasadizo combustible"),
+            ("elevator_noncombustible_shaft", brackets(5, 5) + [centred(0, 0, "E")], "Elevator in noncombustible shaft", "Ascensor en pasadizo incombustible"),
+            ("open_hoistway", brackets(5, 5, corners=True) + [centred(0, 0, "E")], "Open hoistway", "Pasadizo abierto"),
+            ("escalator", brackets(9.2, 4.2) + [poly([(-4, -1.5), (4, -1.5), (4, 1.5), (-4, 1.5)])] + [line(x, -1.5, x, 1.5) for x in (-3, -2, -1, 0, 1, 2, 3)],
+             "Escalator", "Escalera mecánica"),
+            ("stairs_combustible_shaft", stairs(True), "Stairs in combustible shaft", "Escalera en caja combustible"),
+            ("stairs_fire_rated_shaft", stairs(False), "Stairs in fire-rated shaft", "Escalera en caja resistente al fuego"),
+            ("stairs_open_shaft", stairs(None, open_shaft=True), "Stairs in open shaft", "Escalera abierta"),
+            ("skylight", brackets(6, 5, dashed=True, corners=True) + [centred(0, 0, "SL")], "Skylight", "Claraboya"),
+            ("egress_identifier", [text(-0.2, -0.9, "E:", H, "end"), slot("component", 0.2, -0.9, "EX1", H)],
+             "Egress component identifier (EX#, HE, EP, CP...)", "Identificador de componente de egreso (EX#, HE, EP, CP...)"),
+            ("egress_capacity", [text(-4.8, -0.9, "<", H, "middle"), slot("capacity", 0, -0.9, "25", H, "middle"), text(4.8, -0.9, ">", H, "middle")],
+             "Egress component capacity (persons)", "Capacidad del componente de egreso (personas)"),
+            ("governing_capacity", [text(-5.6, -0.9, "<<", H, "middle"), slot("capacity", 0, -0.9, "100", H, "middle"), text(5.6, -0.9, ">>", H, "middle")],
+             "Governing component capacity (persons)", "Capacidad del componente que gobierna (personas)"),
+            ("travel_distance", [slot("to_component", -1.2, -0.9, "30", H, "end"), text(0, -0.9, ">", H, "middle"), slot("to_exit", 1.2, -0.9, "45", H, "start")],
+             "Travel distance (to the egress component and to the exit)", "Distancia de recorrido (al componente de egreso y a la salida)"),
+            ("occupancy_capacity", [slot("capacity", 0, 0.8, "120", H, "middle"), line(-3, 0, 3, 0), disc(-3.6, 0, 0.3), slot("load", 0, -3.0, "95", H, "middle")],
+             "Occupancy capacity (top: capacity, bottom: occupant load)", "Capacidad de ocupación (arriba: capacidad, abajo: carga de ocupantes)")]
+    rows += [("fire_door", door(), "Fire door", "Puerta cortafuego"),
+             ("door_nonrated", door(), "Non-rated fire door", "Puerta sin resistencia al fuego"),
+             ("door_nonrated_smoke", door(smoke=True), "Non-rated smoke-resistant fire door", "Puerta cortahumo sin resistencia al fuego"),
+             ("door_fire_20min", door() + [poly([(-1.8, 3.4), (-1.0, 2.6), (-1.8, 1.8)])], "20-minute fire-rated fire door", "Puerta cortafuego de 20 min"),
+             ("door_fire_20min_smoke", door(smoke=True) + [poly([(-1.8, 3.4), (-1.0, 2.6), (-1.8, 1.8)])],
+              "20-minute fire-rated, smoke-resistant fire door", "Puerta cortafuego y cortahumo de 20 min")]
+    for key, en_h, es_h in RATINGS[:-1]:  # the standard has no 4-hour door
+        rows.append((f"door_fire_{key}h", door(key), f"{en_h}-hour fire-rated fire door", f"Puerta cortafuego de {es_h} h"))
+        rows.append((f"door_fire_{key}h_smoke", door(key, smoke=True), f"{en_h}-hour fire-rated, smoke-resistant fire door",
+                     f"Puerta cortafuego y cortahumo de {es_h} h"))
+    rows += [("exit", [line(-6, 0, 6, 0, weight=100)], "Exit (wide solid line)", "Salida (línea ancha continua)"),
+             ("exit_access", [line(-6, 0, 6, 0, dashed="long", weight=100)], "Exit access (wide dashed line)", "Acceso a la salida (línea ancha a trazos)"),
+             ("exit_discharge", [line(-6, 0, 6, 0, dashed=True, weight=100)], "Exit discharge (wide short dashed line)", "Descarga de la salida (línea ancha a trazos cortos)")]
+    return rows
+
+
+def floors():
+    ground = []
+    for k in range(4):
+        x = -6 + 3 * k
+        ground += [line(x, y, x + 1.2, y) for y in (-0.4, 0, 0.4)] + [line(x + 1.5 + 0.4 * j, -0.4, x + 1.5 + 0.4 * j, 0.4) for j in range(3)]
+    return [("floor_fire_resistive", [line(-6, 0, 6, 0, weight=50)], "Fire-resistive floor or roof", "Entrepiso o cubierta resistente al fuego"),
+            ("floor_wood_joisted", [line(-6, 0, 6, 0)] + [line(x, 0, x, -0.9) for x in range(-6, 7, 1)], "Wood-joisted floor or roof", "Entrepiso o cubierta de vigas de madera"),
+            ("floor_other", [line(-6, 0, 6, 0), slot("construction", 0, -2.6, "steel deck on steel joists", SUB, "middle")],
+             "Other floor or roof (note construction)", "Otro entrepiso o cubierta (indicar construcción)"),
+            ("floor_ceiling_assembly", [line(-6, 0.4, 6, 0.4), line(-6, -0.4, 6, -0.4)], "Floor/ceiling or roof/ceiling assembly", "Conjunto entrepiso-cielorraso o cubierta-cielorraso"),
+            ("floor_on_ground", ground, "Floor on ground", "Piso sobre terreno"),
+            ("roof_truss", [poly([(-6, 0), (6, 0), (0, 3.4)]), line(0, 3.4, 0, 0, dashed=True), line(-3, 1.7, 0, 0, dashed=True), line(3, 1.7, 0, 0, dashed=True)],
+             "Truss roof (note construction)", "Cubierta de cerchas (indicar construcción)")]
+
+
+def building_features():
+    boiler = [poly([(-3, -2), (3, -2), (3, 2), (-3, 2)])]
+    for k in range(1, 10):
+        d = k * 1.0
+        boiler.append(line(-3 + max(0, d - 4), -2 + min(d, 4), -3 + min(d, 6), -2 + max(0, d - 6)))
+        boiler.append(line(3 - max(0, d - 4), -2 + min(d, 4), 3 - min(d, 6), -2 + max(0, d - 6)))
+    return [("boiler", boiler, "Boiler", "Caldera"),
+            ("chimney", [circle(0, 0, 2.2), disc(0, 0, 0.7)] + [line(0.7 * math.cos(math.radians(a)), 0.7 * math.sin(math.radians(a)),
+                                                                         2.2 * math.cos(math.radians(a)), 2.2 * math.sin(math.radians(a))) for a in (60, 200, 320)],
+             "Chimney (describe height and construction)", "Chimenea (indicar altura y construcción)"),
+            ("fire_escape", [line(0, -4, 0, 4, dashed="long"), poly([(0, 1.6), (3.0, -0.4), (3.6, 0.4), (0.6, 2.4)])]
+             + [line(0.6 + 0.6 * k, 1.2 - 0.4 * k, 1.2 + 0.6 * k, 2.0 - 0.4 * k) for k in range(4)], "Fire escape", "Escalera exterior de escape"),
+            ("tank_horizontal_aboveground", tank(7, 2.8), "Horizontal aboveground tank", "Tanque horizontal sobre el terreno"),
+            ("tank_vertical_aboveground", [circle(0, 0, 2.4)], "Vertical aboveground tank", "Tanque vertical sobre el terreno"),
+            ("tank_belowground", tank(7, 2.8, dashed=True), "Belowground tank", "Tanque enterrado"),
+            ("hazardous_class1_div1", [fill([(-3.5, -2), (3.5, -2), (3.5, 2), (-3.5, 2)], 0xD0D0D0), poly([(-3.5, -2), (3.5, -2), (3.5, 2), (-3.5, 2)])],
+             "Class I, Division 1 or Zone 0 hazardous location (hatch)", "Área clasificada Clase I, División 1 o Zona 0 (relleno)"),
+            ("aed", [line(-5, 0, 5, 0), line(-5, -1.6, 5, -1.6), line(-5, 0.6, -5, -2.2), line(5, 0.6, 5, -2.2), heart(0, 1.6, 1.1)],
+             "Automated external defibrillator (AED) location", "Ubicación de desfibrilador externo automático (DEA)")]
+
+
 GROUPS = [("8.2", "control units", control_units), ("8.3", "initiating devices", initiating),
           ("8.4.2", "notification appliances", lambda: notification()[:19]),
           ("8.4.3", "emergency communications notification", lambda: notification()[19:]),
@@ -1020,7 +1197,9 @@ GROUPS = [("8.2", "control units", control_units), ("8.3", "initiating devices",
           ("7.6.2", "sprinklers", sprinklers), ("7.6.3", "piping and valves", piping),
           ("7.7", "portable fire extinguishers", extinguishers), ("7.8", "firefighting equipment", equipment),
           ("7.2", "water supply and distribution", water_supply), ("7.6.1", "extinguishing systems", extinguishing_systems),
-          ("7.6.1.5", "fire pumps and pump room", fire_pumps), ("8.6", "smoke control", smoke_control)]
+          ("7.6.1.5", "fire pumps and pump room", fire_pumps), ("8.6", "smoke control", smoke_control),
+          ("6.3.3", "walls", walls), ("6.3.4", "openings, vertical shafts and egress", openings), ("6.3.5", "floors and roofs", floors),
+          ("6.3.6", "building features", building_features)]
 
 
 # ---------------------------------------------------------------- DXF writing

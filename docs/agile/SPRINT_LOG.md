@@ -61,3 +61,4 @@ Counts and spacings are derived, every dimension of the survey is declared. Chec
   284 fire symbols in all; pipes use a heavier lineweight and the existing piping a long dash.
 - NFPA 170 water supply, extinguishing systems, fire pumps and smoke control (CHG-031): 103 more DXF blocks, 387 fire
   symbols in all. The generator's own extent now samples arcs, and `--refresh` rewrites the blocks it authored.
+- NFPA 170 walls, openings, egress, fire doors, floors and building features (6.3.x, CHG-031): 68 more DXF blocks, 455 fire symbols.

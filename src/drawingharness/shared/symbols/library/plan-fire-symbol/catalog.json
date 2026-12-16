@@ -9914,6 +9914,1770 @@
     "es": "Abertura de ventilación (orientar según admisión o extracción)"
    },
    "fixed_texts": []
+  },
+  {
+   "id": "fire_wall",
+   "file": "291_F_PLAN_NFPA170_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 0.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 0.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall (basic shape)",
+    "es": "Muro (forma básica)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_wall_smoke",
+   "file": "291_F_PLAN_NFPA170_wall_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -2.37,
+    "w": 12.6,
+    "h": 2.85
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Smoke-rated wall",
+    "es": "Muro cortahumo"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_halfh",
+   "file": "291_F_PLAN_NFPA170_wall_fire_halfh.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.1,
+    "w": 12.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1/2-hour fire-rated wall",
+    "es": "Muro con resistencia al fuego de ½ h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_wall_fire_smoke_halfh",
+   "file": "291_F_PLAN_NFPA170_wall_fire_smoke_halfh.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.4,
+    "w": 12.6,
+    "h": 2.85
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1/2-hour fire/smoke-rated wall",
+    "es": "Muro cortafuego y cortahumo de ½ h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_three_quarterh",
+   "file": "291_F_PLAN_NFPA170_wall_fire_three_quarterh.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.1,
+    "w": 12.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3/4-hour fire-rated wall",
+    "es": "Muro con resistencia al fuego de ¾ h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_wall_fire_smoke_three_quarterh",
+   "file": "291_F_PLAN_NFPA170_wall_fire_smoke_three_quarterh.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.4,
+    "w": 12.6,
+    "h": 2.85
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3/4-hour fire/smoke-rated wall",
+    "es": "Muro cortafuego y cortahumo de ¾ h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_1h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_1h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.1,
+    "w": 12.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1-hour fire-rated wall",
+    "es": "Muro con resistencia al fuego de 1 h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_wall_fire_smoke_1h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_smoke_1h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.4,
+    "w": 12.6,
+    "h": 2.85
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1-hour fire/smoke-rated wall",
+    "es": "Muro cortafuego y cortahumo de 1 h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_2h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_2h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.1,
+    "w": 12.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "2-hour fire-rated wall",
+    "es": "Muro con resistencia al fuego de 2 h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fire_wall_2h",
+   "file": "291_F_PLAN_NFPA170_fire_wall_2h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -2.6,
+    "w": 12.6,
+    "h": 3.7
+   },
+   "size": {
+    "w": 12.6,
+    "h": 3.7
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "2-hour fire wall",
+    "es": "Muro cortafuego de 2 h"
+   },
+   "fixed_texts": [
+    "F"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_smoke_2h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_smoke_2h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.4,
+    "w": 12.6,
+    "h": 2.85
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "2-hour fire/smoke-rated wall",
+    "es": "Muro cortafuego y cortahumo de 2 h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_3h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_3h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.1,
+    "w": 12.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3-hour fire-rated wall",
+    "es": "Muro con resistencia al fuego de 3 h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fire_wall_3h",
+   "file": "291_F_PLAN_NFPA170_fire_wall_3h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -2.6,
+    "w": 12.6,
+    "h": 3.7
+   },
+   "size": {
+    "w": 12.6,
+    "h": 3.7
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3-hour fire wall",
+    "es": "Muro cortafuego de 3 h"
+   },
+   "fixed_texts": [
+    "F"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_smoke_3h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_smoke_3h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.4,
+    "w": 12.6,
+    "h": 2.85
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3-hour fire/smoke-rated wall",
+    "es": "Muro cortafuego y cortahumo de 3 h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_4h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_4h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.1,
+    "w": 12.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "4-hour fire-rated wall",
+    "es": "Muro con resistencia al fuego de 4 h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fire_wall_4h",
+   "file": "291_F_PLAN_NFPA170_fire_wall_4h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -2.6,
+    "w": 12.996,
+    "h": 3.7
+   },
+   "size": {
+    "w": 12.996,
+    "h": 3.7
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "4-hour fire wall",
+    "es": "Muro cortafuego de 4 h"
+   },
+   "fixed_texts": [
+    "F"
+   ]
+  },
+  {
+   "id": "fire_wall_fire_smoke_4h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_smoke_4h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.4,
+    "w": 12.996,
+    "h": 2.85
+   },
+   "size": {
+    "w": 12.996,
+    "h": 2.85
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "4-hour fire/smoke-rated wall",
+    "es": "Muro cortafuego y cortahumo de 4 h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_parapet",
+   "file": "291_F_PLAN_NFPA170_parapet.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "walls",
+   "standard_table": "6.3.3",
+   "viewBox": {
+    "x": -0.3,
+    "y": -2.8,
+    "w": 5.1,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.1,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Parapet (one cross for each 150 mm above the roof)",
+    "es": "Parapeto (una marca por cada 150 mm sobre la cubierta)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_wall_opening",
+   "file": "291_F_PLAN_NFPA170_wall_opening.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 0.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 0.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Opening in wall",
+    "es": "Abertura en muro"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_wall_fire_door",
+   "file": "291_F_PLAN_NFPA170_wall_fire_door.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.7,
+    "w": 12.6,
+    "h": 2.0
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Rated fire door in wall (less than 3 hours)",
+    "es": "Puerta cortafuego en muro (menos de 3 h)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_wall_fire_door_3h",
+   "file": "291_F_PLAN_NFPA170_wall_fire_door_3h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.7,
+    "w": 12.6,
+    "h": 2.3
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire door in wall (3-hour rated)",
+    "es": "Puerta cortafuego en muro (3 h)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_elevator_combustible_shaft",
+   "file": "291_F_PLAN_NFPA170_elevator_combustible_shaft.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Elevator in combustible shaft",
+    "es": "Ascensor en pasadizo combustible"
+   },
+   "fixed_texts": [
+    "E"
+   ]
+  },
+  {
+   "id": "fire_elevator_noncombustible_shaft",
+   "file": "291_F_PLAN_NFPA170_elevator_noncombustible_shaft.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Elevator in noncombustible shaft",
+    "es": "Ascensor en pasadizo incombustible"
+   },
+   "fixed_texts": [
+    "E"
+   ]
+  },
+  {
+   "id": "fire_open_hoistway",
+   "file": "291_F_PLAN_NFPA170_open_hoistway.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open hoistway",
+    "es": "Pasadizo abierto"
+   },
+   "fixed_texts": [
+    "E"
+   ]
+  },
+  {
+   "id": "fire_escalator",
+   "file": "291_F_PLAN_NFPA170_escalator.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.9,
+    "y": -2.4,
+    "w": 9.8,
+    "h": 4.8
+   },
+   "size": {
+    "w": 9.8,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Escalator",
+    "es": "Escalera mecánica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_stairs_combustible_shaft",
+   "file": "291_F_PLAN_NFPA170_stairs_combustible_shaft.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.9,
+    "y": -3.4,
+    "w": 9.8,
+    "h": 6.8
+   },
+   "size": {
+    "w": 9.8,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Stairs in combustible shaft",
+    "es": "Escalera en caja combustible"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_stairs_fire_rated_shaft",
+   "file": "291_F_PLAN_NFPA170_stairs_fire_rated_shaft.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.9,
+    "y": -3.4,
+    "w": 9.8,
+    "h": 6.8
+   },
+   "size": {
+    "w": 9.8,
+    "h": 6.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Stairs in fire-rated shaft",
+    "es": "Escalera en caja resistente al fuego"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_stairs_open_shaft",
+   "file": "291_F_PLAN_NFPA170_stairs_open_shaft.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.3,
+    "y": -1.1,
+    "w": 8.6,
+    "h": 2.2
+   },
+   "size": {
+    "w": 8.6,
+    "h": 2.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Stairs in open shaft",
+    "es": "Escalera abierta"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_skylight",
+   "file": "291_F_PLAN_NFPA170_skylight.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -3.3,
+    "y": -2.8,
+    "w": 6.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Skylight",
+    "es": "Claraboya"
+   },
+   "fixed_texts": [
+    "SL"
+   ]
+  },
+  {
+   "id": "fire_egress_identifier",
+   "file": "291_F_PLAN_NFPA170_egress_identifier.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.1,
+    "y": -1.9,
+    "w": 24.4,
+    "h": 3.725
+   },
+   "size": {
+    "w": 24.4,
+    "h": 3.725
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "component",
+     "placeholder": "{component}",
+     "example": "EX1",
+     "x": 0.2,
+     "y": 0.9,
+     "anchor": "start",
+     "size": 2.5
+    }
+   ],
+   "title": {
+    "en": "Egress component identifier (EX#, HE, EP, CP...)",
+    "es": "Identificador de componente de egreso (EX#, HE, EP, CP...)"
+   },
+   "fixed_texts": [
+    "E:"
+   ]
+  },
+  {
+   "id": "fire_travel_distance",
+   "file": "291_F_PLAN_NFPA170_travel_distance.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -26.7,
+    "y": -1.9,
+    "w": 44.4,
+    "h": 3.725
+   },
+   "size": {
+    "w": 44.4,
+    "h": 3.725
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "to_component",
+     "placeholder": "{to_component}",
+     "example": "30",
+     "x": -1.2,
+     "y": 0.9,
+     "anchor": "end",
+     "size": 2.5
+    },
+    {
+     "key": "to_exit",
+     "placeholder": "{to_exit}",
+     "example": "45",
+     "x": 1.2,
+     "y": 0.9,
+     "anchor": "start",
+     "size": 2.5
+    }
+   ],
+   "title": {
+    "en": "Travel distance (to the egress component and to the exit)",
+    "es": "Distancia de recorrido (al componente de egreso y a la salida)"
+   },
+   "fixed_texts": [
+    ">"
+   ]
+  },
+  {
+   "id": "fire_occupancy_capacity",
+   "file": "291_F_PLAN_NFPA170_occupancy_capacity.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -9.3,
+    "y": -3.6,
+    "w": 18.6,
+    "h": 7.525
+   },
+   "size": {
+    "w": 18.6,
+    "h": 7.525
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "capacity",
+     "placeholder": "{capacity}",
+     "example": "120",
+     "x": 0.0,
+     "y": -0.8,
+     "anchor": "middle",
+     "size": 2.5
+    },
+    {
+     "key": "load",
+     "placeholder": "{load}",
+     "example": "95",
+     "x": 0.0,
+     "y": 3.0,
+     "anchor": "middle",
+     "size": 2.5
+    }
+   ],
+   "title": {
+    "en": "Occupancy capacity (top: capacity, bottom: occupant load)",
+    "es": "Capacidad de ocupación (arriba: capacidad, abajo: carga de ocupantes)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fire_door",
+   "file": "291_F_PLAN_NFPA170_fire_door.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire door",
+    "es": "Puerta cortafuego"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_nonrated",
+   "file": "291_F_PLAN_NFPA170_door_nonrated.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Non-rated fire door",
+    "es": "Puerta sin resistencia al fuego"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_nonrated_smoke",
+   "file": "291_F_PLAN_NFPA170_door_nonrated_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Non-rated smoke-resistant fire door",
+    "es": "Puerta cortahumo sin resistencia al fuego"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_door_fire_20min",
+   "file": "291_F_PLAN_NFPA170_door_fire_20min.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "20-minute fire-rated fire door",
+    "es": "Puerta cortafuego de 20 min"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_fire_20min_smoke",
+   "file": "291_F_PLAN_NFPA170_door_fire_20min_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "20-minute fire-rated, smoke-resistant fire door",
+    "es": "Puerta cortafuego y cortahumo de 20 min"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_door_fire_halfh",
+   "file": "291_F_PLAN_NFPA170_door_fire_halfh.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1/2-hour fire-rated fire door",
+    "es": "Puerta cortafuego de ½ h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_fire_halfh_smoke",
+   "file": "291_F_PLAN_NFPA170_door_fire_halfh_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1/2-hour fire-rated, smoke-resistant fire door",
+    "es": "Puerta cortafuego y cortahumo de ½ h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_door_fire_three_quarterh",
+   "file": "291_F_PLAN_NFPA170_door_fire_three_quarterh.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3/4-hour fire-rated fire door",
+    "es": "Puerta cortafuego de ¾ h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_fire_three_quarterh_smoke",
+   "file": "291_F_PLAN_NFPA170_door_fire_three_quarterh_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3/4-hour fire-rated, smoke-resistant fire door",
+    "es": "Puerta cortafuego y cortahumo de ¾ h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_door_fire_1h",
+   "file": "291_F_PLAN_NFPA170_door_fire_1h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1-hour fire-rated fire door",
+    "es": "Puerta cortafuego de 1 h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_fire_1h_smoke",
+   "file": "291_F_PLAN_NFPA170_door_fire_1h_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1-hour fire-rated, smoke-resistant fire door",
+    "es": "Puerta cortafuego y cortahumo de 1 h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_door_fire_one_and_halfh",
+   "file": "291_F_PLAN_NFPA170_door_fire_one_and_halfh.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1 1/2-hour fire-rated fire door",
+    "es": "Puerta cortafuego de 1½ h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_fire_one_and_halfh_smoke",
+   "file": "291_F_PLAN_NFPA170_door_fire_one_and_halfh_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "1 1/2-hour fire-rated, smoke-resistant fire door",
+    "es": "Puerta cortafuego y cortahumo de 1½ h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_door_fire_2h",
+   "file": "291_F_PLAN_NFPA170_door_fire_2h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "2-hour fire-rated fire door",
+    "es": "Puerta cortafuego de 2 h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_fire_2h_smoke",
+   "file": "291_F_PLAN_NFPA170_door_fire_2h_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "2-hour fire-rated, smoke-resistant fire door",
+    "es": "Puerta cortafuego y cortahumo de 2 h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_door_fire_3h",
+   "file": "291_F_PLAN_NFPA170_door_fire_3h.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.4,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.4,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3-hour fire-rated fire door",
+    "es": "Puerta cortafuego de 3 h"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_door_fire_3h_smoke",
+   "file": "291_F_PLAN_NFPA170_door_fire_3h_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -4.7,
+    "y": -7.471,
+    "w": 9.596,
+    "h": 8.371
+   },
+   "size": {
+    "w": 9.596,
+    "h": 8.371
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "3-hour fire-rated, smoke-resistant fire door",
+    "es": "Puerta cortafuego y cortahumo de 3 h"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_exit",
+   "file": "291_F_PLAN_NFPA170_exit.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 0.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 0.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Exit (wide solid line)",
+    "es": "Salida (línea ancha continua)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_exit_access",
+   "file": "291_F_PLAN_NFPA170_exit_access.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 0.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 0.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Exit access (wide dashed line)",
+    "es": "Acceso a la salida (línea ancha a trazos)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_exit_discharge",
+   "file": "291_F_PLAN_NFPA170_exit_discharge.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 0.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 0.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Exit discharge (wide short dashed line)",
+    "es": "Descarga de la salida (línea ancha a trazos cortos)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_floor_fire_resistive",
+   "file": "291_F_PLAN_NFPA170_floor_fire_resistive.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "floors and roofs",
+   "standard_table": "6.3.5",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 0.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 0.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire-resistive floor or roof",
+    "es": "Entrepiso o cubierta resistente al fuego"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_floor_wood_joisted",
+   "file": "291_F_PLAN_NFPA170_floor_wood_joisted.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "floors and roofs",
+   "standard_table": "6.3.5",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.3,
+    "w": 12.6,
+    "h": 1.5
+   },
+   "size": {
+    "w": 12.6,
+    "h": 1.5
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wood-joisted floor or roof",
+    "es": "Entrepiso o cubierta de vigas de madera"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_floor_other",
+   "file": "291_F_PLAN_NFPA170_floor_other.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "floors and roofs",
+   "standard_table": "6.3.5",
+   "viewBox": {
+    "x": -9.372,
+    "y": -0.3,
+    "w": 18.744,
+    "h": 3.65
+   },
+   "size": {
+    "w": 18.744,
+    "h": 3.65
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "construction",
+     "placeholder": "{construction}",
+     "example": "steel deck on steel joists",
+     "x": 0.0,
+     "y": 2.6,
+     "anchor": "middle",
+     "size": 1.8
+    }
+   ],
+   "title": {
+    "en": "Other floor or roof (note construction)",
+    "es": "Otro entrepiso o cubierta (indicar construcción)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_floor_ceiling_assembly",
+   "file": "291_F_PLAN_NFPA170_floor_ceiling_assembly.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "floors and roofs",
+   "standard_table": "6.3.5",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.7,
+    "w": 12.6,
+    "h": 1.4
+   },
+   "size": {
+    "w": 12.6,
+    "h": 1.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Floor/ceiling or roof/ceiling assembly",
+    "es": "Conjunto entrepiso-cielorraso o cubierta-cielorraso"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_floor_on_ground",
+   "file": "291_F_PLAN_NFPA170_floor_on_ground.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "floors and roofs",
+   "standard_table": "6.3.5",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.7,
+    "w": 11.9,
+    "h": 1.4
+   },
+   "size": {
+    "w": 11.9,
+    "h": 1.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Floor on ground",
+    "es": "Piso sobre terreno"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_roof_truss",
+   "file": "291_F_PLAN_NFPA170_roof_truss.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "floors and roofs",
+   "standard_table": "6.3.5",
+   "viewBox": {
+    "x": -6.3,
+    "y": -3.7,
+    "w": 12.6,
+    "h": 4.0
+   },
+   "size": {
+    "w": 12.6,
+    "h": 4.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Truss roof (note construction)",
+    "es": "Cubierta de cerchas (indicar construcción)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_boiler",
+   "file": "291_F_PLAN_NFPA170_boiler.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "building features",
+   "standard_table": "6.3.6",
+   "viewBox": {
+    "x": -3.3,
+    "y": -2.3,
+    "w": 6.6,
+    "h": 4.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 4.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Boiler",
+    "es": "Caldera"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_chimney",
+   "file": "291_F_PLAN_NFPA170_chimney.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "building features",
+   "standard_table": "6.3.6",
+   "viewBox": {
+    "x": -2.5,
+    "y": -2.5,
+    "w": 5.0,
+    "h": 5.0
+   },
+   "size": {
+    "w": 5.0,
+    "h": 5.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Chimney (describe height and construction)",
+    "es": "Chimenea (indicar altura y construcción)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fire_escape",
+   "file": "291_F_PLAN_NFPA170_fire_escape.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "building features",
+   "standard_table": "6.3.6",
+   "viewBox": {
+    "x": -0.3,
+    "y": -4.3,
+    "w": 4.2,
+    "h": 8.6
+   },
+   "size": {
+    "w": 4.2,
+    "h": 8.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire escape",
+    "es": "Escalera exterior de escape"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_tank_horizontal_aboveground",
+   "file": "291_F_PLAN_NFPA170_tank_horizontal_aboveground.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "building features",
+   "standard_table": "6.3.6",
+   "viewBox": {
+    "x": -3.8,
+    "y": -1.7,
+    "w": 7.6,
+    "h": 3.4
+   },
+   "size": {
+    "w": 7.6,
+    "h": 3.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Horizontal aboveground tank",
+    "es": "Tanque horizontal sobre el terreno"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_tank_vertical_aboveground",
+   "file": "291_F_PLAN_NFPA170_tank_vertical_aboveground.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "building features",
+   "standard_table": "6.3.6",
+   "viewBox": {
+    "x": -2.7,
+    "y": -2.7,
+    "w": 5.4,
+    "h": 5.4
+   },
+   "size": {
+    "w": 5.4,
+    "h": 5.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Vertical aboveground tank",
+    "es": "Tanque vertical sobre el terreno"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_tank_belowground",
+   "file": "291_F_PLAN_NFPA170_tank_belowground.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "building features",
+   "standard_table": "6.3.6",
+   "viewBox": {
+    "x": -3.8,
+    "y": -1.7,
+    "w": 7.6,
+    "h": 3.4
+   },
+   "size": {
+    "w": 7.6,
+    "h": 3.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Belowground tank",
+    "es": "Tanque enterrado"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hazardous_class1_div1",
+   "file": "291_F_PLAN_NFPA170_hazardous_class1_div1.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "building features",
+   "standard_table": "6.3.6",
+   "viewBox": {
+    "x": -3.8,
+    "y": -2.3,
+    "w": 7.6,
+    "h": 4.6
+   },
+   "size": {
+    "w": 7.6,
+    "h": 4.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Class I, Division 1 or Zone 0 hazardous location (hatch)",
+    "es": "Área clasificada Clase I, División 1 o Zona 0 (relleno)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_aed",
+   "file": "291_F_PLAN_NFPA170_aed.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "building features",
+   "standard_table": "6.3.6",
+   "viewBox": {
+    "x": -5.3,
+    "y": -2.72,
+    "w": 10.6,
+    "h": 5.22
+   },
+   "size": {
+    "w": 10.6,
+    "h": 5.22
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Automated external defibrillator (AED) location",
+    "es": "Ubicación de desfibrilador externo automático (DEA)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_egress_capacity",
+   "file": "291_F_PLAN_NFPA170_egress_capacity.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -9.3,
+    "y": -1.9,
+    "w": 18.6,
+    "h": 3.725
+   },
+   "size": {
+    "w": 18.6,
+    "h": 3.725
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "capacity",
+     "placeholder": "{capacity}",
+     "example": "25",
+     "x": 0.0,
+     "y": 0.9,
+     "anchor": "middle",
+     "size": 2.5
+    }
+   ],
+   "title": {
+    "en": "Egress component capacity (persons)",
+    "es": "Capacidad del componente de egreso (personas)"
+   },
+   "fixed_texts": [
+    "<",
+    ">"
+   ]
+  },
+  {
+   "id": "fire_governing_capacity",
+   "file": "291_F_PLAN_NFPA170_governing_capacity.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "openings, vertical shafts and egress",
+   "standard_table": "6.3.4",
+   "viewBox": {
+    "x": -9.3,
+    "y": -1.9,
+    "w": 18.6,
+    "h": 3.725
+   },
+   "size": {
+    "w": 18.6,
+    "h": 3.725
+   },
+   "ports": [],
+   "label_slots": [
+    {
+     "key": "capacity",
+     "placeholder": "{capacity}",
+     "example": "100",
+     "x": 0.0,
+     "y": 0.9,
+     "anchor": "middle",
+     "size": 2.5
+    }
+   ],
+   "title": {
+    "en": "Governing component capacity (persons)",
+    "es": "Capacidad del componente que gobierna (personas)"
+   },
+   "fixed_texts": [
+    "<<",
+    ">>"
+   ]
   }
  ]
 }
