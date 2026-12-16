@@ -46,3 +46,8 @@ CHG-019, CHG-022 and CHG-024 no longer need the private archive. It is reference
 New module `pv-structure` (CHG-022 closed): general plan with joints, posts and inverters and the elevation with its
 levels, plan and section of the supports, access ladder with its cage. Three new layers (structure, access, dimensions).
 Counts and spacings are derived, every dimension of the survey is declared. Checked against the reference job.
+
+## 2026-12-15: every symbol copy unified here
+
+- The library held only SVG drawings. Added the DXF block of every electrical symbol (multi-line LV 102, single-line LV 88, single-line MV 37), from the installed symbol generator plugin and, for the six PV and IMD symbols, from deleted copies; none carries project identity. The identity test reads DXF files with their code page; a new test requires the DXF of every electrical symbol.
+- 16 LSIG multi-line drafts and two plan symbols kept as reference in `docs/legacy-reference/symbol-drafts/` (CHG-028).

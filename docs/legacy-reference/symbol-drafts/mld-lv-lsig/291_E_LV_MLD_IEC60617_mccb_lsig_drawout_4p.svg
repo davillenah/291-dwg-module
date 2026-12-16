@@ -1,0 +1,1050 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="-58.635 -4.83 96.635 53.93"
+   width="96.635mm"
+   height="53.93mm"
+   role="img"
+   aria-label="Interruptor de caja moldeada MCCB (LSIG, motorizado) 4P (multifilar)"
+   version="1.1"
+   id="svg100"
+   sodipodi:docname="291_E_LV_MLD_IEC60617_mccb_drawout_4p.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <defs
+     id="defs100" />
+  <sodipodi:namedview
+     id="namedview100"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.9795916"
+     inkscape:cx="159.37631"
+     inkscape:cy="114.16496"
+     inkscape:window-width="958"
+     inkscape:window-height="1000"
+     inkscape:window-x="1920"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="lv_mccb_motorized_4p_mld" />
+  <metadata
+     id="metadata1">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxMDBhNzliNC03OTA4LTQ2ZTItYjU1NC0yMWY0YTNkZDg3MzEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNso9c0t5UiS2G0EGkAPTIQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyYjUxZjYyYy1iZDI3LTQ3YzktYTQxNS1lNzRkNGJlZmE3ZWVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo2HKhoYIekChEQZAqOdyBJgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgguIQ/dEytqnbst/cKspLpA8ux1dSkM00MwZ7StaJAc3akZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNLIHwZC/lY3oAvQe5rI/+UAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPP9mXC+mg1oWbRu+M5eupY6J+aUavLOWV8i6UHO/TLLZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQExZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjEwMGE3OWI0LTc5MDgtNDZlMi1iNTU0LTIxZjRhM2RkODczMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVmZGYyYTgwLTI2YmMtNGJhZC1iYWVhLTNlNDIzOGEyNGYwN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC4hD90TK2qduy39wqykukDy7HV1KQzTQzBntK1okBzdqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg2FSh2DairsF15e4HzMkRv6BmJfQ53KPQmjKu+Ce7TSeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg7xLEXjxUq528dcCdbK8sWtWfy5kpAqwtmVzOeR3aoVt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEEyq6Xq00S2htFO4Ab0dkT3xC5n6GAUi4XE0ifDdPMfq8FXEsAEP/oe60CQ8jVDVQip72KndjlsaeHfHMXi5PY=</c2pa:manifest>
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Interruptor de caja moldeada MCCB (LSIG, extraible) 4P (multifilar)</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <title
+     id="title1">Interruptor de caja moldeada MCCB (LSIG, extraible) 4P (multifilar)</title>
+  <desc
+     id="desc1">Interruptor de caja moldeada MCCB (LSIG, motorizado) de 4 polo(s): el símbolo lv_mccb_motorized repetido en cada polo, con enlace mecánico discontinuo común (IEC 60617 S00295). | Origen: Réplica por polo de SLD_LV/lv_mccb_motorized. Paso entre polos 12.5 mm (polos pegados). x=0 es el primer polo (L1).</desc>
+  <!-- Sistema de coordenadas: x=0 es el eje del conductor (o del primer polo); y=0 es el puerto superior. Unidad = 1 mm. Retícula de puertos 2,5 mm. Normas: IRAM 4502 / 4503, símbolos IEC 60617. -->
+  <g
+     id="lv_mccb_motorized_4p_mld"
+     fill="none"
+     stroke-linecap="butt"
+     stroke-linejoin="round"
+     font-family="Arial, sans-serif">
+    <rect
+       x="-13.995"
+       y="8.971"
+       width="4.897"
+       height="4.897"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect1" />
+    <path
+       d="M -11.54 30.191 L -11.54 31 L -11.54 31.824"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path1" />
+    <path
+       d="M -11.54 16.309 L -11.54 17.941 L -11.54 18.765"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path2" />
+    <line
+       x1="-11.554"
+       y1="8.162"
+       x2="-11.554"
+       y2="14.676"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line3" />
+    <line
+       x1="-11.554"
+       y1="20.397"
+       x2="-11.554"
+       y2="22.029"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line4" />
+    <line
+       x1="-11.554"
+       y1="23.662"
+       x2="-11.554"
+       y2="25.294"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line5" />
+    <line
+       x1="-11.554"
+       y1="26.926"
+       x2="-11.554"
+       y2="28.559"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line6" />
+    <line
+       x1="-11.554"
+       y1="33.456"
+       x2="-11.554"
+       y2="35.074"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line7" />
+    <line
+       x1="-11.554"
+       y1="36.706"
+       x2="-11.554"
+       y2="38.338"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line8" />
+    <line
+       x1="-11.54"
+       y1="17.931"
+       x2="-9.907"
+       y2="17.931"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line11" />
+    <line
+       x1="-8.275"
+       y1="17.931"
+       x2="-5.025"
+       y2="17.931"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line12" />
+    <line
+       x1="-11.54"
+       y1="24.451"
+       x2="-9.907"
+       y2="24.451"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line13" />
+    <line
+       x1="-8.275"
+       y1="24.451"
+       x2="-5.025"
+       y2="24.451"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line14" />
+    <line
+       x1="-11.54"
+       y1="31.02"
+       x2="-9.907"
+       y2="31.02"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line15" />
+    <line
+       x1="-8.275"
+       y1="31.02"
+       x2="-5.025"
+       y2="31.02"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line16" />
+    <line
+       x1="-11.54"
+       y1="37.539"
+       x2="-9.907"
+       y2="37.539"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line17" />
+    <line
+       x1="-8.275"
+       y1="37.539"
+       x2="-5.025"
+       y2="37.539"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line18" />
+    <line
+       x1="-14.804"
+       y1="11.412"
+       x2="-8.275"
+       y2="11.412"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line19" />
+    <line
+       x1="-6.642"
+       y1="11.412"
+       x2="-5.025"
+       y2="11.412"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line20" />
+    <line
+       x1="0.034"
+       y1="14.779"
+       x2="-4.172"
+       y2="7.221"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line23" />
+    <line
+       x1="1.652"
+       y1="8.162"
+       x2="-1.613"
+       y2="4.897"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line24" />
+    <line
+       x1="-1.613"
+       y1="8.162"
+       x2="1.652"
+       y2="4.897"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line25" />
+    <rect
+       x="-5.025"
+       y="21.206"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect25" />
+    <rect
+       x="-5.025"
+       y="27.735"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect26" />
+    <rect
+       x="-5.025"
+       y="14.676"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect27" />
+    <rect
+       x="-5.025"
+       y="34.265"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect28" />
+    <path
+       d="M -3.245 3.265 L 0 0 L 3.284 3.265"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path28" />
+    <path
+       d="M -3.245 4.897 L 0.02 1.632 L 3.284 4.897"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path29" />
+    <path
+       d="M -3.245 44.235 L 0 47.5 L 3.284 44.235"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path30" />
+    <path
+       d="M -3.245 42.603 L 0.02 45.868 L 3.284 42.603"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path31" />
+    <line
+       x1="0"
+       y1="1.632"
+       x2="0"
+       y2="6.529"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line31" />
+    <line
+       x1="0"
+       y1="40.794"
+       x2="0"
+       y2="45.868"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line32" />
+    <line
+       x1="1.1483682"
+       y1="37.931"
+       x2="3.5893681"
+       y2="37.931"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line33" />
+    <line
+       x1="1.545368"
+       y1="38.764999"
+       x2="3.1783679"
+       y2="38.764999"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line34" />
+    <line
+       x1="1.9573681"
+       y1="39.598"
+       x2="2.781368"
+       y2="39.598"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line35" />
+    <line
+       x1="2.3793681"
+       y1="35.485001"
+       x2="2.3793681"
+       y2="37.941002"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line36" />
+    <text
+       x="-0.41525945"
+       y="25.378153"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text36"
+       style="font-size:2.5px">I&gt;&gt;</text>
+    <text
+       x="-0.20016965"
+       y="31.927336"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text37"
+       style="font-size:2.5px">I&gt;&gt;&gt;</text>
+    <text
+       x="-0.64216214"
+       y="18.822083"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text38"
+       style="font-size:2.5px">I&gt;</text>
+    <text
+       x="-1.2157278"
+       y="38.399269"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text39"
+       style="font-size:2.5px">I&gt;&gt;</text>
+    <line
+       x1="10.034"
+       y1="14.779"
+       x2="5.828"
+       y2="7.221"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line40" />
+    <line
+       x1="11.652"
+       y1="8.162"
+       x2="8.387"
+       y2="4.897"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line41" />
+    <line
+       x1="8.387"
+       y1="8.162"
+       x2="11.652"
+       y2="4.897"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line42" />
+    <rect
+       x="4.975"
+       y="21.206"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect42" />
+    <rect
+       x="4.975"
+       y="27.735"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect43" />
+    <rect
+       x="4.975"
+       y="14.676"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect44" />
+    <rect
+       x="4.975"
+       y="34.265"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect45" />
+    <path
+       d="M 6.755 3.265 L 10 0 L 13.284 3.265"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path45" />
+    <path
+       d="M 6.755 4.897 L 10.02 1.632 L 13.284 4.897"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path46" />
+    <path
+       d="M 6.755 44.235 L 10 47.5 L 13.284 44.235"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path47" />
+    <path
+       d="M 6.755 42.603 L 10.02 45.868 L 13.284 42.603"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path48" />
+    <line
+       x1="10"
+       y1="1.632"
+       x2="10"
+       y2="6.529"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line48" />
+    <line
+       x1="10"
+       y1="40.794"
+       x2="10"
+       y2="45.868"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line49" />
+    <line
+       x1="20.034"
+       y1="14.779"
+       x2="15.828"
+       y2="7.221"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line57" />
+    <line
+       x1="21.652"
+       y1="8.162"
+       x2="18.387"
+       y2="4.897"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line58" />
+    <line
+       x1="18.387"
+       y1="8.162"
+       x2="21.652"
+       y2="4.897"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line59" />
+    <rect
+       x="14.975"
+       y="21.206"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect59" />
+    <rect
+       x="14.975"
+       y="27.735"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect60" />
+    <rect
+       x="14.975"
+       y="14.676"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect61" />
+    <rect
+       x="14.975"
+       y="34.265"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect62" />
+    <path
+       d="M 16.755 3.265 L 20 0 L 23.284 3.265"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path62" />
+    <path
+       d="M 16.755 4.897 L 20.02 1.632 L 23.284 4.897"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path63" />
+    <path
+       d="M 16.755 44.235 L 20 47.5 L 23.284 44.235"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path64" />
+    <path
+       d="M 16.755 42.603 L 20.02 45.868 L 23.284 42.603"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path65" />
+    <line
+       x1="20"
+       y1="1.632"
+       x2="20"
+       y2="6.529"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line65" />
+    <line
+       x1="20"
+       y1="40.794"
+       x2="20"
+       y2="45.868"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line66" />
+    <line
+       x1="30.034"
+       y1="14.779"
+       x2="25.828"
+       y2="7.221"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line74" />
+    <line
+       x1="31.652"
+       y1="8.162"
+       x2="28.387"
+       y2="4.897"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line75" />
+    <line
+       x1="28.387"
+       y1="8.162"
+       x2="31.652"
+       y2="4.897"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line76" />
+    <rect
+       x="24.975"
+       y="21.206"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect76" />
+    <rect
+       x="24.975"
+       y="27.735"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect77" />
+    <rect
+       x="24.975"
+       y="14.676"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect78" />
+    <rect
+       x="24.975"
+       y="34.265"
+       width="10"
+       height="6.529"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="rect79" />
+    <path
+       d="M 26.755 3.265 L 30 0 L 33.284 3.265"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path79" />
+    <path
+       d="M 26.755 4.897 L 30.02 1.632 L 33.284 4.897"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path80" />
+    <path
+       d="M 26.755 44.235 L 30 47.5 L 33.284 44.235"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path81" />
+    <path
+       d="M 26.755 42.603 L 30.02 45.868 L 33.284 42.603"
+       fill="none"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="path82" />
+    <line
+       x1="30"
+       y1="1.632"
+       x2="30"
+       y2="6.529"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line82" />
+    <line
+       x1="30"
+       y1="40.794"
+       x2="30"
+       y2="45.868"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line83" />
+    <line
+       x1="-6.505"
+       y1="11.412"
+       x2="34.049"
+       y2="11.412"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       stroke-dasharray="3 1"
+       id="line91" />
+    <g
+       id="terminal_marks"
+       font-family="Arial, sans-serif">
+      <text
+         x="3"
+         y="1.6125"
+         font-size="1.7px"
+         fill="#0000ff"
+         text-anchor="start"
+         id="text92">1</text>
+      <text
+         x="3"
+         y="47.558334"
+         font-size="1.7px"
+         fill="#0000ff"
+         text-anchor="start"
+         id="text93">2</text>
+      <text
+         x="13"
+         y="1.6125"
+         font-size="1.7px"
+         fill="#0000ff"
+         text-anchor="start"
+         id="text94">3</text>
+      <text
+         x="13"
+         y="47.558334"
+         font-size="1.7px"
+         fill="#0000ff"
+         text-anchor="start"
+         id="text95">4</text>
+      <text
+         x="23"
+         y="1.6125"
+         font-size="1.7px"
+         fill="#0000ff"
+         text-anchor="start"
+         id="text96">5</text>
+      <text
+         x="23"
+         y="47.558334"
+         font-size="1.7px"
+         fill="#0000ff"
+         text-anchor="start"
+         id="text97">6</text>
+      <text
+         x="33"
+         y="1.6125"
+         font-size="1.7px"
+         fill="#0000ff"
+         text-anchor="start"
+         id="text98">7</text>
+      <text
+         x="33"
+         y="47.558334"
+         font-size="1.7px"
+         fill="#0000ff"
+         text-anchor="start"
+         id="text99">8</text>
+    </g>
+    <line
+       x1="11.202532"
+       y1="37.931"
+       x2="13.64353"
+       y2="37.931"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line100" />
+    <line
+       x1="11.599532"
+       y1="38.764999"
+       x2="13.23253"
+       y2="38.764999"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line101" />
+    <line
+       x1="12.011532"
+       y1="39.598"
+       x2="12.835531"
+       y2="39.598"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line102" />
+    <line
+       x1="12.433531"
+       y1="35.485001"
+       x2="12.433531"
+       y2="37.941002"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line103" />
+    <text
+       x="9.6389055"
+       y="25.378153"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text103"
+       style="font-size:2.5px">I&gt;&gt;</text>
+    <text
+       x="9.8539953"
+       y="31.927336"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text104"
+       style="font-size:2.5px">I&gt;&gt;&gt;</text>
+    <text
+       x="9.4120035"
+       y="18.822083"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text105"
+       style="font-size:2.5px">I&gt;</text>
+    <text
+       x="8.838438"
+       y="38.399269"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text106"
+       style="font-size:2.5px">I&gt;&gt;</text>
+    <line
+       x1="21.256699"
+       y1="37.931"
+       x2="23.697702"
+       y2="37.931"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line106" />
+    <line
+       x1="21.6537"
+       y1="38.764999"
+       x2="23.286701"
+       y2="38.764999"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line107" />
+    <line
+       x1="22.065701"
+       y1="39.598"
+       x2="22.889702"
+       y2="39.598"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line108" />
+    <line
+       x1="22.487701"
+       y1="35.485001"
+       x2="22.487701"
+       y2="37.941002"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line109" />
+    <text
+       x="19.693071"
+       y="25.378153"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text109"
+       style="font-size:2.5px">I&gt;&gt;</text>
+    <text
+       x="19.908161"
+       y="31.927336"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text110"
+       style="font-size:2.5px">I&gt;&gt;&gt;</text>
+    <text
+       x="19.466169"
+       y="18.822083"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text111"
+       style="font-size:2.5px">I&gt;</text>
+    <text
+       x="18.892601"
+       y="38.399269"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text112"
+       style="font-size:2.5px">I&gt;&gt;</text>
+    <line
+       x1="31.310875"
+       y1="37.931"
+       x2="33.751877"
+       y2="37.931"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line112" />
+    <line
+       x1="31.707874"
+       y1="38.764999"
+       x2="33.340878"
+       y2="38.764999"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line113" />
+    <line
+       x1="32.119877"
+       y1="39.598"
+       x2="32.943878"
+       y2="39.598"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line114" />
+    <line
+       x1="32.541878"
+       y1="35.485001"
+       x2="32.541878"
+       y2="37.941002"
+       stroke="#0000ff"
+       stroke-width="0.25"
+       id="line115" />
+    <text
+       x="29.747248"
+       y="25.378153"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text115"
+       style="font-size:2.5px">I&gt;&gt;</text>
+    <text
+       x="29.962337"
+       y="31.927336"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text116"
+       style="font-size:2.5px">I&gt;&gt;&gt;</text>
+    <text
+       x="29.520346"
+       y="18.822083"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text117"
+       style="font-size:2.5px">I&gt;</text>
+    <text
+       x="28.946777"
+       y="38.399269"
+       font-size="1.7"
+       fill="#0000ff"
+       text-anchor="middle"
+       id="text118"
+       style="font-size:2.5px">I&gt;&gt;</text>
+  </g>
+  <text
+     font-family="Arial, sans-serif"
+     x="-24.966"
+     y="6"
+     font-size="1.7"
+     font-weight="bold"
+     text-anchor="end"
+     fill="#0000ff"
+     id="text100">MCCB</text>
+  <g
+     id="ports"
+     display="none"
+     fill="#ff00ff"
+     stroke="none">
+    <circle
+       id="port_top_L1"
+       cx="0"
+       cy="0"
+       r="0.6"
+       data-dir="up" />
+    <circle
+       id="port_top_L2"
+       cx="10"
+       cy="0"
+       r="0.6"
+       data-dir="up" />
+    <circle
+       id="port_top_L3"
+       cx="20"
+       cy="0"
+       r="0.6"
+       data-dir="up" />
+    <circle
+       id="port_top_N"
+       cx="30"
+       cy="0"
+       r="0.6"
+       data-dir="up" />
+    <circle
+       id="port_bottom_L1"
+       cx="0"
+       cy="47.5"
+       r="0.6"
+       data-dir="down" />
+    <circle
+       id="port_bottom_L2"
+       cx="10"
+       cy="47.5"
+       r="0.6"
+       data-dir="down" />
+    <circle
+       id="port_bottom_L3"
+       cx="20"
+       cy="47.5"
+       r="0.6"
+       data-dir="down" />
+    <circle
+       id="port_bottom_N"
+       cx="30"
+       cy="47.5"
+       r="0.6"
+       data-dir="down" />
+  </g>
+  <g
+     id="label_slots"
+     fill="#008800"
+     font-family="Arial, sans-serif">
+    <text
+       id="slot_tag"
+       data-key="tag"
+       data-example="TAG-01"
+       x="-24.966"
+       y="2.2"
+       font-size="2.5"
+       text-anchor="end"
+       fill="#0000ff">{tag}</text>
+    <text
+       id="slot_rated_current"
+       data-key="rated_current"
+       data-example="800 A"
+       x="-24.966"
+       y="9"
+       font-size="1.7"
+       text-anchor="end"
+       fill="#000000">{rated_current}</text>
+    <text
+       id="slot_breaking_capacity"
+       data-key="breaking_capacity"
+       data-example="50 kA"
+       x="-24.966"
+       y="12"
+       font-size="1.7"
+       text-anchor="end"
+       fill="#000000">{breaking_capacity}</text>
+    <text
+       id="slot_trip_unit"
+       data-key="trip_unit"
+       data-example="TM/ETU"
+       x="-24.966"
+       y="15"
+       font-size="1.7"
+       text-anchor="end"
+       fill="#000000">{trip_unit}</text>
+    <text
+       id="slot_manufacturer"
+       data-key="manufacturer"
+       data-example="Sch. Electric"
+       x="-24.966"
+       y="18"
+       font-size="1.7"
+       text-anchor="end"
+       fill="#000000">{manufacturer}</text>
+  </g>
+</svg>

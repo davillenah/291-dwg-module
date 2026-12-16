@@ -68,7 +68,13 @@ class SymbolLibraryTest(unittest.TestCase):
         for path in LIBRARY_ROOT.rglob("*"):
             if path.is_file():
                 with self.subTest(file=path.name):
-                    self.assertIsNone(leak.search(path.read_text(encoding="utf-8")))
+                    encoding = "cp1252" if path.suffix.lower() == ".dxf" else "utf-8"  # DXF R2000 uses its code page
+                    self.assertIsNone(leak.search(path.read_text(encoding=encoding)))
+
+    def test_every_electrical_symbol_has_its_dxf_block(self):
+        for svg in LIBRARY_ROOT.rglob("291_E_*.svg"):  # plan symbols are exported to DXF by the harness
+            with self.subTest(file=svg.name):
+                self.assertTrue(svg.with_suffix(".dxf").is_file())
 
     def test_library_built_on_another_root(self):
         self.assertEqual(SymbolLibrary(LIBRARY_ROOT).ids(), self.library.ids())
