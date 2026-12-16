@@ -13973,6 +13973,1162 @@
    "fixed_texts": [
     "ET"
    ]
+  },
+  {
+   "id": "fire_sign_exit",
+   "file": "291_F_PLAN_NFPA170_sign_exit.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Emergency exit sign",
+    "es": "Señal de salida de emergencia"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_route_1",
+   "file": "291_F_PLAN_NFPA170_sign_exit_route_1.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -11.5,
+    "y": -5.5,
+    "w": 23.0,
+    "h": 11.0
+   },
+   "size": {
+    "w": 23.0,
+    "h": 11.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit, arrow right",
+    "es": "Recorrido hacia la salida de emergencia, flecha derecha"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_route_2",
+   "file": "291_F_PLAN_NFPA170_sign_exit_route_2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -11.5,
+    "y": -5.5,
+    "w": 23.0,
+    "h": 11.0
+   },
+   "size": {
+    "w": 23.0,
+    "h": 11.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit, arrow up and right",
+    "es": "Recorrido hacia la salida de emergencia, flecha arriba a la derecha"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_route_3",
+   "file": "291_F_PLAN_NFPA170_sign_exit_route_3.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -11.5,
+    "y": -5.5,
+    "w": 23.0,
+    "h": 11.0
+   },
+   "size": {
+    "w": 23.0,
+    "h": 11.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit, arrow down and right",
+    "es": "Recorrido hacia la salida de emergencia, flecha abajo a la derecha"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_route_4",
+   "file": "291_F_PLAN_NFPA170_sign_exit_route_4.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -11.5,
+    "y": -5.5,
+    "w": 23.0,
+    "h": 11.0
+   },
+   "size": {
+    "w": 23.0,
+    "h": 11.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit, arrow up",
+    "es": "Recorrido hacia la salida de emergencia, flecha arriba"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_route_5",
+   "file": "291_F_PLAN_NFPA170_sign_exit_route_5.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -11.5,
+    "y": -5.5,
+    "w": 23.0,
+    "h": 11.0
+   },
+   "size": {
+    "w": 23.0,
+    "h": 11.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit, arrow down",
+    "es": "Recorrido hacia la salida de emergencia, flecha abajo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_route_6",
+   "file": "291_F_PLAN_NFPA170_sign_exit_route_6.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -11.5,
+    "y": -5.5,
+    "w": 23.0,
+    "h": 11.0
+   },
+   "size": {
+    "w": 23.0,
+    "h": 11.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit, arrow left",
+    "es": "Recorrido hacia la salida de emergencia, flecha izquierda"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_route_7",
+   "file": "291_F_PLAN_NFPA170_sign_exit_route_7.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -11.5,
+    "y": -5.5,
+    "w": 23.0,
+    "h": 11.0
+   },
+   "size": {
+    "w": 23.0,
+    "h": 11.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit, arrow up and left",
+    "es": "Recorrido hacia la salida de emergencia, flecha arriba a la izquierda"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_route_8",
+   "file": "291_F_PLAN_NFPA170_sign_exit_route_8.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -11.5,
+    "y": -5.5,
+    "w": 23.0,
+    "h": 11.0
+   },
+   "size": {
+    "w": 23.0,
+    "h": 11.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit, arrow down and left",
+    "es": "Recorrido hacia la salida de emergencia, flecha abajo a la izquierda"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_emergency_route",
+   "file": "291_F_PLAN_NFPA170_sign_emergency_route.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to be used in an emergency",
+    "es": "Recorrido a utilizar en una emergencia"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_exit_arrow",
+   "file": "291_F_PLAN_NFPA170_sign_exit_arrow.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Arrow for an exit sign (green field)",
+    "es": "Flecha para señal de salida (campo verde)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_accessible_exit",
+   "file": "291_F_PLAN_NFPA170_sign_accessible_exit.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.372,
+    "y": -5.3,
+    "w": 10.672,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.672,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Emergency exit accessible to disabled users",
+    "es": "Salida de emergencia accesible para personas con discapacidad"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_accessible_route",
+   "file": "291_F_PLAN_NFPA170_sign_accessible_route.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.372,
+    "y": -5.3,
+    "w": 10.672,
+    "h": 10.95
+   },
+   "size": {
+    "w": 10.672,
+    "h": 10.95
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Route to an emergency exit accessible to disabled users",
+    "es": "Recorrido hacia salida accesible para personas con discapacidad"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_accessibility",
+   "file": "291_F_PLAN_NFPA170_sign_accessibility.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "International symbol of accessibility",
+    "es": "Símbolo internacional de accesibilidad"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_accessible_arrow",
+   "file": "291_F_PLAN_NFPA170_sign_accessible_arrow.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Arrow for an accessible route sign",
+    "es": "Flecha para señal de recorrido accesible"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_not_an_exit",
+   "file": "291_F_PLAN_NFPA170_sign_not_an_exit.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Door that does not lead to an exit",
+    "es": "Puerta que no conduce a una salida"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_stairs_down_fire",
+   "file": "291_F_PLAN_NFPA170_sign_stairs_down_fire.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Use stairs (downward egress) in case of fire",
+    "es": "Usar la escalera (descenso) en caso de incendio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_stairs_up_fire",
+   "file": "291_F_PLAN_NFPA170_sign_stairs_up_fire.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Use stairs (upward egress) in case of fire",
+    "es": "Usar la escalera (ascenso) en caso de incendio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_no_elevator_fire",
+   "file": "291_F_PLAN_NFPA170_sign_no_elevator_fire.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -7.3,
+    "y": -5.3,
+    "w": 14.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 14.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Do not use elevators in case of fire",
+    "es": "No usar los ascensores en caso de incendio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_no_open_flame",
+   "file": "291_F_PLAN_NFPA170_sign_no_open_flame.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Open flame prohibited",
+    "es": "Prohibido el fuego abierto"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_no_matches",
+   "file": "291_F_PLAN_NFPA170_sign_no_matches.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Do not use lighted matches",
+    "es": "Prohibido encender fósforos"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_no_smoking",
+   "file": "291_F_PLAN_NFPA170_sign_no_smoking.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "No smoking",
+    "es": "Prohibido fumar"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_no_campfire",
+   "file": "291_F_PLAN_NFPA170_sign_no_campfire.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Campfires not permitted",
+    "es": "Prohibido hacer fogatas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_fire_alarm_call_point",
+   "file": "291_F_PLAN_NFPA170_sign_fire_alarm_call_point.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Actuate the fire alarm in a fire emergency",
+    "es": "Accionar la alarma de incendio en caso de emergencia"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_no_cooking",
+   "file": "291_F_PLAN_NFPA170_sign_no_cooking.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Do not cook food in this area",
+    "es": "Prohibido cocinar en esta área"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_area_of_refuge",
+   "file": "291_F_PLAN_NFPA170_sign_area_of_refuge.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.9,
+    "y": -5.3,
+    "w": 11.2,
+    "h": 10.6
+   },
+   "size": {
+    "w": 11.2,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Area of refuge",
+    "es": "Área de refugio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_storm_shelter",
+   "file": "291_F_PLAN_NFPA170_sign_storm_shelter.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Severe weather shelter (add the storm symbol)",
+    "es": "Refugio contra tormentas severas (agregar el símbolo de la tormenta)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_no_hanging_on_sprinklers",
+   "file": "291_F_PLAN_NFPA170_sign_no_hanging_on_sprinklers.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Do not hang clothes or other items from sprinklers",
+    "es": "Prohibido colgar ropa u objetos de los rociadores"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_aed",
+   "file": "291_F_PLAN_NFPA170_sign_aed.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Automated external defibrillator (AED)",
+    "es": "Desfibrilador externo automático (DEA)"
+   },
+   "fixed_texts": [
+    "AED"
+   ]
+  },
+  {
+   "id": "fire_sign_fire_extinguisher",
+   "file": "291_F_PLAN_NFPA170_sign_fire_extinguisher.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire extinguisher",
+    "es": "Matafuego"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_fire_hose_reel",
+   "file": "291_F_PLAN_NFPA170_sign_fire_hose_reel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: egress and prohibitions",
+   "standard_table": "4.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire hose reel",
+    "es": "Devanadera de manguera de incendio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_fdc_sprinkler",
+   "file": "291_F_PLAN_NFPA170_sign_fdc_sprinkler.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire department automatic sprinkler connection",
+    "es": "Boca de impulsión de rociadores"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_fdc_sprinkler_single",
+   "file": "291_F_PLAN_NFPA170_sign_fdc_sprinkler_single.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire department automatic sprinkler connection, single inlet",
+    "es": "Boca de impulsión de rociadores, una entrada"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_fdc_standpipe",
+   "file": "291_F_PLAN_NFPA170_sign_fdc_standpipe.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire department standpipe connection",
+    "es": "Boca de impulsión de columna"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_fdc_combined",
+   "file": "291_F_PLAN_NFPA170_sign_fdc_combined.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire department combined sprinkler and standpipe connection",
+    "es": "Boca de impulsión combinada de rociadores y columna"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_fire_hydrant",
+   "file": "291_F_PLAN_NFPA170_sign_fire_hydrant.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire hydrant",
+    "es": "Hidrante"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_sprinkler_control_valve",
+   "file": "291_F_PLAN_NFPA170_sign_sprinkler_control_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Automatic sprinkler control valve",
+    "es": "Válvula de control de rociadores"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_electric_shutoff",
+   "file": "291_F_PLAN_NFPA170_sign_electric_shutoff.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Electrical panel or electric shutoff",
+    "es": "Tablero o corte eléctrico"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_gas_shutoff",
+   "file": "291_F_PLAN_NFPA170_sign_gas_shutoff.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Gas shutoff valve",
+    "es": "Válvula de corte de gas"
+   },
+   "fixed_texts": [
+    "G"
+   ]
+  },
+  {
+   "id": "fire_sign_fire_hose",
+   "file": "291_F_PLAN_NFPA170_sign_fire_hose.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Firefighting hose or standpipe outlet",
+    "es": "Manguera o salida de columna"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_extinguisher",
+   "file": "291_F_PLAN_NFPA170_sign_extinguisher.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire extinguisher location",
+    "es": "Ubicación de matafuego"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_direction_arrow",
+   "file": "291_F_PLAN_NFPA170_sign_direction_arrow.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Direction to firefighting equipment or utility (with another sign)",
+    "es": "Dirección a equipo de incendio o servicio (junto a otra señal)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_direction_arrow_diagonal",
+   "file": "291_F_PLAN_NFPA170_sign_direction_arrow_diagonal.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Diagonal direction to firefighting equipment or utility",
+    "es": "Dirección diagonal a equipo de incendio o servicio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_childcare",
+   "file": "291_F_PLAN_NFPA170_sign_childcare.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Childcare center",
+    "es": "Guardería"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_emergency_phone",
+   "file": "291_F_PLAN_NFPA170_sign_emergency_phone.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire service or emergency telephone",
+    "es": "Teléfono de bomberos o de emergencia"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_no_firefighting",
+   "file": "291_F_PLAN_NFPA170_sign_no_firefighting.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "No firefighting at this building",
+    "es": "No combatir el fuego en este edificio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_scba",
+   "file": "291_F_PLAN_NFPA170_sign_scba.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -6.3,
+    "w": 10.6,
+    "h": 12.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 12.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Self-contained breathing apparatus, breathing air connection or refill",
+    "es": "Equipo de respiración autónomo, conexión o recarga de aire"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_sign_dry_hydrant",
+   "file": "291_F_PLAN_NFPA170_sign_dry_hydrant.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "safety signs: fire service features",
+   "standard_table": "5.2",
+   "viewBox": {
+    "x": -5.3,
+    "y": -5.3,
+    "w": 10.6,
+    "h": 10.6
+   },
+   "size": {
+    "w": 10.6,
+    "h": 10.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry hydrant or drafting port",
+    "es": "Hidrante seco o toma de aspiración"
+   },
+   "fixed_texts": []
   }
  ]
 }

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_sign_exit_arrow.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.3 -5.3 10.6 10.6" width="10.6mm" height="10.6mm" role="img" aria-label="Flecha para señal de salida (campo verde)">
+  <title>Flecha para señal de salida (campo verde)</title>
+  <g id="fire_sign_exit_arrow" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <path d="M-5 5 L5 5 L5 -5 L-5 -5 Z" fill="#008a3e" stroke="none" />
+    <path d="M-4 1.36 L0.4 1.36 L0.4 3.6 L4 0 L0.4 -3.6 L0.4 -1.36 L-4 -1.36 Z" fill="#ffffff" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

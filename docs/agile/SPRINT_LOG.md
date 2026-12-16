@@ -63,3 +63,4 @@ Counts and spacings are derived, every dimension of the survey is declared. Chec
   symbols in all. The generator's own extent now samples arcs, and `--refresh` rewrites the blocks it authored.
 - NFPA 170 walls, openings, egress, fire doors, floors and building features (6.3.x, CHG-031): 68 more DXF blocks, 455 fire symbols.
 - NFPA 170 emergency lighting, alarms, special extinguishing equipment, radio and pre-incident planning (7.4, 7.5, 7.9, 8.7, 9.2 to 9.5, CHG-031): 89 more DXF blocks, 544 fire symbols.
+- NFPA 170 safety signs 4.2 and 5.2 (CHG-031, done): 48 own simplified pictograms in green, red, blue and yellow; all 592 pictured symbols of the standard are in the library.

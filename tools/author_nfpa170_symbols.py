@@ -1375,6 +1375,253 @@ def preplan():
     return rows
 
 
+# ---------------------------------------------------------------- safety signs (4.2, 5.2)
+# Own simplified pictograms in the safety colours, drawn from primitives (not traced from the standard).
+GREEN, RED, BLUE, YELLOW = 0x008A3E, 0xC8102E, 0x1F5AA6, 0xF2B705
+SIGN = 5.0  # half side of a square sign
+
+
+def rect(x0, y0, x1, y1, c):
+    return fill([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], c)
+
+
+def cdisc(cx, cy, r, c):
+    return fill(ring(cx, cy, r), c)
+
+
+def annulus(cx, cy, r_out, r_in, c, n=48):
+    outer = [(cx + r_out * math.cos(2 * math.pi * k / n), cy + r_out * math.sin(2 * math.pi * k / n)) for k in range(n + 1)]
+    inner = [(cx + r_in * math.cos(-2 * math.pi * k / n), cy + r_in * math.sin(-2 * math.pi * k / n)) for k in range(n + 1)]
+    return fill(outer + inner, c)
+
+
+def bar(x1, y1, x2, y2, w, c):
+    """A straight stroke of width w as a filled quadrilateral, with round ends."""
+    dx, dy = x2 - x1, y2 - y1
+    n = math.hypot(dx, dy) or 1.0
+    ox, oy = -dy / n * w / 2, dx / n * w / 2
+    return [fill([(x1 + ox, y1 + oy), (x2 + ox, y2 + oy), (x2 - ox, y2 - oy), (x1 - ox, y1 - oy)], c), cdisc(x1, y1, w / 2, c), cdisc(x2, y2, w / 2, c)]
+
+
+def strokes(points, w, c, ox=0.0, oy=0.0, s=1.0):
+    out = []
+    for (x1, y1), (x2, y2) in zip(points, points[1:]):
+        out += bar(ox + s * x1, oy + s * y1, ox + s * x2, oy + s * y2, w * s, c)
+    return out
+
+
+POSES = {"run": dict(head=(0.14, 0.9), limbs=[[(0.08, 0.74), (-0.02, 0.44)], [(0.08, 0.7), (0.26, 0.6), (0.42, 0.7)],
+                                                [(0.08, 0.7), (-0.1, 0.62), (-0.24, 0.5)], [(-0.02, 0.44), (0.18, 0.28), (0.14, 0.04), (0.28, 0.02)],
+                                                [(-0.02, 0.44), (-0.16, 0.26), (-0.38, 0.22)]]),
+         "walk": dict(head=(0.06, 0.9), limbs=[[(0.04, 0.76), (0.0, 0.46)], [(0.04, 0.72), (0.2, 0.56)], [(0.04, 0.72), (-0.12, 0.56)],
+                                                 [(0.0, 0.46), (0.16, 0.28), (0.14, 0.06)], [(0.0, 0.46), (-0.1, 0.25), (-0.1, 0.02)]]),
+         "stand": dict(head=(0.0, 0.9), limbs=[[(0.0, 0.76), (0.0, 0.44)], [(0.0, 0.72), (0.12, 0.46)], [(0.0, 0.72), (-0.12, 0.46)],
+                                                 [(0.0, 0.44), (0.08, 0.02)], [(0.0, 0.44), (-0.08, 0.02)]])}
+
+
+def figure(pose, ox, oy, s, c, mirror=False):
+    p = POSES[pose]
+    m = -1 if mirror else 1
+    out = [cdisc(ox + m * s * p["head"][0], oy + s * p["head"][1], 0.09 * s, c)]
+    for limb in p["limbs"]:
+        out += strokes([(m * x, y) for x, y in limb], 0.1, c, ox, oy, s)
+    return out
+
+
+def block_arrow(cx, cy, length, angle, c):
+    a = math.radians(angle)
+    pts = [(-0.5, -0.17), (0.05, -0.17), (0.05, -0.45), (0.5, 0), (0.05, 0.45), (0.05, 0.17), (-0.5, 0.17)]
+    return fill([(cx + length * (x * math.cos(a) - y * math.sin(a)), cy + length * (x * math.sin(a) + y * math.cos(a))) for x, y in pts], c)
+
+
+def flame_shape(cx, cy, h, c):
+    pts = [(0, 1), (0.16, 0.66), (0.3, 0.78), (0.38, 0.4), (0.3, 0.1), (0.12, 0), (-0.12, 0), (-0.3, 0.1), (-0.36, 0.36), (-0.22, 0.58),
+           (-0.12, 0.44), (-0.04, 0.7)]
+    return fill([(cx + h * x, cy + h * y) for x, y in pts], c)
+
+
+def square_field(c, half=SIGN):
+    return [rect(-half, -half, half, half, c)]
+
+
+def framed_white(half_w=SIGN, half_h=SIGN):
+    return [rect(-half_w, -half_h, half_w, half_h, WHITE), poly([(-half_w, -half_h), (half_w, -half_h), (half_w, half_h), (-half_w, half_h)])]
+
+
+def exit_pictogram(cx=0.0, cy=0.0, half=SIGN, field=GREEN, extra=None):
+    out = [rect(cx - half, cy - half, cx + half, cy + half, field), rect(cx - 0.6 * half, cy - 0.85 * half, cx + 0.8 * half, cy + 0.85 * half, WHITE)]
+    out += figure("run", cx - 0.05 * half, cy - 0.8 * half, 1.5 * half, field)
+    return out + (extra or [])
+
+
+def wheelchair(ox, oy, s, c):
+    out = [cdisc(ox + 0.12 * s, oy + 0.9 * s, 0.09 * s, c), annulus(ox + 0.02 * s, oy + 0.28 * s, 0.3 * s, 0.22 * s, c)]
+    out += strokes([(0.08, 0.76), (0.04, 0.46), (0.34, 0.46), (0.46, 0.12)], 0.1, c, ox, oy, s)
+    return out + strokes([(0.06, 0.66), (0.3, 0.62)], 0.08, c, ox, oy, s)
+
+
+def prohibition(inner, r=SIGN):
+    slash = bar(-0.7 * r, 0.7 * r, 0.7 * r, -0.7 * r, 0.16 * r, RED)
+    return [cdisc(0, 0, r, WHITE)] + inner + [annulus(0, 0, r, 0.82 * r, RED)] + slash
+
+
+def stairs_fill(x0, y0, w, h, steps, c, down_left=True):
+    pts = [(x0, y0), (x0 + w, y0)]
+    for k in range(steps):
+        x = x0 + w - k * w / steps
+        y = y0 + (k + 1) * h / steps
+        pts += [(x, y), (x - w / steps, y)]
+    return fill(pts if down_left else [(2 * x0 + w - x, y) for x, y in pts], c)
+
+
+def sprinkler_head(ox, oy, s, c, field):
+    return [annulus(ox, oy, 0.22 * s, 0.14 * s, c), rect(ox - 0.035 * s, oy - 0.2 * s, ox + 0.035 * s, oy + 0.2 * s, c),
+            rect(ox - 0.12 * s, oy + 0.2 * s, ox + 0.12 * s, oy + 0.27 * s, c), rect(ox - 0.06 * s, oy - 0.3 * s, ox + 0.06 * s, oy - 0.2 * s, c)]
+
+
+def siamese(ox, oy, s, c):
+    return strokes([(0, 0.25), (0, 0.05)], 0.12, c, ox, oy, s) + strokes([(0, 0.05), (-0.3, -0.25)], 0.12, c, ox, oy, s) + \
+        strokes([(0, 0.05), (0.3, -0.25)], 0.12, c, ox, oy, s)
+
+
+def hose_reel(ox, oy, s, c):
+    out = [rect(ox + s * (-0.4 + 0.11 * k), oy - 0.3 * s, ox + s * (-0.34 + 0.11 * k), oy + 0.3 * s, c) for k in range(6)]
+    out += strokes([(0.28, 0.25), (0.28, -0.35)], 0.06, c, ox, oy, s)
+    return out + [annulus(ox + 0.42 * s, oy + 0.15 * s, 0.08 * s, 0.05 * s, c)]
+
+
+def extinguisher(ox, oy, s, c):
+    out = [rect(ox - 0.2 * s, oy - 0.45 * s, ox + 0.2 * s, oy + 0.2 * s, c), cdisc(ox, oy + 0.2 * s, 0.2 * s, c),
+           rect(ox - 0.06 * s, oy + 0.38 * s, ox + 0.06 * s, oy + 0.48 * s, c)]
+    out += strokes([(0.06, 0.45), (0.3, 0.42), (0.34, 0.1)], 0.05, c, ox, oy, s)
+    return out + strokes([(-0.04, 0.5), (-0.26, 0.56)], 0.05, c, ox, oy, s)
+
+
+def fire_equipment(pictogram):
+    return square_field(RED) + pictogram + [flame_shape(3.3, -2.0, 3.2, WHITE)]
+
+
+def hydrant_shape(ox, oy, s, c):
+    return [rect(ox - 0.2 * s, oy - 0.4 * s, ox + 0.2 * s, oy + 0.25 * s, c), fill([(ox + 0.22 * s * math.cos(math.radians(a)), oy + 0.25 * s + 0.2 * s * math.sin(math.radians(a))) for a in range(0, 181, 15)], c),
+            rect(ox - 0.34 * s, oy - 0.05 * s, ox + 0.34 * s, oy + 0.12 * s, c), rect(ox - 0.3 * s, oy - 0.48 * s, ox + 0.3 * s, oy - 0.4 * s, c),
+            rect(ox - 0.05 * s, oy + 0.45 * s, ox + 0.05 * s, oy + 0.52 * s, c)]
+
+
+def handwheel(ox, oy, r, c):
+    return [annulus(ox, oy, r, 0.8 * r, c)] + [e for a in (0, 60, 120) for e in bar(ox - r * math.cos(math.radians(a)), oy - r * math.sin(math.radians(a)),
+                                                                                       ox + r * math.cos(math.radians(a)), oy + r * math.sin(math.radians(a)), 0.15 * r, c)]
+
+
+def heart_points(cx, cy, size):
+    return [(cx + size * math.sin(t) ** 3, cy + size * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)) / 16)
+            for t in (2 * math.pi * k / 48 for k in range(48))]
+
+
+def octagon_ring(r_out, r_in, c):
+    outer = [(r_out * math.cos(math.radians(22.5 + 45 * k)), r_out * math.sin(math.radians(22.5 + 45 * k))) for k in range(9)]
+    inner = [(r_in * math.cos(math.radians(22.5 - 45 * k)), r_in * math.sin(math.radians(22.5 - 45 * k))) for k in range(9)]
+    return fill(outer + inner, c)
+
+
+def signs_42():
+    exit_dirs = [(1, 0, "right", "derecha"), (2, 45, "up and right", "arriba a la derecha"), (3, -45, "down and right", "abajo a la derecha"),
+                 (4, 90, "up", "arriba"), (5, -90, "down", "abajo"), (6, 180, "left", "izquierda"), (7, 135, "up and left", "arriba a la izquierda"),
+                 (8, 225, "down and left", "abajo a la izquierda")]
+    rows = [("sign_exit", exit_pictogram(), "Emergency exit sign", "Señal de salida de emergencia")]
+    for n, angle, en, es in exit_dirs:
+        left = math.cos(math.radians(angle)) > -0.01
+        ex, ax = (-5.5, 5.5) if left else (5.5, -5.5)
+        drawing = [rect(-11.2, -5.2, 11.2, 5.2, WHITE), poly([(-11.2, -5.2), (11.2, -5.2), (11.2, 5.2), (-11.2, 5.2)])]
+        drawing += exit_pictogram(ex, 0, 4.6) + [block_arrow(ax, 0, 8.0, angle, GREEN)]
+        rows.append((f"sign_exit_route_{n}", drawing, f"Route to an emergency exit, arrow {en}", f"Recorrido hacia la salida de emergencia, flecha {es}"))
+    small_isa = wheelchair(-4.4, 2.2, 2.4, WHITE)
+    rows += [("sign_emergency_route", exit_pictogram(), "Route to be used in an emergency", "Recorrido a utilizar en una emergencia"),
+             ("sign_exit_arrow", square_field(GREEN) + [block_arrow(0, 0, 8.0, 0, WHITE)], "Arrow for an exit sign (green field)",
+              "Flecha para señal de salida (campo verde)"),
+             ("sign_accessible_exit", exit_pictogram(extra=small_isa), "Emergency exit accessible to disabled users",
+              "Salida de emergencia accesible para personas con discapacidad"),
+             ("sign_accessible_route", exit_pictogram(extra=small_isa) + [block_arrow(0, -4.0, 3.0, 0, WHITE)],
+              "Route to an emergency exit accessible to disabled users", "Recorrido hacia salida accesible para personas con discapacidad"),
+             ("sign_accessibility", square_field(BLUE) + wheelchair(-2.6, -4.0, 8.0, WHITE), "International symbol of accessibility",
+              "Símbolo internacional de accesibilidad"),
+             ("sign_accessible_arrow", square_field(GREEN) + [block_arrow(0, 0, 8.0, 0, WHITE)], "Arrow for an accessible route sign",
+              "Flecha para señal de recorrido accesible"),
+             ("sign_not_an_exit", prohibition([rect(-2.6, -3.2, 2.6, 3.2, BLACK), rect(-1.8, -2.8, 2.2, 2.8, WHITE)] + figure("run", 0.0, -2.8, 5.0, BLACK)),
+              "Door that does not lead to an exit", "Puerta que no conduce a una salida"),
+             ("sign_stairs_down_fire", framed_white() + [stairs_fill(-5, -5, 6.0, 4.0, 4, BLACK)] + figure("walk", -2.2, -1.6, 4.6, BLACK, mirror=True)
+              + [flame_shape(3.0, -2.0, 4.6, RED)], "Use stairs (downward egress) in case of fire", "Usar la escalera (descenso) en caso de incendio"),
+             ("sign_stairs_up_fire", framed_white() + [stairs_fill(-5, -1.0, 6.0, 4.0, 4, BLACK, down_left=False)] + figure("walk", -1.4, 0.6, 4.2, BLACK)
+              + [flame_shape(3.0, -4.6, 4.6, RED)], "Use stairs (upward egress) in case of fire", "Usar la escalera (ascenso) en caso de incendio"),
+             ("sign_no_elevator_fire", framed_white(7.0, 5.0) + [e for e in prohibition([poly([(-2.4, -2.6), (2.4, -2.6), (2.4, 2.6), (-2.4, 2.6)])]
+                                                                                    + figure("stand", -1.0, -2.4, 3.6, BLACK) + figure("stand", 1.0, -2.4, 3.6, BLACK), r=4.6)]
+              + [flame_shape(5.6, -2.0, 3.6, RED)], "Do not use elevators in case of fire", "No usar los ascensores en caso de incendio"),
+             ("sign_no_open_flame", prohibition([flame_shape(0, -3.0, 6.0, BLACK)]), "Open flame prohibited", "Prohibido el fuego abierto"),
+             ("sign_no_matches", prohibition(bar(-3.2, -1.0, 1.4, -1.0, 0.5, BLACK) + [flame_shape(2.2, -1.4, 2.8, BLACK)]), "Do not use lighted matches",
+              "Prohibido encender fósforos"),
+             ("sign_no_smoking", prohibition([rect(-3.6, -1.6, 2.0, -0.6, BLACK), rect(2.2, -1.6, 3.0, -0.6, BLACK)]
+                                             + strokes([(2.0, 0.0), (2.4, 0.8), (2.0, 1.6), (2.4, 2.4)], 0.3, BLACK)), "No smoking", "Prohibido fumar"),
+             ("sign_no_campfire", prohibition(bar(-3.0, -3.0, 3.0, -1.8, 0.8, BLACK) + bar(-3.0, -1.8, 3.0, -3.0, 0.8, BLACK) + [flame_shape(0, -2.2, 4.6, BLACK)]),
+              "Campfires not permitted", "Prohibido hacer fogatas"),
+             ("sign_fire_alarm_call_point", square_field(RED, 5.0) + [rect(-4.4, 1.6, -1.6, 4.4, WHITE), rect(-3.8, 2.2, -2.2, 3.8, RED),
+                                                                    cdisc(-3.0, 3.0, 0.5, WHITE)]
+              + [rect(-4.0, -4.4, -0.6, -0.6, WHITE)] + bar(-3.0, -0.6, -3.0, 2.6, 0.7, WHITE) + [flame_shape(2.8, -2.4, 4.6, WHITE)],
+              "Actuate the fire alarm in a fire emergency", "Accionar la alarma de incendio en caso de emergencia"),
+             ("sign_no_cooking", prohibition([rect(-2.8, -2.0, 2.8, 1.0, BLACK)] + bar(-3.8, 0.6, -2.8, 0.6, 0.4, BLACK) + bar(2.8, 0.6, 3.8, 0.6, 0.4, BLACK)
+                                             + [flame_shape(0, -3.8, 1.6, BLACK)] + strokes([(-1.0, 1.6), (-0.6, 2.4), (-1.0, 3.2)], 0.25, BLACK)
+                                             + strokes([(1.0, 1.6), (1.4, 2.4), (1.0, 3.2)], 0.25, BLACK)), "Do not cook food in this area", "Prohibido cocinar en esta área"),
+             ("sign_area_of_refuge", framed_white() + wheelchair(-4.2, -2.6, 5.0, BLACK) + [rect(-0.2, -4.4, 0.4, 4.4, BLACK), flame_shape(3.0, -2.0, 4.6, RED)],
+              "Area of refuge", "Área de refugio"),
+             ("sign_storm_shelter", square_field(YELLOW) + [arc(1.0, -4.4, 5.6, 95, 175)] + figure("stand", 1.4, -4.4, 4.2, BLACK) + figure("stand", 3.2, -4.4, 4.2, BLACK)
+              + [rect(-4.4 + 0.25 * k, 3.4 - 0.9 * k, -1.4 - 0.25 * k, 3.0 - 0.9 * k, BLACK) for k in range(6)], "Severe weather shelter (add the storm symbol)",
+              "Refugio contra tormentas severas (agregar el símbolo de la tormenta)"),
+             ("sign_no_hanging_on_sprinklers", prohibition(strokes([(-3.4, -1.6), (3.4, -1.6), (0, 0.8), (-3.4, -1.6)], 0.35, BLACK)
+                                                         + strokes([(0, 0.8), (0, 1.8), (0.6, 2.4), (1.2, 1.8)], 0.3, BLACK)),
+              "Do not hang clothes or other items from sprinklers", "Prohibido colgar ropa u objetos de los rociadores"),
+             ("sign_aed", framed_white() + [centred(0, 3.4, "AED", 2.4), fill(heart_points(0, -0.6, 3.6), RED),
+                                            fill([(0.4, 1.6), (-1.2, -0.8), (0.0, -0.8), (-0.6, -3.0), (1.2, 0.0), (0.0, 0.0)], WHITE)],
+              "Automated external defibrillator (AED)", "Desfibrilador externo automático (DEA)"),
+             ("sign_fire_extinguisher", fire_equipment(extinguisher(-1.6, 0.0, 8.0, WHITE)), "Fire extinguisher", "Matafuego"),
+             ("sign_fire_hose_reel", fire_equipment(hose_reel(-1.2, 0.4, 7.0, WHITE)), "Fire hose reel", "Devanadera de manguera de incendio")]
+    return rows
+
+
+def signs_52():
+    red = lambda *parts: square_field(RED) + [e for part in parts for e in part]
+    return [("sign_fdc_sprinkler", red(sprinkler_head(0, 2.2, 8.0, WHITE, RED), siamese(0, -1.8, 8.0, WHITE)),
+             "Fire department automatic sprinkler connection", "Boca de impulsión de rociadores"),
+            ("sign_fdc_sprinkler_single", red(sprinkler_head(0, 2.2, 8.0, WHITE, RED), strokes([(0, 0.4), (0, 0.0), (-0.3, -0.35)], 0.12, WHITE, 0, -1.6, 8.0)),
+             "Fire department automatic sprinkler connection, single inlet", "Boca de impulsión de rociadores, una entrada"),
+            ("sign_fdc_standpipe", red(hose_reel(0.4, 2.2, 6.0, WHITE), siamese(0, -1.8, 8.0, WHITE)), "Fire department standpipe connection",
+             "Boca de impulsión de columna"),
+            ("sign_fdc_combined", red(sprinkler_head(-2.6, 2.2, 6.0, WHITE, RED), hose_reel(1.6, 2.2, 5.0, WHITE), siamese(0, -1.8, 8.0, WHITE)),
+             "Fire department combined sprinkler and standpipe connection", "Boca de impulsión combinada de rociadores y columna"),
+            ("sign_fire_hydrant", red(hydrant_shape(0, 0, 8.0, WHITE)), "Fire hydrant", "Hidrante"),
+            ("sign_sprinkler_control_valve", red(sprinkler_head(0, 2.4, 6.0, WHITE, RED), [rect(-2.6, -3.6, 0.4, -1.4, WHITE)], handwheel(2.2, -2.4, 1.6, WHITE)),
+             "Automatic sprinkler control valve", "Válvula de control de rociadores"),
+            ("sign_electric_shutoff", square_field(BLUE) + [rect(-3.0, -3.6, 2.4, 3.6, WHITE), fill([(0.6, 2.6), (-1.4, 0.0), (0.0, 0.0), (-0.8, -2.6), (1.4, 0.4), (0.0, 0.4)], BLUE)]
+             + strokes([(2.4, 1.4), (3.4, 1.4), (3.4, -0.6)], 0.4, WHITE), "Electrical panel or electric shutoff", "Tablero o corte eléctrico"),
+            ("sign_gas_shutoff", red(strokes([(-3.8, -3.6), (-3.8, 0.6), (3.8, 0.6), (3.8, -3.6)], 0.9, WHITE), [rect(-1.2, -0.2, 1.2, 1.6, WHITE), centred(0, 0.7, "G", 1.4)],
+                                     bar(0, 1.6, 0, 3.0, 0.4, WHITE), bar(0, 3.0, 1.4, 3.8, 0.4, WHITE)), "Gas shutoff valve", "Válvula de corte de gas"),
+            ("sign_fire_hose", red(hose_reel(0, 0, 8.0, WHITE)), "Firefighting hose or standpipe outlet", "Manguera o salida de columna"),
+            ("sign_extinguisher", red(extinguisher(0, -0.4, 9.0, WHITE)), "Fire extinguisher location", "Ubicación de matafuego"),
+            ("sign_direction_arrow", square_field(RED) + [block_arrow(0, 0, 8.0, 0, WHITE)], "Direction to firefighting equipment or utility (with another sign)",
+             "Dirección a equipo de incendio o servicio (junto a otra señal)"),
+            ("sign_direction_arrow_diagonal", square_field(RED) + [block_arrow(0, 0, 8.0, 45, WHITE)], "Diagonal direction to firefighting equipment or utility",
+             "Dirección diagonal a equipo de incendio o servicio"),
+            ("sign_childcare", framed_white() + [cdisc(0, 1.6, 0.7, BLUE), rect(-0.7, -1.2, 0.7, 0.8, BLUE)] + strokes([(-3.6, 1.0), (-3.2, -2.6), (-0.6, -3.6)], 0.8, BLUE)
+             + strokes([(3.6, 1.0), (3.2, -2.6), (0.6, -3.6)], 0.8, BLUE), "Childcare center", "Guardería"),
+            ("sign_emergency_phone", red(strokes([(1.4, 3.4), (-0.6, 3.4), (-1.2, 2.2), (-1.2, -2.2), (-0.6, -3.4), (1.4, -3.4)], 1.0, WHITE)),
+             "Fire service or emergency telephone", "Teléfono de bomberos o de emergencia"),
+            ("sign_no_firefighting", prohibition([octagon_ring(3.8, 3.3, BLACK), rect(-2.6, -1.2, 1.2, 0.8, BLACK), rect(1.2, -1.2, 2.6, 0.2, BLACK),
+                                                  cdisc(-1.6, -1.6, 0.5, BLACK), cdisc(1.6, -1.6, 0.5, BLACK)]),
+             "No firefighting at this building", "No combatir el fuego en este edificio"),
+            ("sign_scba", [rect(-5.0, -6.0, 5.0, 6.0, GREEN), annulus(-1.2, 2.2, 2.4, 1.9, WHITE), rect(-2.6, 0.6, 0.2, 2.6, WHITE), rect(2.4, -4.6, 3.8, 1.0, WHITE),
+                           cdisc(3.1, 1.0, 0.7, WHITE)] + strokes([(-1.2, 0.6), (-1.2, -2.6), (1.6, -3.6), (2.4, -2.4)], 0.4, WHITE),
+             "Self-contained breathing apparatus, breathing air connection or refill", "Equipo de respiración autónomo, conexión o recarga de aire"),
+            ("sign_dry_hydrant", red([rect(-0.8, -4.0, 1.2, 0.6, WHITE), rect(-1.6, -4.4, 2.0, -3.8, WHITE)], strokes([(0.2, 0.6), (0.2, 2.2), (-1.8, 2.2)], 2.0, WHITE),
+                                     [rect(-3.8, 1.2, -2.8, 3.2, WHITE)]), "Dry hydrant or drafting port", "Hidrante seco o toma de aspiración")]
+
+
 GROUPS = [("8.2", "control units", control_units), ("8.3", "initiating devices", initiating),
           ("8.4.2", "notification appliances", lambda: notification()[:19]),
           ("8.4.3", "emergency communications notification", lambda: notification()[19:]),
@@ -1390,7 +1637,8 @@ GROUPS = [("8.2", "control units", control_units), ("8.3", "initiating devices",
           ("9.2", "pre-incident planning: access, assessment, ventilation and shutoffs", lambda: preplan()[:17]),
           ("9.3", "pre-incident planning: detection and extinguishing", lambda: preplan()[17:32]),
           ("9.4", "pre-incident planning: water control and sources", lambda: preplan()[32:45]),
-          ("9.5", "pre-incident planning: equipment rooms", lambda: preplan()[45:])]
+          ("9.5", "pre-incident planning: equipment rooms", lambda: preplan()[45:]),
+          ("4.2", "safety signs: egress and prohibitions", signs_42), ("5.2", "safety signs: fire service features", signs_52)]
 
 
 # ---------------------------------------------------------------- DXF writing
