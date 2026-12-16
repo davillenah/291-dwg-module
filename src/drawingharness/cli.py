@@ -16,6 +16,7 @@ from drawingharness.core.project import DEFAULT_SYSTEM, SYSTEM_TYPES, Project
 from drawingharness.core.registry import Registry
 from drawingharness.core.schema import infer
 from drawingharness.core.services import OfflineTransport
+from drawingharness.core.show import SUBJECTS, read as read_subject
 from drawingharness.core.simulation import latest_number, refresh, revise, simulate
 from drawingharness.core.storage import read_json, read_text, write_json
 from drawingharness.knowledge.library import FOLDER as LIBRARY_FOLDER
@@ -75,6 +76,9 @@ def _add_questionnaire(commands):
 
 
 def _add_project_files(commands):
+    showing = commands.add_parser("show", help="print, as JSON, what this harness knows about a project (read-only)")
+    showing.add_argument("project", help="project directory")
+    showing.add_argument("what", choices=SUBJECTS)
     handoff = commands.add_parser("handoff", help="write the design data requested by another harness")
     handoff.add_argument("project", help="project directory, already run")
     handoff.add_argument("--profile", required=True, help="name of a file in handoffs/")
@@ -325,7 +329,11 @@ def _symbols(arguments):
     print(f"{len(written)} SVG files written from their DXF")
 
 
-HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "new": _new, "simulate": _simulate, "status": _status,
+def _show(arguments):
+    print(json.dumps(read_subject(arguments.what, arguments.project), ensure_ascii=False))
+
+
+HANDLERS = {"show": _show, "modules": _modules, "run": _run, "handoff": _handoff, "new": _new, "simulate": _simulate, "status": _status,
             "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "knowledge": _knowledge,
             "council": _council, "questionnaire": _questionnaire, "symbols": _symbols}
 
