@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_valve.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.8 -1.8 5.6 3.6" width="5.6mm" height="3.6mm" role="img" aria-label="Válvula (general, indicar diámetro)">
+  <title>Válvula (general, indicar diámetro)</title>
+  <g id="fire_valve" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <polygon points="-2.5,-1.5 2.5,1.5 2.5,-1.5 -2.5,1.5" fill="none" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

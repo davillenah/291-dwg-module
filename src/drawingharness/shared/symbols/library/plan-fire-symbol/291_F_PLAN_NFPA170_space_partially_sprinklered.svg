@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_space_partially_sprinklered.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.3 -2.3 4.6 4.6" width="4.6mm" height="4.6mm" role="img" aria-label="Local parcialmente protegido con rociadores">
+  <title>Local parcialmente protegido con rociadores</title>
+  <g id="fire_space_partially_sprinklered" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <polygon points="-2,2 -1.5,1.8031 -1,1.6625 -0.5,1.5781 0,1.55 0.5,1.5781 1,1.6625 1.5,1.8031 2,2 1.8031,1.5 1.6625,1 1.5781,0.5 1.55,0 1.5781,-0.5 1.6625,-1 1.8031,-1.5 2,-2 1.5,-1.8031 1,-1.6625 0.5,-1.5781 0,-1.55 -0.5,-1.5781 -1,-1.6625 -1.5,-1.8031 -2,-2 -1.8031,-1.5 -1.6625,-1 -1.5781,-0.5 -1.55,0 -1.5781,0.5 -1.6625,1 -1.8031,1.5" fill="none" stroke="#000000" stroke-width="0.18" />
+    <text x="0" y="0.63" font-size="1.8" text-anchor="middle" fill="#000000">AS</text>
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

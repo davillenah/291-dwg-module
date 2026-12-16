@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_fdc_siamese.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.4 -4 4.8 4.3" width="4.8mm" height="4.3mm" role="img" aria-label="Boca de impulsión siamesa">
+  <title>Boca de impulsión siamesa</title>
+  <g id="fire_fdc_siamese" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <circle cx="-1.4" cy="-3" r="0.7" fill="none" stroke="#000000" stroke-width="0.18" />
+    <circle cx="1.4" cy="-3" r="0.7" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-0.9" y1="-2.5" x2="0" y2="-1.4" stroke="#000000" stroke-width="0.18" />
+    <line x1="0.9" y1="-2.5" x2="0" y2="-1.4" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="-1.4" x2="0" y2="0" stroke="#000000" stroke-width="0.18" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

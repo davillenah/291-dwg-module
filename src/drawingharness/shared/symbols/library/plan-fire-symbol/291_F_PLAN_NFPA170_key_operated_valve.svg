@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_key_operated_valve.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.8 -3.1 5.6 4.9" width="5.6mm" height="4.9mm" role="img" aria-label="Válvula de accionamiento con llave">
+  <title>Válvula de accionamiento con llave</title>
+  <g id="fire_key_operated_valve" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <polygon points="-2.5,-1.5 2.5,1.5 2.5,-1.5 -2.5,1.5" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="0" x2="0" y2="-2.2" stroke="#000000" stroke-width="0.18" />
+    <path d="M-0.9 -2.2 L0.9 -2.2 L0.9 -2.8 L-0.9 -2.8 Z" fill="#000000" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

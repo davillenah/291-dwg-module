@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_suction_pipe.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6.3 -1 12.6 2" width="12.6mm" height="2mm" role="img" aria-label="Cañería de aspiración">
+  <title>Cañería de aspiración</title>
+  <g id="fire_suction_pipe" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <path d="M-6 0.7 L6 0.7 L6 -0.7 L-6 -0.7 Z" fill="#000000" stroke="none" />
+    <path d="M-4 0.3 L-3 0.3 L-3 -0.3 L-4 -0.3 Z" fill="#ffffff" stroke="none" />
+    <path d="M-1 0.3 L0 0.3 L0 -0.3 L-1 -0.3 Z" fill="#ffffff" stroke="none" />
+    <path d="M2 0.3 L3 0.3 L3 -0.3 L2 -0.3 Z" fill="#ffffff" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

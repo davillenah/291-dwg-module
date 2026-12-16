@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_fan_roof.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.5 -1.7 5 2.8" width="5mm" height="2.8mm" role="img" aria-label="Ventilador de techo (la flecha indica el flujo)">
+  <title>Ventilador de techo (la flecha indica el flujo)</title>
+  <g id="fire_fan_roof" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <path d="M2.2 0.8 A2.2 2.2 0 0 0 -2.2 0.8" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="-2.2" y1="0.8" x2="2.2" y2="0.8" stroke="#000000" stroke-width="0.18" />
+    <circle cx="-0.55" cy="0" r="0.55" fill="none" stroke="#000000" stroke-width="0.18" />
+    <circle cx="0.55" cy="0" r="0.55" fill="none" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="0.8" x2="0" y2="-0.8" stroke="#000000" stroke-width="0.18" />
+    <path d="M0 -1.4 L0.4 -0.4 L-0.4 -0.4 Z" fill="#000000" stroke="none" />
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

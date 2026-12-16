@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated from 291_F_PLAN_NFPA170_damper_smoke.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.3 -2.3 6.6 6.739" width="6.6mm" height="6.739mm" role="img" aria-label="Compuerta cortahumo">
+  <title>Compuerta cortahumo</title>
+  <g id="fire_damper_smoke" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
+    <line x1="-3" y1="-0.8" x2="3" y2="-0.8" stroke="#000000" stroke-width="0.18" />
+    <line x1="-3" y1="0.8" x2="3" y2="0.8" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="-2" x2="0" y2="1.8" stroke="#000000" stroke-width="0.18" />
+    <line x1="0" y1="1.8" x2="0" y2="2.06" stroke="#000000" stroke-width="0.18" />
+    <polygon points="1.2,3.1 0.6,2.0608 -0.6,2.0608 -1.2,3.1 -0.6,4.1392 0.6,4.1392" fill="none" stroke="#000000" stroke-width="0.18" />
+    <text x="0" y="3.625" font-size="1.5" text-anchor="middle" fill="#000000">S</text>
+  </g>
+  <g id="ports" display="none" fill="#ff00ff" stroke="none">
+  </g>
+  <g id="label_slots" font-family="Arial, sans-serif">
+  </g>
+</svg>

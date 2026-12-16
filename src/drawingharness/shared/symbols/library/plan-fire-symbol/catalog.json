@@ -1505,13 +1505,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1529,13 +1529,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1555,13 +1555,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1581,13 +1581,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1607,13 +1607,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1633,13 +1633,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1659,13 +1659,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1685,13 +1685,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1711,13 +1711,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1763,13 +1763,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1789,13 +1789,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -1815,13 +1815,13 @@
    "group": "initiating devices",
    "standard_table": "8.3",
    "viewBox": {
-    "x": -3.3,
+    "x": -2.8,
     "y": -4.0,
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "size": {
-    "w": 6.6,
+    "w": 5.6,
     "h": 6.8
    },
    "ports": [],
@@ -4180,14 +4180,14 @@
    "group": "notification appliances",
    "standard_table": "8.4.2",
    "viewBox": {
-    "x": -3.7,
+    "x": -3.648,
     "y": -4.213,
-    "w": 7.4,
-    "h": 7.913
+    "w": 7.297,
+    "h": 7.708
    },
    "size": {
-    "w": 7.4,
-    "h": 7.913
+    "w": 7.297,
+    "h": 7.708
    },
    "ports": [],
    "label_slots": [],
@@ -5924,13 +5924,13 @@
    "standard_table": "7.6.2",
    "viewBox": {
     "x": -1.8,
-    "y": -1.8,
+    "y": -0.3,
     "w": 3.6,
-    "h": 3.6
+    "h": 2.1
    },
    "size": {
     "w": 3.6,
-    "h": 3.6
+    "h": 2.1
    },
    "ports": [],
    "label_slots": [],
@@ -7170,11 +7170,11 @@
     "x": -2.7,
     "y": -2.7,
     "w": 5.4,
-    "h": 5.4
+    "h": 3.0
    },
    "size": {
     "w": 5.4,
-    "h": 5.4
+    "h": 3.0
    },
    "ports": [],
    "label_slots": [],
@@ -7194,11 +7194,11 @@
     "x": -2.7,
     "y": -3.3,
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "size": {
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "ports": [],
    "label_slots": [],
@@ -7218,11 +7218,11 @@
     "x": -2.7,
     "y": -3.3,
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "size": {
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "ports": [],
    "label_slots": [],
@@ -7266,11 +7266,11 @@
     "x": -2.7,
     "y": -3.3,
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "size": {
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "ports": [],
    "label_slots": [],
@@ -7290,11 +7290,11 @@
     "x": -2.7,
     "y": -3.3,
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "size": {
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "ports": [],
    "label_slots": [],
@@ -7314,11 +7314,11 @@
     "x": -2.7,
     "y": -3.3,
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "size": {
     "w": 6.2,
-    "h": 6.0
+    "h": 3.6
    },
    "ports": [],
    "label_slots": [],
@@ -7373,6 +7373,2545 @@
    "title": {
     "en": "Monitor nozzle, charged (specify orifice size)",
     "es": "Monitor, cargado (indicar orificio)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_public_water_main",
+   "file": "291_F_PLAN_NFPA170_public_water_main.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -7.3,
+    "y": -1.73,
+    "w": 11.592,
+    "h": 3.35
+   },
+   "size": {
+    "w": 11.592,
+    "h": 3.35
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "City or county public water main (indicate size and material)",
+    "es": "Red pública de agua (indicar diámetro y material)"
+   },
+   "fixed_texts": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "fire_private_fire_main",
+   "file": "291_F_PLAN_NFPA170_private_fire_main.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -7.3,
+    "y": -1.73,
+    "w": 11.592,
+    "h": 3.35
+   },
+   "size": {
+    "w": 11.592,
+    "h": 3.35
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Private fire line water main",
+    "es": "Red privada de agua contra incendio"
+   },
+   "fixed_texts": [
+    "F",
+    "F",
+    "F"
+   ]
+  },
+  {
+   "id": "fire_main_under_building",
+   "file": "291_F_PLAN_NFPA170_main_under_building.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -6.3,
+    "y": -0.9,
+    "w": 12.6,
+    "h": 1.8
+   },
+   "size": {
+    "w": 12.6,
+    "h": 1.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water main under building",
+    "es": "Cañería de agua bajo el edificio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_suction_pipe",
+   "file": "291_F_PLAN_NFPA170_suction_pipe.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.0,
+    "w": 12.6,
+    "h": 2.0
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Suction pipe",
+    "es": "Cañería de aspiración"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_thrust_block",
+   "file": "291_F_PLAN_NFPA170_thrust_block.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -6.3,
+    "y": -2.3,
+    "w": 9.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Thrust block",
+    "es": "Bloque de anclaje"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_riser",
+   "file": "291_F_PLAN_NFPA170_riser.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 3.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Riser",
+    "es": "Montante"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_riser_wet",
+   "file": "291_F_PLAN_NFPA170_riser_wet.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 3.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wet riser",
+    "es": "Montante húmeda"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_riser_dry",
+   "file": "291_F_PLAN_NFPA170_riser_dry.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.5,
+    "w": 7.0,
+    "h": 5.4
+   },
+   "size": {
+    "w": 7.0,
+    "h": 5.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry riser",
+    "es": "Montante seca"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_riser_preaction",
+   "file": "291_F_PLAN_NFPA170_riser_preaction.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.9,
+    "y": -3.3,
+    "w": 3.8,
+    "h": 6.6
+   },
+   "size": {
+    "w": 3.8,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Preaction riser",
+    "es": "Montante de preacción"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_riser_dry_nitrogen",
+   "file": "291_F_PLAN_NFPA170_riser_dry_nitrogen.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.9,
+    "w": 7.184,
+    "h": 5.8
+   },
+   "size": {
+    "w": 7.184,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Nitrogen-filled dry riser",
+    "es": "Montante seca con nitrógeno"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_riser_preaction_nitrogen",
+   "file": "291_F_PLAN_NFPA170_riser_preaction_nitrogen.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.9,
+    "y": -3.9,
+    "w": 5.584,
+    "h": 7.2
+   },
+   "size": {
+    "w": 5.584,
+    "h": 7.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Nitrogen-filled preaction riser",
+    "es": "Montante de preacción con nitrógeno"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_pipe_elbow",
+   "file": "291_F_PLAN_NFPA170_pipe_elbow.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.3,
+    "w": 12.6,
+    "h": 2.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pipe elbow up or down",
+    "es": "Codo hacia arriba o abajo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pipe_tee",
+   "file": "291_F_PLAN_NFPA170_pipe_tee.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -6.3,
+    "y": -1.3,
+    "w": 12.6,
+    "h": 2.6
+   },
+   "size": {
+    "w": 12.6,
+    "h": 2.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pipe tee up or down",
+    "es": "Te hacia arriba o abajo"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_valve",
+   "file": "291_F_PLAN_NFPA170_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -1.8,
+    "w": 5.6,
+    "h": 3.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 3.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Valve (general, indicate size)",
+    "es": "Válvula (general, indicar diámetro)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_valve_in_pit",
+   "file": "291_F_PLAN_NFPA170_valve_in_pit.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -3.5,
+    "y": -3.5,
+    "w": 7.0,
+    "h": 6.951
+   },
+   "size": {
+    "w": 7.0,
+    "h": 6.951
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Valve in pit",
+    "es": "Válvula en cámara"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_post_indicator_valve",
+   "file": "291_F_PLAN_NFPA170_post_indicator_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -3.4,
+    "w": 5.6,
+    "h": 5.2
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Post-indicator valve",
+    "es": "Válvula con poste indicador"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_key_operated_valve",
+   "file": "291_F_PLAN_NFPA170_key_operated_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -3.1,
+    "w": 5.6,
+    "h": 4.9
+   },
+   "size": {
+    "w": 5.6,
+    "h": 4.9
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Key-operated valve",
+    "es": "Válvula de accionamiento con llave"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_osy_valve",
+   "file": "291_F_PLAN_NFPA170_osy_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -3.5,
+    "w": 5.6,
+    "h": 5.3
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "OS&Y valve (outside screw and yoke, rising stem)",
+    "es": "Válvula OS&Y (vástago ascendente)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_butterfly_valve",
+   "file": "291_F_PLAN_NFPA170_butterfly_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -3.5,
+    "w": 5.6,
+    "h": 5.3
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Indicating butterfly valve",
+    "es": "Válvula mariposa indicadora"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_nonindicating_valve",
+   "file": "291_F_PLAN_NFPA170_nonindicating_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.5,
+    "w": 5.6,
+    "h": 4.3
+   },
+   "size": {
+    "w": 5.6,
+    "h": 4.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Nonindicating valve (nonrising stem)",
+    "es": "Válvula no indicadora (vástago fijo)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_check_valve_supply",
+   "file": "291_F_PLAN_NFPA170_check_valve_supply.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.8,
+    "y": -1.8,
+    "w": 3.6,
+    "h": 4.8
+   },
+   "size": {
+    "w": 3.6,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Check valve (indicate size and flow direction)",
+    "es": "Válvula de retención (indicar diámetro y sentido)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_backflow_double_check",
+   "file": "291_F_PLAN_NFPA170_backflow_double_check.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -8.8,
+    "y": -2.5,
+    "w": 17.6,
+    "h": 5.5
+   },
+   "size": {
+    "w": 17.6,
+    "h": 5.5
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Backflow preventer, double check type",
+    "es": "Antirretorno de doble retención"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_backflow_rpz",
+   "file": "291_F_PLAN_NFPA170_backflow_rpz.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -10.8,
+    "y": -2.5,
+    "w": 21.6,
+    "h": 5.5
+   },
+   "size": {
+    "w": 21.6,
+    "h": 5.5
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Backflow preventer, reduced pressure zone (RPZ) type",
+    "es": "Antirretorno de zona de presión reducida (RPZ)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pressure_regulating_valve",
+   "file": "291_F_PLAN_NFPA170_pressure_regulating_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.7,
+    "w": 5.6,
+    "h": 4.5
+   },
+   "size": {
+    "w": 5.6,
+    "h": 4.5
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pressure-regulating valve",
+    "es": "Válvula reguladora de presión"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pressure_relief_valve",
+   "file": "291_F_PLAN_NFPA170_pressure_relief_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -3.1,
+    "w": 5.6,
+    "h": 6.2
+   },
+   "size": {
+    "w": 5.6,
+    "h": 6.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pressure relief valve",
+    "es": "Válvula de alivio"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_float_valve",
+   "file": "291_F_PLAN_NFPA170_float_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -3.5,
+    "w": 6.1,
+    "h": 5.3
+   },
+   "size": {
+    "w": 6.1,
+    "h": 5.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Float valve",
+    "es": "Válvula a flotante"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_meter",
+   "file": "291_F_PLAN_NFPA170_meter.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Meter (indicate type)",
+    "es": "Medidor (indicar tipo)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hydrant_private",
+   "file": "291_F_PLAN_NFPA170_hydrant_private.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.1,
+    "y": -3.3,
+    "w": 4.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 4.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Private hydrant, one hose outlet",
+    "es": "Hidrante privado, una salida"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hydrant_public",
+   "file": "291_F_PLAN_NFPA170_hydrant_public.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.3,
+    "y": -3.3,
+    "w": 3.8,
+    "h": 6.6
+   },
+   "size": {
+    "w": 3.8,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Public hydrant, two hose outlets",
+    "es": "Hidrante público, dos salidas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hydrant_public_pumper",
+   "file": "291_F_PLAN_NFPA170_hydrant_public_pumper.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.1,
+    "y": -3.3,
+    "w": 4.6,
+    "h": 6.6
+   },
+   "size": {
+    "w": 4.6,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Public hydrant, two hose outlets and pumper connection",
+    "es": "Hidrante público, dos salidas y boca de autobomba"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hydrant_wall",
+   "file": "291_F_PLAN_NFPA170_hydrant_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.7,
+    "y": -3.3,
+    "w": 2.0,
+    "h": 6.6
+   },
+   "size": {
+    "w": 2.0,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall hydrant, two hose outlets",
+    "es": "Hidrante de pared, dos salidas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hydrant_housed",
+   "file": "291_F_PLAN_NFPA170_hydrant_housed.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.9,
+    "y": -3.3,
+    "w": 5.8,
+    "h": 6.6
+   },
+   "size": {
+    "w": 5.8,
+    "h": 6.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Private housed hydrant, two hose outlets",
+    "es": "Hidrante privado en caseta, dos salidas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fdc_single",
+   "file": "291_F_PLAN_NFPA170_fdc_single.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.0,
+    "y": -4.0,
+    "w": 2.0,
+    "h": 4.3
+   },
+   "size": {
+    "w": 2.0,
+    "h": 4.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Single fire department connection",
+    "es": "Boca de impulsión simple"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fdc_siamese",
+   "file": "291_F_PLAN_NFPA170_fdc_siamese.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.4,
+    "y": -4.0,
+    "w": 4.8,
+    "h": 4.3
+   },
+   "size": {
+    "w": 4.8,
+    "h": 4.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Siamese fire department connection",
+    "es": "Boca de impulsión siamesa"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fdc_wall_2",
+   "file": "291_F_PLAN_NFPA170_fdc_wall_2.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.0,
+    "y": -4.0,
+    "w": 4.0,
+    "h": 4.3
+   },
+   "size": {
+    "w": 4.0,
+    "h": 4.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall flush 2 inlet fire department connection",
+    "es": "Boca de impulsión de pared, 2 entradas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fdc_wall_3",
+   "file": "291_F_PLAN_NFPA170_fdc_wall_3.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -3.0,
+    "y": -4.0,
+    "w": 6.0,
+    "h": 4.3
+   },
+   "size": {
+    "w": 6.0,
+    "h": 4.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall flush 3 inlet fire department connection",
+    "es": "Boca de impulsión de pared, 3 entradas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fdc_wall_4",
+   "file": "291_F_PLAN_NFPA170_fdc_wall_4.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -4.0,
+    "y": -4.0,
+    "w": 8.0,
+    "h": 4.3
+   },
+   "size": {
+    "w": 8.0,
+    "h": 4.3
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall flush 4 inlet fire department connection",
+    "es": "Boca de impulsión de pared, 4 entradas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fdc_freestanding_siamese",
+   "file": "291_F_PLAN_NFPA170_fdc_freestanding_siamese.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.0,
+    "y": -3.2,
+    "w": 4.0,
+    "h": 4.4
+   },
+   "size": {
+    "w": 4.0,
+    "h": 4.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Freestanding siamese fire department connection",
+    "es": "Boca de impulsión siamesa exenta"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fdc_freestanding_3",
+   "file": "291_F_PLAN_NFPA170_fdc_freestanding_3.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -3.0,
+    "y": -3.2,
+    "w": 6.0,
+    "h": 4.4
+   },
+   "size": {
+    "w": 6.0,
+    "h": 4.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Freestanding 3 inlet fire department connection",
+    "es": "Boca de impulsión exenta, 3 entradas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fdc_freestanding_4",
+   "file": "291_F_PLAN_NFPA170_fdc_freestanding_4.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.4,
+    "w": 5.6,
+    "h": 4.8
+   },
+   "size": {
+    "w": 5.6,
+    "h": 4.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Freestanding 4 inlet fire department connection",
+    "es": "Boca de impulsión exenta, 4 entradas"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_strainer",
+   "file": "291_F_PLAN_NFPA170_strainer.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -1.5,
+    "y": -2.9,
+    "w": 3.0,
+    "h": 5.8
+   },
+   "size": {
+    "w": 3.0,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Screen/strainer",
+    "es": "Filtro"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_riser_air_compressor",
+   "file": "291_F_PLAN_NFPA170_riser_air_compressor.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Riser air compressor",
+    "es": "Compresor de aire de montante"
+   },
+   "fixed_texts": [
+    "A"
+   ]
+  },
+  {
+   "id": "fire_tank_air_compressor",
+   "file": "291_F_PLAN_NFPA170_tank_air_compressor.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.925,
+    "w": 6.6,
+    "h": 3.725
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.725
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Tank air compressor",
+    "es": "Compresor de aire con tanque"
+   },
+   "fixed_texts": [
+    "A"
+   ]
+  },
+  {
+   "id": "fire_tank_nitrogen_generator",
+   "file": "291_F_PLAN_NFPA170_tank_nitrogen_generator.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "water supply and distribution",
+   "standard_table": "7.2",
+   "viewBox": {
+    "x": -3.3,
+    "y": -1.925,
+    "w": 6.6,
+    "h": 3.725
+   },
+   "size": {
+    "w": 6.6,
+    "h": 3.725
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Tank nitrogen generator",
+    "es": "Generador de nitrógeno con tanque"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_system_wet_automatic",
+   "file": "291_F_PLAN_NFPA170_system_wet_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wet charged system, automatically actuated",
+    "es": "Sistema húmedo, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_wet_manual",
+   "file": "291_F_PLAN_NFPA170_system_wet_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wet charged system, manually actuated",
+    "es": "Sistema húmedo, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_dry_air_automatic",
+   "file": "291_F_PLAN_NFPA170_system_dry_air_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry system, air filled, automatically actuated",
+    "es": "Sistema seco con aire, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_dry_air_manual",
+   "file": "291_F_PLAN_NFPA170_system_dry_air_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry system, air filled, manually actuated",
+    "es": "Sistema seco con aire, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_dry_nitrogen_automatic",
+   "file": "291_F_PLAN_NFPA170_system_dry_nitrogen_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry system, nitrogen filled, automatically actuated",
+    "es": "Sistema seco con nitrógeno, de actuación automática"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_system_dry_nitrogen_manual",
+   "file": "291_F_PLAN_NFPA170_system_dry_nitrogen_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry system, nitrogen filled, manually actuated",
+    "es": "Sistema seco con nitrógeno, de actuación manual"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_system_preaction_air_automatic",
+   "file": "291_F_PLAN_NFPA170_system_preaction_air_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Preaction dry system, air filled, automatically actuated",
+    "es": "Sistema de preacción con aire, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_preaction_air_manual",
+   "file": "291_F_PLAN_NFPA170_system_preaction_air_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Preaction dry system, air filled, manually actuated",
+    "es": "Sistema de preacción con aire, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_preaction_nitrogen_automatic",
+   "file": "291_F_PLAN_NFPA170_system_preaction_nitrogen_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Preaction dry system, nitrogen filled, automatically actuated",
+    "es": "Sistema de preacción con nitrógeno, de actuación automática"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_system_preaction_nitrogen_manual",
+   "file": "291_F_PLAN_NFPA170_system_preaction_nitrogen_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Preaction dry system, nitrogen filled, manually actuated",
+    "es": "Sistema de preacción con nitrógeno, de actuación manual"
+   },
+   "fixed_texts": [
+    "N"
+   ]
+  },
+  {
+   "id": "fire_system_foam_automatic",
+   "file": "291_F_PLAN_NFPA170_system_foam_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Foam system, automatically actuated",
+    "es": "Sistema de espuma, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_foam_manual",
+   "file": "291_F_PLAN_NFPA170_system_foam_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Foam system, manually actuated",
+    "es": "Sistema de espuma, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_water_mist_automatic",
+   "file": "291_F_PLAN_NFPA170_system_water_mist_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water mist extinguishing system, automatically actuated",
+    "es": "Sistema de agua nebulizada, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_water_mist_manual",
+   "file": "291_F_PLAN_NFPA170_system_water_mist_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water mist extinguishing system, manually actuated",
+    "es": "Sistema de agua nebulizada, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_hybrid_water_automatic",
+   "file": "291_F_PLAN_NFPA170_system_hybrid_water_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.9,
+    "w": 5.8,
+    "h": 5.8
+   },
+   "size": {
+    "w": 5.8,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hybrid (water and inert gas) fire-extinguishing system, automatically actuated",
+    "es": "Sistema híbrido (agua y gas inerte), de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_hybrid_water_manual",
+   "file": "291_F_PLAN_NFPA170_system_hybrid_water_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.9,
+    "w": 5.8,
+    "h": 5.8
+   },
+   "size": {
+    "w": 5.8,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hybrid (water and inert gas) fire-extinguishing system, manually actuated",
+    "es": "Sistema híbrido (agua y gas inerte), de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_dry_chemical_bc_automatic",
+   "file": "291_F_PLAN_NFPA170_system_dry_chemical_bc_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry chemical system for liquid, gas and electrical fires, automatically actuated",
+    "es": "Sistema de polvo para fuegos de líquidos, gases y eléctricos, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_dry_chemical_bc_manual",
+   "file": "291_F_PLAN_NFPA170_system_dry_chemical_bc_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry chemical system for liquid, gas and electrical fires, manually actuated",
+    "es": "Sistema de polvo para fuegos de líquidos, gases y eléctricos, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_dry_chemical_abc_automatic",
+   "file": "291_F_PLAN_NFPA170_system_dry_chemical_abc_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry chemical system for fires of all types except metals, automatically actuated",
+    "es": "Sistema de polvo para todo tipo de fuego salvo metales, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_dry_chemical_abc_manual",
+   "file": "291_F_PLAN_NFPA170_system_dry_chemical_abc_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Dry chemical system for fires of all types except metals, manually actuated",
+    "es": "Sistema de polvo para todo tipo de fuego salvo metales, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_co2_automatic",
+   "file": "291_F_PLAN_NFPA170_system_co2_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Carbon dioxide system, automatically actuated",
+    "es": "Sistema de dióxido de carbono, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_co2_manual",
+   "file": "291_F_PLAN_NFPA170_system_co2_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Carbon dioxide system, manually actuated",
+    "es": "Sistema de dióxido de carbono, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_clean_agent_automatic",
+   "file": "291_F_PLAN_NFPA170_system_clean_agent_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Halon or clean agent extinguishing system, automatically actuated",
+    "es": "Sistema de halón o agente limpio, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_clean_agent_manual",
+   "file": "291_F_PLAN_NFPA170_system_clean_agent_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.1,
+    "y": -2.1,
+    "w": 4.2,
+    "h": 4.2
+   },
+   "size": {
+    "w": 4.2,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Halon or clean agent extinguishing system, manually actuated",
+    "es": "Sistema de halón o agente limpio, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_hybrid_gas_automatic",
+   "file": "291_F_PLAN_NFPA170_system_hybrid_gas_automatic.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.9,
+    "w": 5.8,
+    "h": 5.8
+   },
+   "size": {
+    "w": 5.8,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hybrid (water and inert gas) fire-extinguishing system, gaseous medium, automatically actuated",
+    "es": "Sistema híbrido (agua y gas inerte), medio gaseoso, de actuación automática"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_system_hybrid_gas_manual",
+   "file": "291_F_PLAN_NFPA170_system_hybrid_gas_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.9,
+    "w": 5.8,
+    "h": 5.8
+   },
+   "size": {
+    "w": 5.8,
+    "h": 5.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hybrid (water and inert gas) fire-extinguishing system, gaseous medium, manually actuated",
+    "es": "Sistema híbrido (agua y gas inerte), medio gaseoso, de actuación manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_space_fully_sprinklered",
+   "file": "291_F_PLAN_NFPA170_space_fully_sprinklered.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.2,
+    "y": -2.2,
+    "w": 4.4,
+    "h": 4.4
+   },
+   "size": {
+    "w": 4.4,
+    "h": 4.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fully sprinklered space",
+    "es": "Local totalmente protegido con rociadores"
+   },
+   "fixed_texts": [
+    "AS"
+   ]
+  },
+  {
+   "id": "fire_space_partially_sprinklered",
+   "file": "291_F_PLAN_NFPA170_space_partially_sprinklered.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.3,
+    "w": 4.6,
+    "h": 4.6
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Partially sprinklered space",
+    "es": "Local parcialmente protegido con rociadores"
+   },
+   "fixed_texts": [
+    "AS"
+   ]
+  },
+  {
+   "id": "fire_space_nonsprinklered",
+   "file": "291_F_PLAN_NFPA170_space_nonsprinklered.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -3.9,
+    "y": -2.3,
+    "w": 7.8,
+    "h": 4.6
+   },
+   "size": {
+    "w": 7.8,
+    "h": 4.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Nonsprinklered space",
+    "es": "Local sin rociadores"
+   },
+   "fixed_texts": [
+    "NS"
+   ]
+  },
+  {
+   "id": "fire_water_spray_system",
+   "file": "291_F_PLAN_NFPA170_water_spray_system.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "extinguishing systems",
+   "standard_table": "7.6.1",
+   "viewBox": {
+    "x": -2.2,
+    "y": -2.2,
+    "w": 4.4,
+    "h": 4.4
+   },
+   "size": {
+    "w": 4.4,
+    "h": 4.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Water spray system",
+    "es": "Sistema de agua pulverizada"
+   },
+   "fixed_texts": [
+    "WS"
+   ]
+  },
+  {
+   "id": "fire_pump_vertical_inline",
+   "file": "291_F_PLAN_NFPA170_pump_vertical_inline.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.1,
+    "w": 5.8,
+    "h": 4.2
+   },
+   "size": {
+    "w": 5.8,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Vertical in-line pump (VIP)",
+    "es": "Bomba vertical en línea"
+   },
+   "fixed_texts": [
+    "V"
+   ]
+  },
+  {
+   "id": "fire_pump_split_case_electric",
+   "file": "291_F_PLAN_NFPA170_pump_split_case_electric.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -5.9,
+    "y": -1.6,
+    "w": 12.72,
+    "h": 3.4
+   },
+   "size": {
+    "w": 12.72,
+    "h": 3.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Horizontal split case pump, electric",
+    "es": "Bomba de carcasa partida horizontal, eléctrica"
+   },
+   "fixed_texts": [
+    "E-HSC"
+   ]
+  },
+  {
+   "id": "fire_pump_split_case_diesel",
+   "file": "291_F_PLAN_NFPA170_pump_split_case_diesel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -5.9,
+    "y": -2.2,
+    "w": 12.72,
+    "h": 4.0
+   },
+   "size": {
+    "w": 12.72,
+    "h": 4.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Horizontal split case pump, diesel",
+    "es": "Bomba de carcasa partida horizontal, diésel"
+   },
+   "fixed_texts": [
+    "D-HSC"
+   ]
+  },
+  {
+   "id": "fire_pump_vertical_turbine",
+   "file": "291_F_PLAN_NFPA170_pump_vertical_turbine.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.1,
+    "w": 5.0,
+    "h": 4.9
+   },
+   "size": {
+    "w": 5.0,
+    "h": 4.9
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Vertical turbine pump",
+    "es": "Bomba de turbina vertical"
+   },
+   "fixed_texts": [
+    "T"
+   ]
+  },
+  {
+   "id": "fire_pump_steam_turbine",
+   "file": "291_F_PLAN_NFPA170_pump_steam_turbine.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -5.9,
+    "y": -2.6,
+    "w": 12.72,
+    "h": 4.4
+   },
+   "size": {
+    "w": 12.72,
+    "h": 4.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Steam turbine drive pump",
+    "es": "Bomba accionada por turbina de vapor"
+   },
+   "fixed_texts": [
+    "S-HSC"
+   ]
+  },
+  {
+   "id": "fire_pump_jockey",
+   "file": "291_F_PLAN_NFPA170_pump_jockey.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -2.9,
+    "y": -2.1,
+    "w": 5.8,
+    "h": 4.2
+   },
+   "size": {
+    "w": 5.8,
+    "h": 4.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Jockey pump",
+    "es": "Bomba jockey"
+   },
+   "fixed_texts": [
+    "J"
+   ]
+  },
+  {
+   "id": "fire_reducer_eccentric",
+   "file": "291_F_PLAN_NFPA170_reducer_eccentric.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.3,
+    "w": 4.6,
+    "h": 4.6
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Eccentric reducer",
+    "es": "Reducción excéntrica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_reducer_concentric",
+   "file": "291_F_PLAN_NFPA170_reducer_concentric.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -2.3,
+    "y": -2.3,
+    "w": 4.6,
+    "h": 4.6
+   },
+   "size": {
+    "w": 4.6,
+    "h": 4.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Concentric reducer",
+    "es": "Reducción concéntrica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_test_header_wall",
+   "file": "291_F_PLAN_NFPA170_test_header_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -5.3,
+    "y": -3.3,
+    "w": 10.6,
+    "h": 6.7
+   },
+   "size": {
+    "w": 10.6,
+    "h": 6.7
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Wall-mounted test header",
+    "es": "Cabezal de prueba de pared"
+   },
+   "fixed_texts": [
+    "FPTH"
+   ]
+  },
+  {
+   "id": "fire_test_header_freestanding",
+   "file": "291_F_PLAN_NFPA170_test_header_freestanding.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -5.3,
+    "y": -3.3,
+    "w": 10.6,
+    "h": 7.2
+   },
+   "size": {
+    "w": 10.6,
+    "h": 7.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Freestanding test header",
+    "es": "Cabezal de prueba exento"
+   },
+   "fixed_texts": [
+    "FPTH"
+   ]
+  },
+  {
+   "id": "fire_suction_control_valve",
+   "file": "291_F_PLAN_NFPA170_suction_control_valve.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -4.7,
+    "y": -4.1,
+    "w": 9.4,
+    "h": 6.4
+   },
+   "size": {
+    "w": 9.4,
+    "h": 6.4
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Suction control valve",
+    "es": "Válvula de control de aspiración"
+   },
+   "fixed_texts": [
+    "SCV"
+   ]
+  },
+  {
+   "id": "fire_fire_meter",
+   "file": "291_F_PLAN_NFPA170_fire_meter.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -2.9,
+    "y": -4.3,
+    "w": 5.8,
+    "h": 7.2
+   },
+   "size": {
+    "w": 5.8,
+    "h": 7.2
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire meter (indicate size)",
+    "es": "Medidor de caudal de incendio (indicar diámetro)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_pump_bypass",
+   "file": "291_F_PLAN_NFPA170_pump_bypass.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -8.8,
+    "y": -3.5,
+    "w": 17.6,
+    "h": 6.5
+   },
+   "size": {
+    "w": 17.6,
+    "h": 6.5
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Bypass of two butterfly valves and one check valve",
+    "es": "By-pass de dos válvulas mariposa y una de retención"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fire_pump_control_panel",
+   "file": "291_F_PLAN_NFPA170_fire_pump_control_panel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fire pump control panel",
+    "es": "Tablero de control de la bomba de incendio"
+   },
+   "fixed_texts": [
+    "FPCP"
+   ]
+  },
+  {
+   "id": "fire_jockey_pump_control_panel",
+   "file": "291_F_PLAN_NFPA170_jockey_pump_control_panel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -4.5,
+    "y": -2.8,
+    "w": 9.0,
+    "h": 5.6
+   },
+   "size": {
+    "w": 9.0,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Jockey pump control panel",
+    "es": "Tablero de control de la bomba jockey"
+   },
+   "fixed_texts": [
+    "JPCP"
+   ]
+  },
+  {
+   "id": "fire_transfer_switch_panel",
+   "file": "291_F_PLAN_NFPA170_transfer_switch_panel.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "fire pumps and pump room",
+   "standard_table": "7.6.1.5",
+   "viewBox": {
+    "x": -3.65,
+    "y": -2.8,
+    "w": 7.3,
+    "h": 5.6
+   },
+   "size": {
+    "w": 7.3,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Transfer switch panel",
+    "es": "Tablero de transferencia"
+   },
+   "fixed_texts": [
+    "TSP"
+   ]
+  },
+  {
+   "id": "fire_damper_barometric",
+   "file": "291_F_PLAN_NFPA170_damper_barometric.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -2.1,
+    "y": -1.9,
+    "w": 4.2,
+    "h": 3.8
+   },
+   "size": {
+    "w": 4.2,
+    "h": 3.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Damper, barometric",
+    "es": "Compuerta barométrica"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_damper_fire",
+   "file": "291_F_PLAN_NFPA170_damper_fire.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -3.3,
+    "y": -2.3,
+    "w": 6.6,
+    "h": 6.0
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Damper, fire",
+    "es": "Compuerta cortafuego"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_damper_fire_smoke",
+   "file": "291_F_PLAN_NFPA170_damper_fire_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -3.3,
+    "y": -2.3,
+    "w": 6.6,
+    "h": 8.339
+   },
+   "size": {
+    "w": 6.6,
+    "h": 8.339
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Damper, fire/smoke",
+    "es": "Compuerta cortafuego y cortahumo"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_damper_fire_smoke_motorized",
+   "file": "291_F_PLAN_NFPA170_damper_fire_smoke_motorized.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -3.3,
+    "y": -2.3,
+    "w": 6.6,
+    "h": 9.15
+   },
+   "size": {
+    "w": 6.6,
+    "h": 9.15
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Damper, motorized fire/smoke",
+    "es": "Compuerta cortafuego y cortahumo motorizada"
+   },
+   "fixed_texts": [
+    "S",
+    "M"
+   ]
+  },
+  {
+   "id": "fire_damper_smoke",
+   "file": "291_F_PLAN_NFPA170_damper_smoke.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -3.3,
+    "y": -2.3,
+    "w": 6.6,
+    "h": 6.739
+   },
+   "size": {
+    "w": 6.6,
+    "h": 6.739
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Damper, smoke",
+    "es": "Compuerta cortahumo"
+   },
+   "fixed_texts": [
+    "S"
+   ]
+  },
+  {
+   "id": "fire_fan_duct",
+   "file": "291_F_PLAN_NFPA170_fan_duct.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -2.489,
+    "y": -2.5,
+    "w": 5.989,
+    "h": 4.989
+   },
+   "size": {
+    "w": 5.989,
+    "h": 4.989
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fan, duct (arrow shows flow)",
+    "es": "Ventilador de conducto (la flecha indica el flujo)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fan_general",
+   "file": "291_F_PLAN_NFPA170_fan_general.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -1.4,
+    "y": -2.5,
+    "w": 2.8,
+    "h": 3.8
+   },
+   "size": {
+    "w": 2.8,
+    "h": 3.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fan, general (arrow shows flow)",
+    "es": "Ventilador general (la flecha indica el flujo)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fan_roof",
+   "file": "291_F_PLAN_NFPA170_fan_roof.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -2.5,
+    "y": -1.7,
+    "w": 5.0,
+    "h": 2.8
+   },
+   "size": {
+    "w": 5.0,
+    "h": 2.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fan, roof (arrow shows flow)",
+    "es": "Ventilador de techo (la flecha indica el flujo)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_fan_wall",
+   "file": "291_F_PLAN_NFPA170_fan_wall.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -2.5,
+    "y": -1.4,
+    "w": 3.8,
+    "h": 2.8
+   },
+   "size": {
+    "w": 3.8,
+    "h": 2.8
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Fan, wall (arrow shows flow)",
+    "es": "Ventilador de pared (la flecha indica el flujo)"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_hand_off_auto",
+   "file": "291_F_PLAN_NFPA170_hand_off_auto.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 9.888,
+    "h": 7.65
+   },
+   "size": {
+    "w": 9.888,
+    "h": 7.65
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Hand (manual)/off-automatic",
+    "es": "Manual, apagado y automático"
+   },
+   "fixed_texts": [
+    "HOA"
+   ]
+  },
+  {
+   "id": "fire_pressurized_stairwell",
+   "file": "291_F_PLAN_NFPA170_pressurized_stairwell.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 5.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 5.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Pressurized stairwell",
+    "es": "Escalera presurizada"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_purge_manual",
+   "file": "291_F_PLAN_NFPA170_purge_manual.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -2.8,
+    "y": -2.8,
+    "w": 6.6,
+    "h": 5.6
+   },
+   "size": {
+    "w": 6.6,
+    "h": 5.6
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Purge controls, manual control",
+    "es": "Control de purga, manual"
+   },
+   "fixed_texts": []
+  },
+  {
+   "id": "fire_ventilation_opening",
+   "file": "291_F_PLAN_NFPA170_ventilation_opening.svg",
+   "origin": "NFPA 170 (2024), redrawn from the picture of the table",
+   "group": "smoke control",
+   "standard_table": "8.6",
+   "viewBox": {
+    "x": -4.3,
+    "y": -1.9,
+    "w": 8.6,
+    "h": 3.0
+   },
+   "size": {
+    "w": 8.6,
+    "h": 3.0
+   },
+   "ports": [],
+   "label_slots": [],
+   "title": {
+    "en": "Ventilation opening (orient for intake or exhaust)",
+    "es": "Abertura de ventilación (orientar según admisión o extracción)"
    },
    "fixed_texts": []
   }

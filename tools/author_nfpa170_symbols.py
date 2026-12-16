@@ -1,10 +1,12 @@
 """Authors the DXF blocks of the NFPA 170 symbols that the library does not have yet: fire alarm (tables 8.2 to 8.5),
-sprinklers, piping and valves, extinguishers and firefighting equipment (7.6.2 to 7.8).
+sprinklers, piping and valves, extinguishers and firefighting equipment (7.6.2 to 7.8), water supply (7.2),
+extinguishing systems and fire pumps (7.6.1.x) and smoke control (8.6).
 
 The standard prints its symbols as pictures; each one is redrawn here from basic shapes (rectangle, hexagon, circle,
 triangle) and its letters. The tool only creates a DXF that is missing and adds its catalogue record: once written, the
 DXF is the master (ADR 0008) and whoever changes a symbol edits the DXF and runs ``python harness.py symbols sync``,
 which writes the SVG. Run:  python tools/author_nfpa170_symbols.py   then   python harness.py symbols sync
+``--refresh`` writes every block and record again from this file: only while nobody has edited those DXF files by hand.
 """
 import json
 import math
@@ -711,12 +713,314 @@ def equipment():
              "Monitor nozzle, charged (specify orifice size)", "Monitor, cargado (indicar orificio)")]
 
 
+# ---------------------------------------------------------------- water supply (7.2)
+def valve_body(cx=0.0):
+    return [poly([(cx - 2.5, 1.5), (cx + 2.5, -1.5), (cx + 2.5, 1.5), (cx - 2.5, -1.5)])]
+
+
+def stem_valve(top):
+    out = valve_body() + [line(0, 0, 0, 2.2)]
+    if top == "post":
+        out.append(disc(0, 2.6, 0.5))
+    elif top == "key":
+        out.append(fill([(-0.9, 2.2), (0.9, 2.2), (0.9, 2.8), (-0.9, 2.8)]))
+    elif top == "osy":
+        out += [line(0, 2.2, 0, 3.2), line(-0.6, 2.6, 0.6, 2.6)]
+    elif top == "butterfly":
+        out.append(fill([(0, 2.2), (1.2, 2.2), (1.2, 3.2), (0, 3.2)]))
+    elif top == "nonindicating":
+        out.append(line(-0.8, 2.2, 0.8, 2.2))
+    return out
+
+
+def riser(kind):
+    """Risers: a circle with a cross; wet ones have two opposite quarters filled; dry ones sit in a solid triangle and
+    preaction ones in a solid diamond; N marks a nitrogen filling."""
+    cross = rays(0, 0, 0, 1.5)
+    if kind == "riser":
+        return [circle(0, 0, 1.5)] + cross
+    if kind == "wet":
+        quarter = lambda a: fill([(0, 0)] + [(1.5 * math.cos(math.radians(a + k * 6)), 1.5 * math.sin(math.radians(a + k * 6))) for k in range(16)])
+        return [circle(0, 0, 1.5), quarter(45), quarter(225)] + cross
+    out = []
+    if kind in ("dry", "dry_n"):
+        out.append(fill([(-3.2, -1.6), (3.2, -1.6), (0, 3.2)]))
+    else:
+        out.append(fill([(0, 3.0), (1.6, 0), (0, -3.0), (-1.6, 0)]))
+    out += [fill(ring(0, 0, 1.4), WHITE), circle(0, 0, 1.4)] + rays(0, 0, 0, 1.4)
+    if kind.endswith("_n"):
+        out.append(text(1.8, 1.4, "N", 2.2, "start"))
+    return out
+
+
+def hydrant(kind):
+    out = [line(2.2, -3, 2.2, 3, dashed="long")]
+    if kind == "private":
+        return out + [circle(0, 0, 1.0), line(1.0, 0, 2.2, 0), line(-1.0, 0, -1.8, 0)]
+    out += [disc(0, 0, 1.0), line(1.0, 0, 2.2, 0), line(0, 1.0, 0, 1.8), line(0, -1.0, 0, -1.8)]
+    if kind == "pumper":
+        out.append(fill([(-0.6, 0), (-1.8, 1.0), (-1.8, -1.0)]))
+    return out
+
+
+def fdc(inlets, freestanding=False):
+    """Fire department connections: one small circle per inlet on a header; freestanding ones have a body circle."""
+    r = 0.7
+    if not freestanding:
+        if inlets == 1:
+            return [circle(0, 3.0, r), line(0, 2.3, 0, 0)]
+        xs = [(-(inlets - 1) / 2 + k) * 2.0 for k in range(inlets)]
+        out = [circle(x, 3.0, r) for x in xs] + [line(x, 2.3, x, 1.5) for x in xs] + [line(xs[0], 1.5, xs[-1], 1.5), line(0, 1.5, 0, 0)]
+        return out
+    if inlets == 4:
+        return [circle(0, 0, 0.9)] + [circle(sx * 1.8, sy * 1.4, r) for sx in (-1, 1) for sy in (-1, 1)] + [
+            line(-1.8, -0.7, -1.8, 0.7), line(1.8, -0.7, 1.8, 0.7), line(-1.8, 0, -0.9, 0), line(0.9, 0, 1.8, 0)]
+    xs = [(-(inlets - 1) / 2 + k) * 2.0 for k in range(inlets)]
+    out = [circle(0, 0, 0.9)] + [circle(x, 2.2, r) for x in xs]
+    if inlets == 2:
+        return out + [line(xs[0] + 0.4, 1.6, -0.5, 0.7), line(xs[1] - 0.4, 1.6, 0.5, 0.7)]
+    return out + [line(x, 1.5, x, 1.0) for x in xs] + [line(xs[0], 1.0, xs[-1], 1.0), line(0, 1.0, 0, 0.9)]
+
+
+def marked_main(mark):
+    return [line(-7, 0, -5.4, 0), centred(-4.4, 0, mark, 2.2), line(-3.4, 0, -1.6, 0), centred(-0.6, 0, mark, 2.2),
+            line(0.4, 0, 2.2, 0), centred(3.2, 0, mark, 2.2)]
+
+
+def pill(code):
+    w = box_width(code) + 1.0
+    half = 1.2
+    return [arc(-w / 2 + half, 0, half, 90, 270), arc(w / 2 - half, 0, half, 270, 90), line(-w / 2 + half, half, w / 2 - half, half),
+            line(-w / 2 + half, -half, w / 2 - half, -half), centred(0, 0, code)]
+
+
+def water_supply():
+    checks = lambda x: [poly([(x - 1.5, -1.5), (x - 1.5, 1.5), (x + 1.5, -1.5), (x + 1.5, 1.5)], closed=False),
+                        line(x - 1.0, -2.3, x + 0.6, -2.3), arrow_head(x + 1.2, -2.3, 0)]
+    osy = lambda x: [poly([(x - 2.0, 1.2), (x + 2.0, -1.2), (x + 2.0, 1.2), (x - 2.0, -1.2)]), line(x, 0, x, 2.2), line(x - 0.5, 1.8, x + 0.5, 1.8)]
+    return [("public_water_main", marked_main("W"), "City or county public water main (indicate size and material)", "Red pública de agua (indicar diámetro y material)"),
+            ("private_fire_main", marked_main("F"), "Private fire line water main", "Red privada de agua contra incendio"),
+            ("main_under_building", [line(-6, 0.6, 6, 0.6, dashed="long"), line(-6, -0.6, 6, -0.6, dashed="long")],
+             "Water main under building", "Cañería de agua bajo el edificio"),
+            ("suction_pipe", [fill([(-6, -0.7), (6, -0.7), (6, 0.7), (-6, 0.7)])] + [fill([(x, -0.3), (x + 1.0, -0.3), (x + 1.0, 0.3), (x, 0.3)], WHITE) for x in (-4, -1, 2)],
+             "Suction pipe", "Cañería de aspiración"),
+            ("thrust_block", [line(-6, 0, 0, 0, dashed=True), line(0, 0, 3, -3, dashed=True), fill([(0, 0), (1.4, 2.0), (2.2, 0.6)])],
+             "Thrust block", "Bloque de anclaje"),
+            ("riser", riser("riser"), "Riser", "Montante"), ("riser_wet", riser("wet"), "Wet riser", "Montante húmeda"),
+            ("riser_dry", riser("dry"), "Dry riser", "Montante seca"), ("riser_preaction", riser("preaction"), "Preaction riser", "Montante de preacción"),
+            ("riser_dry_nitrogen", riser("dry_n"), "Nitrogen-filled dry riser", "Montante seca con nitrógeno"),
+            ("riser_preaction_nitrogen", riser("preaction_n"), "Nitrogen-filled preaction riser", "Montante de preacción con nitrógeno"),
+            ("pipe_elbow", [line(-6, 0, -1.0, 0), arc(0, 0, 1.0, 90, 270), line(0, 0, 6, 0)], "Pipe elbow up or down", "Codo hacia arriba o abajo"),
+            ("pipe_tee", [line(-6, 0, -1.0, 0), circle(0, 0, 1.0), line(-1.0, 0, 6, 0)], "Pipe tee up or down", "Te hacia arriba o abajo"),
+            ("valve", valve_body(), "Valve (general, indicate size)", "Válvula (general, indicar diámetro)"),
+            ("valve_in_pit", valve_body() + [arc(0, 0, 3.2, a, a + 20) for a in range(0, 360, 40)], "Valve in pit", "Válvula en cámara"),
+            ("post_indicator_valve", stem_valve("post"), "Post-indicator valve", "Válvula con poste indicador"),
+            ("key_operated_valve", stem_valve("key"), "Key-operated valve", "Válvula de accionamiento con llave"),
+            ("osy_valve", stem_valve("osy"), "OS&Y valve (outside screw and yoke, rising stem)", "Válvula OS&Y (vástago ascendente)"),
+            ("butterfly_valve", stem_valve("butterfly"), "Indicating butterfly valve", "Válvula mariposa indicadora"),
+            ("nonindicating_valve", stem_valve("nonindicating"), "Nonindicating valve (nonrising stem)", "Válvula no indicadora (vástago fijo)"),
+            ("check_valve_supply", checks(0), "Check valve (indicate size and flow direction)", "Válvula de retención (indicar diámetro y sentido)"),
+            ("backflow_double_check", osy(-6.5) + checks(-2.2) + checks(2.2) + osy(6.5), "Backflow preventer, double check type",
+             "Antirretorno de doble retención"),
+            ("backflow_rpz", osy(-8.5) + checks(-4.2) + [circle(0, 0, 1.4), line(0, -1.4, 0, -2.4), line(0, -2.4, 0.8, -2.4)] + checks(4.2) + osy(8.5),
+             "Backflow preventer, reduced pressure zone (RPZ) type", "Antirretorno de zona de presión reducida (RPZ)"),
+            ("pressure_regulating_valve", valve_body() + [line(0, 0, 0, 2.4), arrow_head(0, 0.2, 270), arc(0, 2.4, 1.0, 180, 360),
+                                                          fill([(-1.0, 2.4)] + [(math.cos(math.radians(a)), 2.4 + math.sin(math.radians(a))) for a in range(190, 360, 10)] + [(1.0, 2.4)])],
+             "Pressure-regulating valve", "Válvula reguladora de presión"),
+            ("pressure_relief_valve", valve_body() + [line(0, 0, 0, 2.8), arrow_head(0, 0.2, 270), line(0, 0, 0, -2.8), line(0, -2.8, 1.2, -2.8)],
+             "Pressure relief valve", "Válvula de alivio"),
+            ("float_valve", valve_body() + [line(0, 0, 0, 2.6), line(0, 2.6, -1.8, 2.6), circle(-2.4, 2.6, 0.6)], "Float valve", "Válvula a flotante"),
+            ("meter", [circle(0, 0, 1.8), line(0.9, -0.9, -0.6, 0.6), arrow_head(-0.9, 0.9, 135)], "Meter (indicate type)", "Medidor (indicar tipo)"),
+            ("hydrant_private", hydrant("private"), "Private hydrant, one hose outlet", "Hidrante privado, una salida"),
+            ("hydrant_public", hydrant("public"), "Public hydrant, two hose outlets", "Hidrante público, dos salidas"),
+            ("hydrant_public_pumper", hydrant("pumper"), "Public hydrant, two hose outlets and pumper connection", "Hidrante público, dos salidas y boca de autobomba"),
+            ("hydrant_wall", [line(0, -3, 0, 3, dashed="long"), line(0, -1.0, 0, 1.0), arc(-1.2, 0, 1.0, 300, 60), line(-0.2, 0.6, -1.4, 1.4), line(-0.2, -0.6, -1.4, -1.4)],
+             "Wall hydrant, two hose outlets", "Hidrante de pared, dos salidas"),
+            ("hydrant_housed", [line(2.6, -3, 2.6, 3, dashed="long"), poly([(-2.6, 0), (-1.6, 1.0), (1.6, 1.0), (1.6, -1.0), (-1.6, -1.0)]),
+                                circle(0.4, 0, 0.5), line(0.9, 0, 2.6, 0), line(0.4, 0.5, 0.4, 1.0)],
+             "Private housed hydrant, two hose outlets", "Hidrante privado en caseta, dos salidas"),
+            ("fdc_single", fdc(1), "Single fire department connection", "Boca de impulsión simple"),
+            ("fdc_siamese", [circle(-1.4, 3.0, 0.7), circle(1.4, 3.0, 0.7), line(-0.9, 2.5, 0, 1.4), line(0.9, 2.5, 0, 1.4), line(0, 1.4, 0, 0)],
+             "Siamese fire department connection", "Boca de impulsión siamesa"),
+            ("fdc_wall_2", fdc(2), "Wall flush 2 inlet fire department connection", "Boca de impulsión de pared, 2 entradas"),
+            ("fdc_wall_3", fdc(3), "Wall flush 3 inlet fire department connection", "Boca de impulsión de pared, 3 entradas"),
+            ("fdc_wall_4", fdc(4), "Wall flush 4 inlet fire department connection", "Boca de impulsión de pared, 4 entradas"),
+            ("fdc_freestanding_siamese", fdc(2, True), "Freestanding siamese fire department connection", "Boca de impulsión siamesa exenta"),
+            ("fdc_freestanding_3", fdc(3, True), "Freestanding 3 inlet fire department connection", "Boca de impulsión exenta, 3 entradas"),
+            ("fdc_freestanding_4", fdc(4, True), "Freestanding 4 inlet fire department connection", "Boca de impulsión exenta, 4 entradas"),
+            ("strainer", [poly([(-1.2, -2.6), (1.2, -2.6), (1.2, 2.6), (-1.2, 2.6)])] + [line(-1.2, y, 1.2, y + 1.6) for y in (-2.6, -1.6, -0.6, 0.4)]
+             + [line(-1.2, 1.4, 0.0, 2.6)], "Screen/strainer", "Filtro"),
+            ("riser_air_compressor", box("A", width=BOX_H), "Riser air compressor", "Compresor de aire de montante"),
+            ("tank_air_compressor", pill("A"), "Tank air compressor", "Compresor de aire con tanque"),
+            ("tank_nitrogen_generator", pill("N"), "Tank nitrogen generator", "Generador de nitrógeno con tanque")]
+
+
+# ---------------------------------------------------------------- extinguishing systems and fire pumps (7.6.1.x)
+def system(inner, manual, big=False):
+    """A system symbol: a circle when automatically actuated, a square when manually actuated, around its sign."""
+    size = 2.6 if big else 1.8
+    frame = [poly([(-size, -size), (size, -size), (size, size), (-size, size)])] if manual else [circle(0, 0, size)]
+    return frame + inner
+
+
+def pillow(half, bow, n=8):
+    """A square whose four sides bow inwards: the outline of a partially sprinklered space."""
+    corners = [(-half, -half), (half, -half), (half, half), (-half, half)]
+    points = []
+    for (x0, y0), (x1, y1) in zip(corners, corners[1:] + corners[:1]):
+        mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+        for k in range(n):
+            t = k / n
+            depth = bow * 4 * t * (1 - t)
+            points.append((x0 + (x1 - x0) * t - mx / half * depth, y0 + (y1 - y0) * t - my / half * depth))
+    return points
+
+
+def extinguishing_systems():
+    dot = [disc(0, 0, 1.2)]
+    ring_ = [circle(0, 0, 1.2)]
+    n = [circle(0, 0, 1.2), centred(0, 0, "N", 1.8)]
+    thick = [disc(0, 0, 1.5), fill(ring(0, 0, 1.15), WHITE)]
+    thick_n = thick + [centred(0, 0, "N", 1.8)]
+    foam = [circle(0, 0, 1.2)] + rays(0, 0, 0, 1.2)
+    mist = [fill([(0, 1.4), (0.6, 0), (0, -1.4), (-0.6, 0)])]
+    hybrid = [poly([(0, 1.4), (1.4, 0), (0, -1.4), (-1.4, 0)])]
+    sq_open, sq_solid = [poly([(-0.9, -0.9), (0.9, -0.9), (0.9, 0.9), (-0.9, 0.9)])], [fill([(-0.9, -0.9), (0.9, -0.9), (0.9, 0.9), (-0.9, 0.9)])]
+    tri = [(-1.0, -0.8), (1.0, -0.8), (0, 1.1)]
+    rows = []
+    kinds = [("wet", dot, "Wet charged system", "Sistema húmedo"), ("dry_air", ring_, "Dry system, air filled", "Sistema seco con aire"),
+             ("dry_nitrogen", n, "Dry system, nitrogen filled", "Sistema seco con nitrógeno"),
+             ("preaction_air", thick, "Preaction dry system, air filled", "Sistema de preacción con aire"),
+             ("preaction_nitrogen", thick_n, "Preaction dry system, nitrogen filled", "Sistema de preacción con nitrógeno"),
+             ("foam", foam, "Foam system", "Sistema de espuma"), ("water_mist", mist, "Water mist extinguishing system", "Sistema de agua nebulizada"),
+             ("hybrid_water", hybrid, "Hybrid (water and inert gas) fire-extinguishing system", "Sistema híbrido (agua y gas inerte)"),
+             ("dry_chemical_bc", sq_open, "Dry chemical system for liquid, gas and electrical fires", "Sistema de polvo para fuegos de líquidos, gases y eléctricos"),
+             ("dry_chemical_abc", sq_solid, "Dry chemical system for fires of all types except metals", "Sistema de polvo para todo tipo de fuego salvo metales"),
+             ("co2", [fill(tri)], "Carbon dioxide system", "Sistema de dióxido de carbono"),
+             ("clean_agent", [poly(tri)], "Halon or clean agent extinguishing system", "Sistema de halón o agente limpio"),
+             ("hybrid_gas", hybrid, "Hybrid (water and inert gas) fire-extinguishing system, gaseous medium", "Sistema híbrido (agua y gas inerte), medio gaseoso")]
+    for key, inner, en, es in kinds:
+        big = key.startswith("hybrid")
+        rows.append((f"system_{key}_automatic", system(inner, False, big), f"{en}, automatically actuated", f"{es}, de actuación automática"))
+        rows.append((f"system_{key}_manual", system(inner, True, big), f"{en}, manually actuated", f"{es}, de actuación manual"))
+    rows += [("space_fully_sprinklered", [circle(0, 0, 1.9), centred(0, 0, "AS", 1.8)], "Fully sprinklered space", "Local totalmente protegido con rociadores"),
+             ("space_partially_sprinklered", [poly(pillow(2.0, 0.45)), centred(0, 0, "AS", 1.8)], "Partially sprinklered space", "Local parcialmente protegido con rociadores"),
+             ("space_nonsprinklered", [poly([(-3.6, 0), (0, 2.0), (3.6, 0), (0, -2.0)]), centred(0, 0, "NS", 1.8)], "Nonsprinklered space", "Local sin rociadores"),
+             ("water_spray_system", [circle(0, 0, 1.9), centred(0, 0, "WS", 1.8)], "Water spray system", "Sistema de agua pulverizada")]
+    return rows
+
+
+def pump(letter_, both_flanges=True):
+    out = [circle(0, 0, 1.8), centred(0, 0.3, letter_, 1.8), line(-0.8, -1.0, 0.6, -1.0), arrow_head(1.0, -1.0, 0),
+           line(-1.8, 0, -2.6, 0), line(-2.6, -0.8, -2.6, 0.8)]
+    if both_flanges:
+        out += [line(1.8, 0, 2.6, 0), line(2.6, -0.8, 2.6, 0.8)]
+    return out
+
+
+def driver(code):
+    motor = [(1.4 * math.cos(2 * math.pi * k / 24) - 4.2, 0.9 * math.sin(2 * math.pi * k / 24)) for k in range(24)]
+    w = box_width(code, 1.8) + 1.0
+    return [poly(motor), line(-4.2, -0.9, -4.2, -1.5), line(-5.0, -1.5, -3.4, -1.5), line(-2.8, 0, -2.2, 0),
+            poly([(-2.2, -1.3), (-2.2 + w, -1.3), (-2.2 + w, 1.3), (-2.2, 1.3)]), line(-1.6, -0.8, -1.6, 0.4), arrow_head(-1.6, 0.9, 90),
+            centred(-2.2 + (w + 1.0) / 2, 0, code, 1.8)]
+
+
+def bypass():
+    """Two indicating butterfly valves with a check valve between them."""
+    out = []
+    for x in (-6.0, 6.0):
+        out += [poly([(x - 2.5, 1.5), (x + 2.5, -1.5), (x + 2.5, 1.5), (x - 2.5, -1.5)]), line(x, 0, x, 2.2),
+                fill([(x, 2.2), (x + 1.2, 2.2), (x + 1.2, 3.2), (x, 3.2)])]
+    return out + check_valve()
+
+
+def fire_pumps():
+    return [("pump_vertical_inline", pump("V"), "Vertical in-line pump (VIP)", "Bomba vertical en línea"),
+            ("pump_split_case_electric", driver("E-HSC"), "Horizontal split case pump, electric", "Bomba de carcasa partida horizontal, eléctrica"),
+            ("pump_split_case_diesel", driver("D-HSC") + [line(1.0, 1.3, 1.0, 1.9), line(1.0, 1.9, 2.4, 1.9)],
+             "Horizontal split case pump, diesel", "Bomba de carcasa partida horizontal, diésel"),
+            ("pump_vertical_turbine", pump("T", both_flanges=False) + [line(0, -1.8, 0, -2.5), line(-0.7, -2.5, 0.7, -2.5)],
+             "Vertical turbine pump", "Bomba de turbina vertical"),
+            ("pump_steam_turbine", driver("S-HSC") + [arc(1.0, 1.9, 0.4, 0, 180), arc(1.8, 1.9, 0.4, 180, 360)],
+             "Steam turbine drive pump", "Bomba accionada por turbina de vapor"),
+            ("pump_jockey", pump("J"), "Jockey pump", "Bomba jockey"),
+            ("reducer_eccentric", [line(-2, -2, -2, 2, weight=PIPE), line(2, -2, 2, 2, weight=PIPE), line(-2, -2, 2, -2, weight=PIPE), line(-2, 0.6, 2, 2, weight=PIPE)],
+             "Eccentric reducer", "Reducción excéntrica"),
+            ("reducer_concentric", [line(-2, -2, -2, 2, weight=PIPE), line(2, -2, 2, 2, weight=PIPE), line(-2, -1.6, 2, 0, weight=PIPE), line(-2, 1.6, 2, 0, weight=PIPE)],
+             "Concentric reducer", "Reducción concéntrica"),
+            ("test_header_wall", [poly([(-5, -2.5), (5, -2.5), (5, 0), (-5, 0)]), centred(0, -1.25, "FPTH", 2.0), fill([(-1.6, -3.1), (1.6, -3.1), (1.6, -2.5), (-1.6, -2.5)])]
+             + [e for x in (-3, 0, 3) for e in (line(x, 0, x, 0.6), circle(x, 1.8, 1.2), line(x - 0.85, 0.95, x + 0.85, 2.65), line(x - 0.85, 2.65, x + 0.85, 0.95))],
+             "Wall-mounted test header", "Cabezal de prueba de pared"),
+            ("test_header_freestanding", [arc(0, -1.0, 2.6, 180, 360), poly([(-5, -2.5), (5, -2.5), (5, 0), (-5, 0)]), centred(0, -1.25, "FPTH", 2.0)]
+             + [e for x in (-3, 0, 3) for e in (line(x, 0, x, 0.6), circle(x, 1.8, 1.2), line(x - 0.85, 0.95, x + 0.85, 2.65), line(x - 0.85, 2.65, x + 0.85, 0.95))],
+             "Freestanding test header", "Cabezal de prueba exento"),
+            ("suction_control_valve", [poly([(3.6 * math.cos(2 * math.pi * k / 32), 2.0 * math.sin(2 * math.pi * k / 32)) for k in range(32)]),
+                                       centred(0, 0, "SCV", 2.2), line(-3.6, 0, -4.4, 0), line(-4.4, -1.4, -4.4, 1.4), line(3.6, 0, 4.4, 0), line(4.4, -1.4, 4.4, 1.4),
+                                       poly([(-1.6, 2.0), (1.6, 2.0), (1.6, 2.6), (-1.6, 2.6)]), poly([(-0.4, 2.6), (0, 3.8), (0.4, 2.6)], closed=False)],
+             "Suction control valve", "Válvula de control de aspiración"),
+            ("fire_meter", [circle(0, 2.4, 1.6), line(-0.7, 3.2, 0.5, 1.8), line(0, 0.8, 0, 0.3), poly([(-2.6, -2.6), (2.6, -2.6), (2.6, 0.3), (-2.6, 0.3)]),
+                            circle(-1.2, -0.7, 0.4), circle(1.0, -2.0, 0.4)], "Fire meter (indicate size)", "Medidor de caudal de incendio (indicar diámetro)"),
+            ("pump_bypass", bypass(),
+             "Bypass of two butterfly valves and one check valve", "By-pass de dos válvulas mariposa y una de retención"),
+            ("fire_pump_control_panel", box("FPCP"), "Fire pump control panel", "Tablero de control de la bomba de incendio"),
+            ("jockey_pump_control_panel", box("JPCP"), "Jockey pump control panel", "Tablero de control de la bomba jockey"),
+            ("transfer_switch_panel", box("TSP"), "Transfer switch panel", "Tablero de transferencia")]
+
+
+# ---------------------------------------------------------------- smoke control (8.6)
+def fan_blades(cx, cy, vertical=False):
+    if vertical:
+        return [circle(cx, cy + 0.55, 0.55), circle(cx, cy - 0.55, 0.55)]
+    return [circle(cx - 0.55, cy, 0.55), circle(cx + 0.55, cy, 0.55)]
+
+
+def damper(dot=False, smoke=False, motor=False):
+    out = [line(-3.0, 0.8, 3.0, 0.8), line(-3.0, -0.8, 3.0, -0.8), line(0, 2.0, 0, -1.8)]
+    y = -1.8
+    if dot:
+        out.append(disc(0, -2.6, 0.8)); y = -3.4
+    if smoke:
+        cy = y - 1.3
+        out += [line(0, y, 0, cy + 1.04), poly(hexagon_points(0, cy, 1.2)), centred(0, cy, "S", 1.5)]
+        if motor:
+            out += sub_at(1.4, cy - 1.4, "M")
+    return out
+
+
+def smoke_control():
+    return [("damper_barometric", [poly([(-1.4, 1.6), (-1.4, -1.6)], closed=False), poly([(1.4, 1.6), (1.4, -1.6)], closed=False),
+                                    line(-1.0, 1.2, 1.0, -1.2), line(-1.0, 0.4, 0.6, -1.2), line(-0.6, 1.2, 1.0, -0.4),
+                                    poly([(-1.8, 1.6), (-1.4, 1.6), (-1.4, 1.0), (-1.8, 1.0)]), poly([(1.4, 1.6), (1.8, 1.6), (1.8, 1.0), (1.4, 1.0)])],
+             "Damper, barometric", "Compuerta barométrica"),
+            ("damper_fire", damper(dot=True), "Damper, fire", "Compuerta cortafuego"),
+            ("damper_fire_smoke", damper(dot=True, smoke=True), "Damper, fire/smoke", "Compuerta cortafuego y cortahumo"),
+            ("damper_fire_smoke_motorized", damper(dot=True, smoke=True, motor=True), "Damper, motorized fire/smoke", "Compuerta cortafuego y cortahumo motorizada"),
+            ("damper_smoke", damper(smoke=True), "Damper, smoke", "Compuerta cortahumo"),
+            ("fan_duct", [arc(0, 0, 2.2, 90, 360), line(0, 2.2, 3.2, 2.2), line(3.2, 2.2, 3.2, 0.8), line(3.2, 0.8, 2.2, 0.8)],
+             "Fan, duct (arrow shows flow)", "Ventilador de conducto (la flecha indica el flujo)"),
+            ("fan_general", fan_blades(0, 0) + [line(0, -1.0, 0, 1.6), arrow_head(0, 2.2, 90)], "Fan, general (arrow shows flow)", "Ventilador general (la flecha indica el flujo)"),
+            ("fan_roof", [arc(0, -0.8, 2.2, 0, 180), line(-2.2, -0.8, 2.2, -0.8)] + fan_blades(0, 0) + [line(0, -0.8, 0, 0.8), arrow_head(0, 1.4, 90)],
+             "Fan, roof (arrow shows flow)", "Ventilador de techo (la flecha indica el flujo)"),
+            ("fan_wall", fan_blades(0, 0, vertical=True) + [line(1.0, 0, -1.6, 0), arrow_head(-2.2, 0, 180)], "Fan, wall (arrow shows flow)", "Ventilador de pared (la flecha indica el flujo)"),
+            ("hand_off_auto", box(width=BOX_H) + fan_blades(0, 0, vertical=True) + [line(BOX_H / 2, 0, BOX_H / 2 + 1.0, 0), line(BOX_H / 2 + 1.0, -0.8, BOX_H / 2 + 1.0, 0.8)]
+             + sub_at(BOX_H / 2 + 0.4, -BOX_H / 2 - 1.6, "HOA"), "Hand (manual)/off-automatic", "Manual, apagado y automático"),
+            ("pressurized_stairwell", box(width=BOX_H) + fan_blades(0, 1.4) + [line(x, -2.5, x + 0.8, 0.6) for x in (-2.2, -1.4, -0.6)],
+             "Pressurized stairwell", "Escalera presurizada"),
+            ("purge_manual", box(width=BOX_H) + fan_blades(0, 0, vertical=True) + [line(BOX_H / 2, 0, BOX_H / 2 + 1.0, 0), line(BOX_H / 2 + 1.0, -0.8, BOX_H / 2 + 1.0, 0.8)],
+             "Purge controls, manual control", "Control de purga, manual"),
+            ("ventilation_opening", [line(-4, 0, -0.6, 0), line(0.6, 0, 4, 0), line(0, -0.8, 0, 1.0), arrow_head(0, 1.6, 90)],
+             "Ventilation opening (orient for intake or exhaust)", "Abertura de ventilación (orientar según admisión o extracción)")]
+
+
 GROUPS = [("8.2", "control units", control_units), ("8.3", "initiating devices", initiating),
           ("8.4.2", "notification appliances", lambda: notification()[:19]),
           ("8.4.3", "emergency communications notification", lambda: notification()[19:]),
           ("8.5", "related equipment", related),
           ("7.6.2", "sprinklers", sprinklers), ("7.6.3", "piping and valves", piping),
-          ("7.7", "portable fire extinguishers", extinguishers), ("7.8", "firefighting equipment", equipment)]
+          ("7.7", "portable fire extinguishers", extinguishers), ("7.8", "firefighting equipment", equipment),
+          ("7.2", "water supply and distribution", water_supply), ("7.6.1", "extinguishing systems", extinguishing_systems),
+          ("7.6.1.5", "fire pumps and pump room", fire_pumps), ("8.6", "smoke control", smoke_control)]
 
 
 # ---------------------------------------------------------------- DXF writing
@@ -792,8 +1096,13 @@ def extent(entities):
             xs += [d["x1"], d["x2"]]; ys += [d["y1"], d["y2"]]
         elif kind in ("LWPOLYLINE", "HATCH"):
             xs += [x for x, _ in d["points"]]; ys += [y for _, y in d["points"]]
-        elif kind in ("CIRCLE", "ARC"):
+        elif kind == "CIRCLE":
             xs += [d["cx"] - d["r"], d["cx"] + d["r"]]; ys += [d["cy"] - d["r"], d["cy"] + d["r"]]
+        elif kind == "ARC":
+            sweep = (d["a1"] - d["a0"]) % 360
+            for k in range(17):
+                a = math.radians(d["a0"] + sweep * k / 16)
+                xs.append(d["cx"] + d["r"] * math.cos(a)); ys.append(d["cy"] + d["r"] * math.sin(a))
         else:
             content = d["default"] if kind == "ATTDEF" else d["content"]
             shown = "{" + d["key"] + "}" if kind == "ATTDEF" else content  # a slot is drawn as its placeholder
@@ -811,7 +1120,9 @@ def main():
         "library": "PLAN_FIRE", "category": "FIRE", "domain": "fire-protection", "diagram_type": "PLAN", "version": "1.0.0",
         "units": "mm", "source": "NFPA 170 (2024), Standard for Fire Safety and Emergency Symbols",
         "status": "pending review: redrawn from the pictures of the standard, sizes are drafting choices", "symbols": []}
+    refresh = "--refresh" in sys.argv
     known = {r["id"] for r in catalogue["symbols"]}
+    index = {r["id"]: i for i, r in enumerate(catalogue["symbols"])}
     created = 0
     for table, group, build in GROUPS:
         for key, drawing, en, es in build():
@@ -819,15 +1130,17 @@ def main():
                 sys.exit(f"bad id {key}")
             stem = PREFIX + key
             dxf = FOLDER / f"{stem}.dxf"
-            if not dxf.is_file():
+            if refresh or not dxf.is_file():
                 dxf.write_bytes(dxf_text(stem, drawing).encode("cp1252"))
                 created += 1
+            record = {"id": f"fire_{key}", "file": f"{stem}.svg", "origin": SOURCE, "group": group, "standard_table": table,
+                      "viewBox": extent(drawing), "size": {"w": 0, "h": 0}, "ports": [], "label_slots": [],
+                      "title": {"en": en, "es": es}}
             if f"fire_{key}" not in known:
-                catalogue["symbols"].append({"id": f"fire_{key}", "file": f"{stem}.svg", "origin": SOURCE, "group": group,
-                                             "standard_table": table, "viewBox": extent(drawing),
-                                             "size": {"w": 0, "h": 0}, "ports": [], "label_slots": [],
-                                             "title": {"en": en, "es": es}})
+                catalogue["symbols"].append(record)
                 known.add(f"fire_{key}")
+            elif refresh:
+                catalogue["symbols"][index[f"fire_{key}"]] = record
     path.write_bytes((json.dumps(catalogue, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
     print(f"{created} DXF blocks written; {len(catalogue['symbols'])} symbols in the catalogue")
 

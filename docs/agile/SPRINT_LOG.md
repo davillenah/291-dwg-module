@@ -59,3 +59,5 @@ Counts and spacings are derived, every dimension of the survey is declared. Chec
   arcs are now read from a DXF and followed by the SVG-to-DXF converter. The remaining NFPA 170 tables are CHG-031.
 - NFPA 170 sprinklers, piping and valves, extinguishers and firefighting equipment (CHG-031): 103 more DXF blocks,
   284 fire symbols in all; pipes use a heavier lineweight and the existing piping a long dash.
+- NFPA 170 water supply, extinguishing systems, fire pumps and smoke control (CHG-031): 103 more DXF blocks, 387 fire
+  symbols in all. The generator's own extent now samples arcs, and `--refresh` rewrites the blocks it authored.

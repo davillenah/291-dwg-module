@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Generated from 291_F_PLAN_NFPA170_rotating_beacon.dxf by "harness.py symbols sync": edit the DXF, never this file. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.7 -4.213 7.4 7.913" width="7.4mm" height="7.913mm" role="img" aria-label="Baliza giratoria">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.648 -4.213 7.297 7.708" width="7.297mm" height="7.708mm" role="img" aria-label="Baliza giratoria">
   <title>Baliza giratoria</title>
   <g id="fire_rotating_beacon" fill="none" stroke-linecap="butt" stroke-linejoin="round" font-family="Arial, sans-serif">
     <circle cx="0" cy="0" r="0.8" fill="none" stroke="#000000" stroke-width="0.18" />
