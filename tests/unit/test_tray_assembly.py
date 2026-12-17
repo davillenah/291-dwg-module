@@ -63,6 +63,21 @@ class AssembleTest(unittest.TestCase):
             self.assertTrue(trays)
 
 
+class ReducerTest(unittest.TestCase):
+    def test_a_reducer_turns_its_wide_end_to_the_wide_run_and_leaves_no_gap(self):
+        run = {"line": "ladder", "rail_mm": 90, "z_m": 3.6}
+        solids = A.assemble({"a": (0.0, 0.0), "b": (6.0, 0.0), "c": (12.0, 0.0)},
+                            [dict(run, id="W", width_mm=450, **{"from": "a", "to": "b"}),
+                             dict(run, id="N", width_mm=300, **{"from": "b", "to": "c"})], RULES)
+        boxes = {s["id"]: _box(s) for s in solids if s["kind"] != "support"}
+        reducer = boxes["b:reduction_central"]
+        self.assertAlmostEqual(boxes["W-02"][1][0], reducer[0][0], delta=0.002)
+        self.assertAlmostEqual(boxes["N-01"][0][0], reducer[1][0], delta=0.002)
+        wide_end = [v for v in next(s for s in solids if s["id"] == "b:reduction_central")["mesh"]["vertices"]
+                    if v[0] < reducer[0][0] + 0.01]
+        self.assertGreater(max(v[1] for v in wide_end) - min(v[1] for v in wide_end), 0.4)
+
+
 class TiersTest(unittest.TestCase):
     def test_the_rods_of_a_lower_tier_clear_the_trays_above(self):
         upper = A.assemble({"a": (2.0, -3.0), "b": (2.0, 3.0)}, [{"id": "U", "from": "a", "to": "b", "line": "ladder",

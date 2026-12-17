@@ -113,12 +113,24 @@ def _solid(ident, m, kind, mesh, plan):
 
 
 def _reducer_ports(m):
-    """A central reducer: the wide end at y = 0 and the narrow end at the far side, both outward."""
+    """A central reducer: its two ends (y = 0 and the far side), outward, the wide end first."""
     ring = O.pairs(M.outlines()[M.code_of(m)["code"]]["plan"])
     Y = max(p[1] for p in ring)
     low = [p[0] for p in ring if p[1] < SIDE]
     high = [p[0] for p in ring if p[1] > Y - SIDE]
-    return [((max(low) + min(low)) / 2, 0.0, 0.0, -1.0), ((max(high) + min(high)) / 2, Y, 0.0, 1.0)]
+    ends = [(max(low) - min(low), ((max(low) + min(low)) / 2, 0.0, 0.0, -1.0)),
+            (max(high) - min(high), ((max(high) + min(high)) / 2, Y, 0.0, 1.0))]
+    return [p for _, p in sorted(ends, key=lambda e: -e[0])]
+
+
+def _wide_turn(found, legs):
+    """The quarter turn that points the wide end of a reducer (its first port) along the wider run."""
+    wide = max(legs, key=lambda leg: leg[0]["width_mm"])[1]
+    for k in range(4):
+        (dx, dy), = _turn([found[0][2:]], k * math.pi / 2)
+        if abs(dx - wide[0]) < 1e-6 and abs(dy - wide[1]) < 1e-6:
+            return k * math.pi / 2
+    return None
 
 
 def _choice(legs):
@@ -141,7 +153,7 @@ def _fitting(node, at, legs):
     m = _model(main["line"], part, main["width_mm"], main.get("rail_mm"), **sizes)
     found = _reducer_ports(m) if part.startswith("reduction") else ports(m, len(legs))
     centre = _centre(found)
-    angle = _fit_turn(found, [u for _, u in legs])
+    angle = _wide_turn(found, legs) if part.startswith("reduction") else _fit_turn(found, [u for _, u in legs])
     if angle is None:
         raise ParameterError(f"node {node}: no {part} fits the directions of its runs")
     piece = M.piece(m)
@@ -175,9 +187,7 @@ def straight_mesh(m, length_m):
         mesh = M.piece(m)["mesh"]
         full = max(v[0] for v in mesh["vertices"])
         return {"vertices": [[x * length_m / full, y, z] for x, y, z in mesh["vertices"]], "faces": mesh["faces"]}
-    cut = length_m * MM
-    pieces = [dict(p, len=cut) if p["k"] == "extrude" else p for p in found["pieces"]
-              if p["k"] != "prism" or max(p["r"][0][0::2]) <= cut + 1e-6]
+    pieces = M.D.cut(found["pieces"], length_m * MM)
     return M.D.pieces_mesh(pieces, M.solids()["profiles"], 0.0, found.get("profile", ""))
 
 
