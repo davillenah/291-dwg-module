@@ -66,3 +66,9 @@ Counts and spacings are derived, every dimension of the survey is declared. Chec
 - NFPA 170 safety signs 4.2 and 5.2 (CHG-031, done): 48 own simplified pictograms in green, red, blue and yellow; all 592 pictured symbols of the standard are in the library.
 - `show` command for the coordinator (CHG-032).
 - Drawings published in the job folder, with PDF and DWG (CHG-033).
+
+## 2026-12-17: plan geometry of trays (CHG-019, fourth slice)
+The tray drawing of EPC-291 (`tray_draw`, `tray_fittings`, `tray_levels`) is now `shared/trays`: straight runs of five
+kinds with supports, twelve fittings, crossings at different heights with the lower run broken, side view and riser.
+Design values the old code assumed (angle of an adjustable elbow, narrow width of a reduction, side height of a vertical
+bend) are now required. Open: catalogue and codes, hardware, 3D solids, and drawing the `cable-routing` trays with it.
