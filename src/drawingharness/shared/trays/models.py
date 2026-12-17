@@ -19,6 +19,7 @@ from pathlib import Path
 from drawingharness.core.errors import ParameterError
 from drawingharness.shared.trays import accessories as A
 from drawingharness.shared.trays import codes
+from drawingharness.shared.trays import drawn as D
 from drawingharness.shared.trays import hardware as H
 from drawingharness.shared.trays import outline as O
 from drawingharness.shared.trays.catalogue import reference_sizes
@@ -38,6 +39,12 @@ CARRY = ("straight", "elbow90", "elbow45", "elbow30", "elbow60", "elbow_adjustab
 MM = 1000.0
 INCH_MM = 25.4
 TOLERANCE = (3.0, 0.02)  # mm and fraction: a solid fits a measured size within the larger of the two
+
+
+@lru_cache(maxsize=1)
+def solids():
+    """Every model as the pieces its drawings give (`drawn`): {"profiles": {...}, "models": {code: {"pieces", "profile"}}}."""
+    return json.loads((Path(__file__).with_name("data") / "solids.json").read_text(encoding="utf-8"))
 
 
 @lru_cache(maxsize=1)
@@ -226,6 +233,24 @@ def _outline_mesh(m, code):
     return next((mesh for mesh in made if fits(mesh, m)), made[0] if made else None)
 
 
+def _drawn_mesh(m, code):
+    """The model as its drawings give it (sections, plan faces, the profile of its rails swept), when it fits; a model
+    drawn only in a view stands the way that fits, carried through as deep as the part."""
+    found = solids()["models"].get(code)
+    if not found:
+        return None
+    size = _envelope_mm(m)
+    args = (found["pieces"], solids()["profiles"])
+    if not any(p["k"] == "view" for p in found["pieces"]):
+        mesh = D.pieces_mesh(*args, 0.0, found.get("profile", ""))
+        return mesh if mesh and fits(mesh, m) else None
+    for axes in D.VIEW_AXES:
+        mesh = D.pieces_mesh(*args, size[axes[2]], found.get("profile", ""), axes)
+        if mesh and fits(mesh, m):
+            return mesh
+    return None
+
+
 def piece(m):
     """One model as a solid: our code and name, the group and layer role, its shape and mesh in metres."""
     item = code_of(m)
@@ -234,7 +259,9 @@ def piece(m):
     else:
         group = "tray" if m["line"] in TRAY_LINES else GROUPS[m["line"]]
         mesh = _support_mesh(m) if group != "tray" else None
-    shape = "parametric"
+    drawn = _drawn_mesh(m, item["code"])
+    shape = "drawn" if drawn else "parametric"
+    mesh = drawn or mesh
     if mesh is None or not fits(mesh, m):
         mesh, shape = _outline_mesh(m, item["code"]), "outline"
     if mesh is None:
