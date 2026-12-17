@@ -1,5 +1,5 @@
 {
- "note": "Own drawing sizes of the tray parts, in metres, read off a maker catalogue of ladder trays. Drawing data, unverified, pending review: a project may give its own. Added in the port (2026-12-17), values the old code had fixed: adjustable_elbow_deg, reduction_ratio, adjustable_reach_m, trapeze_drop_m. Added with the measured models (2026-12-17): outline_wall_m, the sheet of a part built from its measured outline.",
+ "note": "Own drawing sizes of the tray parts, in metres, read off a maker catalogue of ladder trays. Drawing data, unverified, pending review: a project may give its own. Added in the port (2026-12-17), values the old code had fixed: adjustable_elbow_deg, reduction_ratio, adjustable_reach_m, trapeze_drop_m. Added with the measured models (2026-12-17): outline_wall_m, the sheet of a part built from its measured outline. Added with the drawn models (2026-12-17): assembly, how a network is built from the models (research R-001 to R-007 of knowledge/research.json).",
  "status": "pending review",
  "ladder": {
   "rung_m": 0.03,
@@ -77,5 +77,14 @@
   "plate_m": 0.1,
   "plate_height_m": 0.15,
   "plate_thick_m": 0.008
+ },
+ "assembly": {
+  "straight_m": 3.0,
+  "shortest_cut_m": 0.6,
+  "support_span_m": 2.0,
+  "support_from_fitting_m": 0.6,
+  "rod_clear_m": 0.05,
+  "rail_m": 0.002,
+  "slab_m": 4.0
  }
 }

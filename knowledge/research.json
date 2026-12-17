@@ -1,4 +1,89 @@
 {
  "description": "Research knowledge base. Consult it BEFORE launching any research agent; research only what is missing, unverified or outdated, and record every result here.",
- "entries": []
+ "entries": [
+  {
+   "id": "R-001",
+   "date": "2026-12-17",
+   "question": "Design rules of cable tray systems for drawing and 3D modelling them correctly",
+   "topic": "support position",
+   "finding": "A trapeze is a strut channel UNDER the tray: the tray rests on top of it (top of the strut = underside of the tray, no gap); the two threaded rods stand outside the side rails, about 50 to 100 mm clear each side, and go up to the slab. Rods M10 to M16 (3/8 to 5/8 in). A wall bracket: the tray rests on top of the arm. (Confidence: secondary and common practice, high. Researched by 2 Sonnet agents, medium effort; primary standards are paid, so values are secondary or common practice.)",
+   "sources": [
+    "https://www.nema.org/Standards/view/Cable-Tray-Installation-Guidelines",
+    "https://www.umaryland.edu/media/umb/af/dc/documents/division-26/260536-Cable-Trays-for-Electrical-Syst3.pdf"
+   ],
+   "status": "secondary"
+  },
+  {
+   "id": "R-002",
+   "date": "2026-12-17",
+   "question": "Design rules of cable tray systems for drawing and 3D modelling them correctly",
+   "topic": "support spacing",
+   "finding": "Spans 1.5 to 3 m by load class (NEMA VE 1 classes 8, 12, 16, 20 ft); a support within 600 mm (2 ft) of each end of every elbow, tee and cross, one at each leg of a tee or cross, one at each end of a vertical bend; a 90 degree bend of 600 mm radius or more also at its middle; splices within about 1/4 span of a support. (Confidence: manufacturer diagrams and common practice, medium. Researched by 2 Sonnet agents, medium effort; primary standards are paid, so values are secondary or common practice.)",
+   "sources": [
+    "https://www.nema.org/Standards/view/Cable-Tray-Installation-Guidelines",
+    "https://www.umaryland.edu/media/umb/af/dc/documents/division-26/260536-Cable-Trays-for-Electrical-Syst3.pdf"
+   ],
+   "status": "secondary"
+  },
+  {
+   "id": "R-003",
+   "date": "2026-12-17",
+   "question": "Design rules of cable tray systems for drawing and 3D modelling them correctly",
+   "topic": "straights and fittings",
+   "finding": "Straights of 3 m (also 3.66 m, 6 m); every fitting (elbow 30/45/60/90, tee, cross, reducers, vertical inside and outside bends) is its own catalogue piece between straights, joined by splice plates; the run is made of full straights and the cut piece goes next to a fitting, not shorter than about 600 mm. (Confidence: secondary, high. Researched by 2 Sonnet agents, medium effort; primary standards are paid, so values are secondary or common practice.)",
+   "sources": [
+    "https://www.nema.org/Standards/view/Cable-Tray-Installation-Guidelines",
+    "https://www.umaryland.edu/media/umb/af/dc/documents/division-26/260536-Cable-Trays-for-Electrical-Syst3.pdf"
+   ],
+   "status": "secondary"
+  },
+  {
+   "id": "R-004",
+   "date": "2026-12-17",
+   "question": "Design rules of cable tray systems for drawing and 3D modelling them correctly",
+   "topic": "fitting geometry",
+   "finding": "Ladder fittings follow a radius (300, 600, 900 mm, by the largest cable); perforated trough fittings are short and mitred (straight segments meeting at an angle). Reducers straight, left and right, 300 to 600 mm long. (Confidence: secondary and common practice, medium. Researched by 2 Sonnet agents, medium effort; primary standards are paid, so values are secondary or common practice.)",
+   "sources": [
+    "https://www.nema.org/Standards/view/Cable-Tray-Installation-Guidelines",
+    "https://www.umaryland.edu/media/umb/af/dc/documents/division-26/260536-Cable-Trays-for-Electrical-Syst3.pdf"
+   ],
+   "status": "secondary"
+  },
+  {
+   "id": "R-005",
+   "date": "2026-12-17",
+   "question": "Design rules of cable tray systems for drawing and 3D modelling them correctly",
+   "topic": "branches and other kinds",
+   "finding": "A branch leaves the trunk by a tee or a cross of the trunk; a narrower branch takes a reducer after the tee; a branch of another tray kind joins the tee arm with an adaptor splice, keeping the rail height. (Confidence: secondary and common practice, medium. Researched by 2 Sonnet agents, medium effort; primary standards are paid, so values are secondary or common practice.)",
+   "sources": [
+    "https://www.nema.org/Standards/view/Cable-Tray-Installation-Guidelines",
+    "https://www.umaryland.edu/media/umb/af/dc/documents/division-26/260536-Cable-Trays-for-Electrical-Syst3.pdf"
+   ],
+   "status": "secondary"
+  },
+  {
+   "id": "R-006",
+   "date": "2026-12-17",
+   "question": "Design rules of cable tray systems for drawing and 3D modelling them correctly",
+   "topic": "clearances",
+   "finding": "At least 300 mm clear between stacked trays and above the top tray for pulling cables (450 mm better); 300 mm side access on one side; power over control over data; about 300 mm or a barrier between power and data. (Confidence: NEC 392 and common practice, medium. Researched by 2 Sonnet agents, medium effort; primary standards are paid, so values are secondary or common practice.)",
+   "sources": [
+    "https://www.nema.org/Standards/view/Cable-Tray-Installation-Guidelines",
+    "https://www.umaryland.edu/media/umb/af/dc/documents/division-26/260536-Cable-Trays-for-Electrical-Syst3.pdf"
+   ],
+   "status": "secondary"
+  },
+  {
+   "id": "R-007",
+   "date": "2026-12-17",
+   "question": "Design rules of cable tray systems for drawing and 3D modelling them correctly",
+   "topic": "level of detail",
+   "finding": "LOD 350 models real fitting geometry, hangers and clearance zones; LOD 400 adds splice plates, bolts, rod lengths and cut lengths. Makers publish one model per straight, bend, tee, cross, reducer and accessory. (Confidence: secondary, medium. Researched by 2 Sonnet agents, medium effort; primary standards are paid, so values are secondary or common practice.)",
+   "sources": [
+    "https://www.nema.org/Standards/view/Cable-Tray-Installation-Guidelines",
+    "https://www.umaryland.edu/media/umb/af/dc/documents/division-26/260536-Cable-Trays-for-Electrical-Syst3.pdf"
+   ],
+   "status": "secondary"
+  }
+ ]
 }

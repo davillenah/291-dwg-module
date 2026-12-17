@@ -53,7 +53,7 @@ class ModelDataTest(unittest.TestCase):
 
 class ModelSolidTest(unittest.TestCase):
     def test_every_model_is_a_solid_that_fits_its_measured_views(self):
-        shapes = {"parametric": 0, "outline": 0}
+        shapes = {"drawn": 0, "parametric": 0, "outline": 0}
         for m in M.models():
             p = M.piece(m)
             self.assertTrue(p["mesh"]["vertices"] and p["mesh"]["faces"], p["code"])
@@ -61,30 +61,30 @@ class ModelSolidTest(unittest.TestCase):
             self.assertTrue(M.fits(p["mesh"], m), (p["code"], M.extents_mm(p["mesh"]), M._envelope_mm(m)))
             shapes[p["shape"]] += 1
         self.assertEqual(sum(shapes.values()), 507)
-        self.assertGreater(shapes["parametric"], 30)
+        self.assertGreater(shapes["drawn"], 400)
 
     def test_a_tray_is_built_at_its_measured_width_height_and_length(self):
         p = M.piece(M.find("perforated", "straight", width_mm=100))
-        self.assertEqual((p["code"], p["shape"]), ("BN-PER-100x49-22", "parametric"))
+        self.assertEqual((p["code"], p["shape"]), ("BN-PER-100x49-22", "drawn"))
         self.assertAlmostEqual(extent(p["mesh"], 0), 3.0, places=2)
-        self.assertAlmostEqual(extent(p["mesh"], 2), 0.049, places=2)
+        self.assertAlmostEqual(extent(p["mesh"], 2), 0.050, places=2)
         ladder = M.piece(M.find("ladder", "straight", width_mm=300, rail_mm=90))
-        self.assertEqual((ladder["code"], ladder["shape"]), ("BN-ESC-300x90-18", "parametric"))
+        self.assertEqual((ladder["code"], ladder["shape"]), ("BN-ESC-300x90-18", "drawn"))
         self.assertAlmostEqual(extent(ladder["mesh"], 2), 0.09, places=2)
         wire = M.piece(M.find("wire-mesh", "straight", width_mm=100))
         self.assertEqual((wire["shape"], M.extents_mm(wire["mesh"])), ("parametric", [3000.0, 100.0, 80.0]))
 
     def test_mitred_fittings_have_the_measured_short_footprint(self):
         elbow = M.piece(M.find("perforated", "elbow90", width_mm=100))
-        self.assertEqual((elbow["code"], elbow["shape"]), ("BN-PER-C90-100x49", "outline"))
-        self.assertEqual(M.extents_mm(elbow["mesh"]), [176.0, 175.6, 49.1])
+        self.assertEqual((elbow["code"], elbow["shape"]), ("BN-PER-C90-100x49", "drawn"))
+        self.assertEqual(M.extents_mm(elbow["mesh"]), [176.0, 176.0, 50.2])
         cross = M.piece(M.find("perforated", "cross", width_mm=100))
         self.assertEqual(M.extents_mm(cross["mesh"])[:2], [250.2, 250.2])
 
     def test_a_front_view_drawn_turned_gives_the_height_of_the_rail(self):
         tee = M.piece(M.find("ladder", "tee", width_mm=150, rail_mm=115))
         self.assertIn("front view drawn turned", tee["notes"])
-        self.assertAlmostEqual(M.extents_mm(tee["mesh"])[2], 115.2, places=1)
+        self.assertAlmostEqual(M.extents_mm(tee["mesh"])[2], 116.3, places=1)
 
     def test_bends_and_reducers_keep_their_own_sizes(self):
         e30 = M.piece(M.find("ladder", "elbow30", width_mm=300, rail_mm=90))
@@ -92,15 +92,15 @@ class ModelSolidTest(unittest.TestCase):
         self.assertLess(extent(e30["mesh"], 0), extent(e60["mesh"], 0))
         left = M.piece(M.find("ladder", "reduction_left", width_mm=600, small_width_mm=300, rail_mm=90))
         self.assertEqual(left["code"], "BN-ESC-RIZ-600x90-18-R300")
-        self.assertEqual(M.extents_mm(left["mesh"])[1:], [450.8, 90.0])
+        self.assertEqual(M.extents_mm(left["mesh"])[1:], [450.0, 91.2])
 
-    def test_a_part_without_a_builder_is_its_measured_outline(self):
+    def test_a_part_not_drawn_is_its_measured_outline_and_a_support_its_view(self):
         p = M.piece(M.find("perforated", "panel_entry", width_mm=100))
         self.assertEqual(p["shape"], "outline")
         self.assertEqual(M.extents_mm(p["mesh"]), [95.8, 150.8, 25.1])
         bracket = M.piece(M.find("supports", "bracket_heavy", size_mm=130))
-        self.assertEqual((bracket["shape"], bracket["layer"]), ("outline", "plan.mechanical-support"))
-        self.assertEqual(M.extents_mm(bracket["mesh"]), [135.4, 45.0, 107.8])
+        self.assertEqual((bracket["shape"], bracket["layer"]), ("drawn", "plan.mechanical-support"))
+        self.assertEqual(M.extents_mm(bracket["mesh"]), [137.1, 45.0, 108.2])
 
     def test_outlines_are_keyed_by_our_own_codes_only(self):
         self.assertEqual(set(M.outlines()), {M.code_of(m)["code"] for m in M.models()})
@@ -109,7 +109,7 @@ class ModelSolidTest(unittest.TestCase):
         rod = M.piece(M.find("accessories", "rod", thread_inch="3/8"))
         self.assertEqual((rod["code"], rod["group"]), ("SB-VR-3-8", "fastener"))
         strut = M.piece(M.models("strut", "strut")[0])
-        self.assertEqual(strut["shape"], "parametric")
+        self.assertEqual(strut["shape"], "drawn")
 
 
 class OutlineSolidTest(unittest.TestCase):
