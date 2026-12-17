@@ -10,6 +10,6 @@ description: Work through the sprint backlog one item at a time until it is fini
 4. Fix what you break before moving on.
 5. Check the definition of done. Mark `[x]`, or leave `[~]` and log what blocks it.
 6. Record findings and open changes, then repeat from step 2.
-7. Close with an entry in `docs/agile/SPRINT_LOG.md` and report to the user.
+7. Close with an entry file in `docs/agile/sprint-log/` and report to the user.
 
 The main session coordinates. Do not start subagents unless the user asks. Commit and push only if asked.

@@ -68,13 +68,27 @@ class AgileDocumentsTest(unittest.TestCase):
     def test_identifiers_are_unique_and_sprint_items_exist(self):
         backlog = (ROOT / "docs" / "agile" / "PRODUCT_BACKLOG.md").read_text(encoding="utf-8")
         findings = (ROOT / "docs" / "agile" / "FINDINGS.md").read_text(encoding="utf-8")
-        for text, pattern in ((backlog, r"^\| ((?:EP|US|CHG)-\d{3}) "), (findings, r"^## (FND-\d{3}) ")):
+        for text, pattern in ((backlog, r"^\| ((?:EP|US|CHG)-(?:\d{3}|#\d+)) "), (findings, r"^## (FND-(?:\d{3}|#\d+)) ")):
             identifiers = re.findall(pattern, text, re.M)
             self.assertTrue(identifiers or text is findings)  # no finding is logged yet
             self.assertEqual(len(identifiers), len(set(identifiers)))
         sprint = (ROOT / "docs" / "agile" / "SPRINT_BACKLOG.md").read_text(encoding="utf-8")
-        for identifier in re.findall(r"\b(?:EP|US|CHG)-\d{3}\b", sprint):
+        for identifier in re.findall(r"\b(?:EP|US|CHG)-(?:\d{3}|#\d+)\b", sprint):
             self.assertIn(f"| {identifier} ", backlog)
+
+
+class SprintLogFragmentsTest(unittest.TestCase):
+    """Each sprint log entry is its own file, so sessions on several computers never edit the same one."""
+
+    def test_every_entry_is_a_dated_file_with_a_heading(self):
+        folder = ROOT / "docs" / "agile" / "sprint-log"
+        for path in folder.glob("*"):
+            self.assertRegex(path.name, r"^\d{4}-\d{2}-\d{2}-\d{4}-[a-z0-9-]+\.md$")
+            self.assertRegex(path.read_text(encoding="utf-8"), r"^## \d{4}-\d{2}-\d{2}: ")
+
+    def test_no_two_decision_records_share_a_number(self):
+        numbers = [p.name[:4] for p in (ROOT / "docs" / "adr").glob("[0-9][0-9][0-9][0-9]-*.md")]
+        self.assertEqual(len(numbers), len(set(numbers)))
 
 
 if __name__ == "__main__":

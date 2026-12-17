@@ -2,3 +2,5 @@
 * -text
 # entries added by parallel sessions are all kept
 docs/agile/SPRINT_LOG.md merge=union
+docs/agile/PRODUCT_BACKLOG.md merge=union
+docs/agile/FINDINGS.md merge=union

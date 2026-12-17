@@ -1,5 +1,7 @@
 # Sprint log
 
+Entries up to 2026-12-17. Every later entry is its own file in `sprint-log/`; `python tools/sprint_log.py` prints the whole log.
+
 ## 2026-12-07
 - Harness created from the skeleton of `291-lv-module` (EP-001).
 - Epics and their PRDs written from the structure of EPC-291.
