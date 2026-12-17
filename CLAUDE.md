@@ -76,6 +76,7 @@ Spanish is the default. Every language has its own `template.<language>.md` (`te
 ## Git
 `main` is the published branch. Commit and push only when the user asks. See `.claude/rules/git-workflow.md`.
 **IMPORTANT. Parallel sessions.** Several sessions may work on this repository at once, so: `git pull` before starting; each session works on its own branch (named after the backlog item) or in its own `git worktree`, never directly on `main` and never two sessions in the same folder; every session ends with a commit on its branch, even of unfinished work (the user asked for this), so no change is left uncommitted between sessions; never change the line endings of a file you edit (files are kept byte for byte: CRLF stays CRLF, LF stays LF); one change repeated across many harnesses is made by one session only; `docs/agile/SPRINT_LOG.md` merges by union, so add entries and never rewrite earlier ones.
+**IMPORTANT. Pull before push, every branch.** Before every push: `git fetch --all --prune`, then `git pull` of the branch (fast-forward or merge, never `--force`). Fetch every branch of `origin` and keep a local branch for each one; push every branch, so that GitHub and every computer hold the same branches and the same commits.
 
 ## Work tracking
 `docs/agile/`: product backlog, sprint backlog, findings, definition of done. See `.claude/rules/change-tracking.md`.
