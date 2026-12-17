@@ -10,6 +10,7 @@
  "size": "Medida adoptada",
  "fill": "Ocupación / límite",
  "state": "Estado",
+ "compartment": "Compartimento",
  "kinds": {
   "tray": "Bandeja",
   "conduit": "Caño"
@@ -23,7 +24,9 @@
   "no_way": "El circuito {circuit} no tiene recorrido sobre los tramos dibujados, o solo pasa por caños que usa otro circuito.",
   "over": "Los cables del tramo {stretch} no entran en la mayor medida disponible: hay que dividir el tramo o agregar otra canalización.",
   "unknown": "El circuito {circuit} tiene recorrido pero el diseño de baja tensión no lo tiene.",
-  "unrouted": "Circuitos del diseño de baja tensión sin recorrido declarado: {circuits}."
+  "unrouted": "Circuitos del diseño de baja tensión sin recorrido declarado: {circuits}.",
+  "compartment": "El circuito {circuit} pasa por la bandeja {stretch}, que está dividida en compartimentos, pero no indica ninguno: decir en qué compartimento va.",
+  "crossing": "Las bandejas {upper} y {lower} se cruzan con {gap} mm entre sus alturas, menos de lo que pide el proyecto: subir una de ellas o cambiar el recorrido."
  },
  "no_matters": "Sin asuntos abiertos.",
  "figure_title": "Recorridos y ocupación de canalizaciones"

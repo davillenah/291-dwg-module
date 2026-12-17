@@ -70,6 +70,18 @@ class DxfDocument:
     def polyline(self, role, points, closed=False, block=None):
         self._target(block).append(entities.polyline(self._layer(role), points, closed))
 
+    def face(self, role, corners, block=None):
+        """A 3D face of three or four corners."""
+        if not 3 <= len(corners) <= 4:
+            raise DxfError(f"a 3D face has three or four corners, not {len(corners)}")
+        self._target(block).append(entities.face(self._layer(role), corners))
+
+    def mesh(self, role, mesh, scale=1.0, block=None):
+        """Every face of a mesh {"vertices", "faces"}, each vertex multiplied by `scale`."""
+        points = [tuple(c * scale for c in v) for v in mesh["vertices"]]
+        for f in mesh["faces"]:
+            self.face(role, [points[i] for i in f], block)
+
     def text(self, role, at, height, content, rotation=0.0, block=None, anchor="start"):
         self._target(block).append(entities.text(self._layer(role), at, height, content, rotation, anchor=anchor))
 

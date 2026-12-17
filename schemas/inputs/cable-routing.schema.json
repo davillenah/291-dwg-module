@@ -43,6 +43,9 @@
      "circuit": {
       "type": "string"
      },
+     "compartment": {
+      "type": "string"
+     },
      "from": {
       "type": "string"
      },
@@ -53,9 +56,41 @@
     "additionalProperties": false,
     "required": [
      "circuit",
+     "compartment",
      "from",
      "to"
     ]
+   }
+  },
+  "sections": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "at_m": {
+      "type": "number"
+     },
+     "axis": {
+      "type": "string"
+     },
+     "depth_m": {
+      "type": "number"
+     },
+     "look": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "at_m",
+     "axis",
+     "depth_m",
+     "look",
+     "name"
+    ],
+    "additionalProperties": false
    }
   },
   "sizing": {
@@ -200,6 +235,25 @@
    "items": {
     "type": "object",
     "properties": {
+     "compartments": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "share": {
+         "type": "number"
+        }
+       },
+       "additionalProperties": false,
+       "required": [
+        "id",
+        "share"
+       ]
+      }
+     },
      "from": {
       "type": "string"
      },
@@ -211,6 +265,12 @@
      },
      "to": {
       "type": "string"
+     },
+     "tray_kind": {
+      "type": "string"
+     },
+     "z_m": {
+      "type": "number"
      }
     },
     "additionalProperties": false,
@@ -224,15 +284,86 @@
   },
   "text_height_m": {
    "type": "number"
+  },
+  "trays": {
+   "type": "object",
+   "properties": {
+    "crossing_clearance_mm": {
+     "type": "number"
+    },
+    "crossing_min_gap_mm": {
+     "type": "number"
+    },
+    "drawing_mm": {
+     "type": "object",
+     "properties": {
+      "joint_pitch": {
+       "type": "number"
+      },
+      "lip": {
+       "type": "number"
+      },
+      "radius": {
+       "type": "number"
+      },
+      "rung_pitch": {
+       "type": "number"
+      },
+      "rung_width": {
+       "type": "number"
+      },
+      "slot_length": {
+       "type": "number"
+      },
+      "slot_pitch": {
+       "type": "number"
+      },
+      "wire_pitch": {
+       "type": "number"
+      }
+     },
+     "required": [
+      "joint_pitch",
+      "lip",
+      "radius",
+      "rung_pitch",
+      "rung_width",
+      "slot_length",
+      "slot_pitch",
+      "wire_pitch"
+     ],
+     "additionalProperties": false
+    },
+    "kind": {
+     "type": "string"
+    },
+    "rail_height_mm": {
+     "type": "number"
+    },
+    "z_m": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "crossing_clearance_mm",
+    "crossing_min_gap_mm",
+    "drawing_mm",
+    "kind",
+    "rail_height_mm",
+    "z_m"
+   ],
+   "additionalProperties": false
   }
  },
  "required": [
   "drawing_code",
   "nodes",
   "routes",
+  "sections",
   "sizing",
   "stretches",
-  "text_height_m"
+  "text_height_m",
+  "trays"
  ],
  "additionalProperties": false
 }

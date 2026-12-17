@@ -56,6 +56,18 @@
    "kind": "box",
    "x_m": 24,
    "y_m": 2
+  },
+  {
+   "id": "R1",
+   "kind": "point",
+   "x_m": 6,
+   "y_m": 3
+  },
+  {
+   "id": "R2",
+   "kind": "point",
+   "x_m": 6,
+   "y_m": 9
   }
  ],
  "stretches": [
@@ -69,7 +81,17 @@
    "id": "B2",
    "from": "N1",
    "to": "N2",
-   "kind": "tray"
+   "kind": "tray",
+   "compartments": [
+    {
+     "id": "power",
+     "share": 0.7
+    },
+    {
+     "id": "control",
+     "share": 0.3
+    }
+   ]
   },
   {
    "id": "B3",
@@ -112,33 +134,46 @@
    "from": "N3",
    "to": "C2",
    "kind": "conduit"
+  },
+  {
+   "id": "B5",
+   "from": "R1",
+   "to": "R2",
+   "kind": "tray",
+   "tray_kind": "perforated",
+   "z_m": 3.4
   }
  ],
  "routes": [
   {
    "circuit": "TG-01",
    "from": "TG",
-   "to": "C1"
+   "to": "C1",
+   "compartment": "power"
   },
   {
    "circuit": "TG-02",
    "from": "TG",
-   "to": "C2"
+   "to": "C2",
+   "compartment": "power"
   },
   {
    "circuit": "TG-03",
    "from": "TG",
-   "to": "C2"
+   "to": "C2",
+   "compartment": "power"
   },
   {
    "circuit": "TG-04",
    "from": "TG",
-   "to": "M1"
+   "to": "M1",
+   "compartment": "power"
   },
   {
    "circuit": "TG-05",
    "from": "TG",
-   "to": "TS1"
+   "to": "TS1",
+   "compartment": "power"
   }
  ],
  "sizing": {
@@ -206,5 +241,31 @@
    "many": 40
   },
   "near_ratio": 0.85
- }
+ },
+ "trays": {
+  "kind": "ladder",
+  "z_m": 2.8,
+  "rail_height_mm": 90,
+  "drawing_mm": {
+   "lip": 15,
+   "rung_pitch": 300,
+   "rung_width": 30,
+   "slot_pitch": 100,
+   "slot_length": 60,
+   "wire_pitch": 100,
+   "radius": 300,
+   "joint_pitch": 3000
+  },
+  "crossing_clearance_mm": 50,
+  "crossing_min_gap_mm": 300
+ },
+ "sections": [
+  {
+   "name": "CUT-A",
+   "axis": "x",
+   "at_m": 4.0,
+   "look": "+",
+   "depth_m": 4.0
+  }
+ ]
 }

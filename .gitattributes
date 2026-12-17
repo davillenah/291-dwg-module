@@ -1,2 +1,4 @@
 # keep every file byte for byte
 * -text
+# entries added by parallel sessions are all kept
+docs/agile/SPRINT_LOG.md merge=union
