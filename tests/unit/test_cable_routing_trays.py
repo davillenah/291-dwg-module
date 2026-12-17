@@ -82,6 +82,16 @@ class FittingsAtNodesTest(unittest.TestCase):
                 tray("c", (0, 0), (0, 10000))]
         self.assertEqual(layout.junctions(NODES, runs)["O"]["type"], "open")
 
+    def test_a_branch_of_another_kind_leaves_the_arm_of_the_trunk_tee(self):
+        runs = [tray("a", (0, 0), (10000, 0)), tray("b", (0, 0), (-10000, 0)), tray("c", (0, 0), (0, 10000), kind="perforated")]
+        tee = layout.junctions(NODES, runs)["O"]
+        self.assertEqual((tee["type"], tee["kind"]), ("tee", "ladder"))
+
+    def test_a_tray_at_another_height_passes_by_the_fitting(self):
+        low = layout.Tray("d", "O", "S", (0, 0), (0, -10000), 300, "wire-mesh", 2.0)
+        runs = [tray("a", (0, 0), (10000, 0)), tray("b", (0, 0), (-10000, 0)), tray("c", (0, 0), (0, 10000)), low]
+        self.assertEqual(layout.junctions(NODES, runs)["O"]["type"], "tee")
+
     def test_dividers_run_along_a_tray_with_compartments(self):
         split = tray("a", (0, 0), (10000, 0), compartments=(("power", 0.5), ("data", 0.5)))
         plain = tray("a", (0, 0), (10000, 0))
