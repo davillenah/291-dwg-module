@@ -7,7 +7,7 @@ names and imports. A port copies the idea once into `src/`, adapted to this stru
 
 | Folder | Origin | Pending port |
 |---|---|---|
-| `epc-291/plan/` | `harness/src/engines/cad/draw/src/epc_draw/plan` | CHG-019: tray catalogue, accessories, hardware, junctions, solids, 3D scene (plan geometry of trays, fittings and levels ported to `shared/trays` on 2026-12-17; clash detection ported as `clash-detection`) |
+| `epc-291/plan/` | `harness/src/engines/cad/draw/src/epc_draw/plan` | CHG-019: 3D scene (every `tray_*` file and `wall_bracket.py` ported to `shared/trays` on 2026-12-17; clash detection ported as `clash-detection`) |
 | `epc-291/arch/` | `harness/src/engines/cad/draw/src/epc_draw/arch` | CHG-024: architecture recognition from DXF, SVG, vector PDF and raster sources (`sources/`), walls, corners, openings, door swings, rooms and room names (`recognizers/`) |
 | `epc-291/pv/`, `epc-291/pv-stage/` | `.../epc_draw/pv`, `harness/src/disciplines/electrical_lv/stages/pv_drawings.py`, `harness/tools/build/tray_library_dxf.py` | CHG-022: photovoltaic drawings (diagrams, details, roof, abacus, 3D models for FreeCAD and SolidCraft) |
 | `epc-291/tests/` | `harness/src/engines/cad/draw/tests` | The old tests of the three packages, with the small JSON fixtures they use |

@@ -67,8 +67,11 @@ Counts and spacings are derived, every dimension of the survey is declared. Chec
 - `show` command for the coordinator (CHG-032).
 - Drawings published in the job folder, with PDF and DWG (CHG-033).
 
-## 2026-12-17: plan geometry of trays (CHG-019, fourth slice)
-The tray drawing of EPC-291 (`tray_draw`, `tray_fittings`, `tray_levels`) is now `shared/trays`: straight runs of five
-kinds with supports, twelve fittings, crossings at different heights with the lower run broken, side view and riser.
-Design values the old code assumed (angle of an adjustable elbow, narrow width of a reduction, side height of a vertical
-bend) are now required. Open: catalogue and codes, hardware, 3D solids, and drawing the `cable-routing` trays with it.
+## 2026-12-17: the tray system of EPC-291 (CHG-019, fourth slice)
+Every tray file of EPC-291 is now `shared/trays`: the plan view (straight runs of five kinds with supports, twelve
+fittings, crossings at different heights, side view, riser), the catalogue rules, our own codes and bilingual names,
+the 3D meshes of ladder, perforated, solid, wire-mesh and channel trays with elbows, vertical bend, tee, cross,
+central and side reducers, end cap, splice, divider and covers, the supports and fasteners, the library of 107 parts
+per size and the wall brackets. Compared with EPC-291 the library gives the same parts with the same geometry.
+Design values the old code assumed are required or moved to the drawing sizes (pending review). DXF R12 3D faces
+added. Open: compartments, 3D scene, and drawing the `cable-routing` trays with it.

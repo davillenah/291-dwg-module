@@ -1,7 +1,17 @@
-"""Cable trays drawn as plain lines: straight runs, fittings and runs at different heights.
+"""Cable trays: every kind (ladder, perforated, solid, wire-mesh, channel) with its fittings, covers, supports and
+fasteners, in plan (lines) and in 3D (meshes), with our own codes and bilingual names.
 
-Ported from EPC-291 (`epc_draw.plan.tray_draw`, `tray_fittings`, `tray_levels`, ADR 0006, CHG-019). Pure geometry: every
-size arrives as an argument in drawing units, nothing is read from files, and the caller draws the lines.
+Ported from EPC-291 (`epc_draw.plan.tray_*` and `wall_bracket`, ADR 0006, CHG-019). Pure geometry: sizes arrive as
+arguments; the catalogue and the drawing sizes kept in `data/` are a reference pending review, and a project may give
+its own.
+
+    path, plan, fittings, levels   plan view: runs, supports, fittings, crossings, side view, riser
+    catalogue, codes               catalogue rules, own codes and names
+    solid, junction                3D trays of every kind, reducers, covers, tee and cross
+    hardware, accessories          3D supports and fasteners
+    library                        every part of the system for one size, one solid each
+    brackets                       wall brackets found on the nearest wall within reach
+    drawing                        meshes written as DXF 3D faces, in millimetres
 """
 from drawingharness.shared.trays.fittings import FITTINGS, fitting_lines
 from drawingharness.shared.trays.levels import break_under, crossings, profile, riser

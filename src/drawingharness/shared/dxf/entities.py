@@ -17,6 +17,15 @@ def polyline(layer, points, closed):
     return pairs + [(0, "SEQEND"), (8, layer)]
 
 
+def face(layer, corners):
+    """A 3D face of three or four corners (x, y, z); a triangle repeats its last corner, as R12 requires."""
+    points = list(corners) + [corners[-1]] * (4 - len(corners))
+    pairs = [(0, "3DFACE"), (8, layer)]
+    for i, (x, y, z) in enumerate(points):
+        pairs += [(10 + i, x), (20 + i, y), (30 + i, z)]
+    return pairs
+
+
 HALIGN = {"start": 0, "middle": 1, "end": 2}
 
 
