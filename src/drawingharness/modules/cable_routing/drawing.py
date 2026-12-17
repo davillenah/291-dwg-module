@@ -1,10 +1,15 @@
-"""The network as DXF (real size, millimetres) and as a PNG coloured by fill. Drawing only."""
+"""The network as DXF (real size, millimetres) and as a PNG coloured by fill, and, when the project gives how its trays
+look, every tray drawn as what it is and the 3D model of the trays and conduits with the sections cut through it.
+Drawing only."""
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
+from drawingharness.modules.cable_routing import layout  # noqa: E402
+from drawingharness.shared import scene3d  # noqa: E402
 from drawingharness.shared.dxf import DxfDocument  # noqa: E402
+from drawingharness.shared.trays import TraySizes, catalogue, junction, solid  # noqa: E402
 
 MM = 1000.0
 ROLES = {"tray": "plan.electrical-tray", "conduit": "plan.electrical-conduit"}
@@ -13,12 +18,45 @@ NODE_ROLES = {"board": "plan.electrical-board", "box": "plan.electrical-box", "p
 STATUS = {"ok": "#27ae60", "near": "#e67e22", "over": "#c0392b", None: "#95a5a6"}
 
 
-def dxf(catalog, font, nodes, stretches, containers, labels, text_m):
+def tray_width_mm(stretch, sized, sizing):
+    """The width a tray is drawn with: the size adopted, or the narrowest size when it carries nothing."""
+    return sized[stretch.id].size[0] if stretch.id in sized else min(w for w, _ in sizing.tray_sizes)
+
+
+def trays_of(p, containers):
+    """The tray stretches as `layout.Tray`, in millimetres."""
+    at = {n.id: (n.x_m * MM, n.y_m * MM) for n in p.nodes}
+    sized = {c.stretch: c for c in containers}
+    return [layout.Tray(s.id, s.start, s.end, at[s.start], at[s.end], tray_width_mm(s, sized, p.sizing), p.tray_kind_of(s),
+                        p.z_of(s), s.compartments) for s in p.stretches if s.kind == "tray"]
+
+
+def _real_trays(doc, p, containers, crossings):
+    at = {n.id: (n.x_m * MM, n.y_m * MM) for n in p.nodes}
+    sizes = trays_sizes(p)
+    runs = trays_of(p, containers)
+    drawn = layout.plan(at, runs, sizes)
+    for lines in layout.broken(drawn, runs, crossings, p.trays.crossing_clearance_mm).values():
+        for a, b in lines:
+            doc.line(ROLES["tray"], a, b)
+    for a, b in drawn["fittings"]:
+        doc.line(ROLES["tray"], a, b)
+
+
+def trays_sizes(p):
+    return TraySizes(**p.trays.sizes_mm)
+
+
+def dxf(catalog, font, p, containers, labels, crossings=()):
+    nodes, stretches, text_m = p.nodes, p.stretches, p.text_height_m
     doc, text = DxfDocument(catalog, font), text_m * MM
     at = {n.id: (n.x_m * MM, n.y_m * MM) for n in nodes}
+    if p.trays:
+        _real_trays(doc, p, containers, crossings)
     for s in stretches:
         a, b = at[s.start], at[s.end]
-        doc.line(ROLES[s.kind], a, b)
+        if not (p.trays and s.kind == "tray"):
+            doc.line(ROLES[s.kind], a, b)
         if s.id in labels:
             doc.text("plan.plan-tag", ((a[0] + b[0]) / 2 + text, (a[1] + b[1]) / 2 + text), text, labels[s.id])
     for n in nodes:
@@ -53,3 +91,78 @@ def preview(nodes, stretches, containers, text, path):
     figure.savefig(path, dpi=150)
     plt.close(figure)
     return path
+
+
+MESH_KEYS = ("rail", "rung", "rung_thick", "rung_pitch", "foot", "curl", "lip", "jog", "slot_pitch", "slot", "slot_height",
+             "floor_margin", "hole_pitch", "hole", "wire", "wire_pitch", "joint", "bolt")
+
+
+def _mesh_sizes(rail_m, width_mm):
+    """The detail sizes of the 3D tray parts: the reference kept with the harness (pending review)."""
+    ladder = catalogue.ladder(catalogue.reference_sizes()["ladder"], catalogue.reference_catalogue(), rail_m * MM, width_mm)
+    return {k: ladder[k + "_m"] for k in MESH_KEYS}
+
+
+def _placed(mesh, at, u, z):
+    """A mesh made along +x at the origin, turned to `u` and moved to the plan point `at` (m) at height `z`."""
+    return {"vertices": [[at[0] + x * u[0] - y * u[1], at[1] + x * u[1] + y * u[0], z + h] for x, y, h in mesh["vertices"]],
+            "faces": mesh["faces"]}
+
+
+def _junction_mesh(j, rail_m, sizes_mm, z):
+    """The 3D piece of a tee, cross or reducer, placed as the plan places it."""
+    radius = sizes_mm.radius / MM
+    if j["type"] in ("tee", "cross"):
+        width = j["width"] / MM
+        p = _mesh_sizes(rail_m, j["width"])
+        arm = layout.trim(j, sizes_mm) / MM
+        mesh = junction.junction_mesh(j["kind"], width, rail_m, p, arm, radius, (1,) if j["type"] == "tee" else (-1, 1))
+        u = (-j["u"][0], -j["u"][1])  # the 3D tee has its branch to +y, the plan one to -y
+    else:
+        big, small, length = j["big"] / MM, j["small"] / MM, j["big"] / MM
+        p = _mesh_sizes(rail_m, j["big"])
+        mesh = solid.join(solid.tray_mesh([(-1.5 * length, 0, 0), (-0.5 * length, 0, 0)], big, rail_m, p, j["kind"]),
+                          solid.reducer_mesh((-0.5 * length, 0, 0), (0.5 * length, 0, 0), (big, small), rail_m, p, j["kind"]),
+                          solid.tray_mesh([(0.5 * length, 0, 0), (1.5 * length, 0, 0)], small, rail_m, p, j["kind"]))
+        u = j["u"]
+    if mesh is None:  # wire-mesh and channel trays have no one-piece junction
+        return None
+    return _placed(mesh, (j["at"][0] / MM, j["at"][1] / MM), u, z)
+
+
+def _tray_solids(p, containers):
+    """Every run of trays between its fittings, with its bends, and every fitting, as solids at their heights."""
+    at = {n.id: (n.x_m * MM, n.y_m * MM) for n in p.nodes}
+    sizes_mm, rail_m = trays_sizes(p), p.trays.rail_height_mm / MM
+    runs = {t.id: t for t in trays_of(p, containers)}
+    drawn = layout.plan(at, list(runs.values()), sizes_mm)
+    found = []
+    for ids, points in drawn["runs"]:
+        t = runs[ids[0]]
+        path = [(x / MM, y / MM, t.z_m) for x, y in points]
+        item = solid.solid(t.id, "+".join(ids), path, ROLES["tray"], t.width / MM, rail_m, _mesh_sizes(rail_m, t.width),
+                           sizes_mm.radius / MM + t.width / MM / 2, 0.0, t.kind)
+        found.append(dict(item, discipline="electrical"))
+    for node, j in drawn["junctions"].items():
+        z = next(runs[i].z_m for i in drawn["owner"] if node in (runs[i].start, runs[i].end))
+        mesh = _junction_mesh(j, rail_m, sizes_mm, z) if j["type"] in ("tee", "cross", "reducer") else None
+        if mesh:
+            found.append({"id": f"{node}:{j['type']}", "tag": "", "kind": "tray_fitting", "discipline": "electrical",
+                          "level": "", "layer": ROLES["tray"], "mesh": mesh})
+    return found
+
+
+def model(p, containers):
+    """The 3D scene of the trays and conduits, in metres: each run of trays of its kind and size at its height, with its
+    bends and fittings, each conduit a tube of its diameter."""
+    at = {n.id: (n.x_m, n.y_m) for n in p.nodes}
+    sized = {c.stretch: c for c in containers}
+    solids = _tray_solids(p, containers)
+    for s in p.stretches:
+        if s.kind == "tray":
+            continue
+        diameter = (sized[s.id].size[0] if s.id in sized else p.sizing.conduit_mm[0]) / MM
+        path = [(*at[s.start], p.z_of(s)), (*at[s.end], p.z_of(s))]
+        solids.append({"id": s.id, "tag": s.id, "kind": "conduit", "discipline": "electrical", "level": "",
+                       "layer": ROLES["conduit"], "mesh": scene3d.swept(path, "round", diameter)})
+    return scene3d.scene(solids)

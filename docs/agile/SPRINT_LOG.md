@@ -75,3 +75,13 @@ central and side reducers, end cap, splice, divider and covers, the supports and
 per size and the wall brackets. Compared with EPC-291 the library gives the same parts with the same geometry.
 Design values the old code assumed are required or moved to the drawing sizes (pending review). DXF R12 3D faces
 added. Open: compartments, 3D scene, and drawing the `cable-routing` trays with it.
+
+## 2026-12-17: trays drawn as they are in `cable-routing`, 3D scene and compartments (CHG-019, fifth slice)
+`shared/scene3d` ports the 3D scene of EPC-291: merging of scenes, groups by discipline, OBJ, 3D DXF, and sections cut
+on a plane with the cut solids tagged by size and level and what lies beyond. `cable-routing` takes an optional
+`trays` block (kind, height, rail height, plan drawing sizes, crossing clearance and minimum gap): each tray stretch is
+then drawn at its real width with rungs or slots, joined runs bend with elbows, nodes get a tee, cross or reducer, and
+the lower of two crossing trays is broken under the upper one. A tray may be split into compartments; each is sized
+and reported, its dividers drawn, and a circuit that names none is an open matter, as is a crossing with less gap
+than asked. With trays the module also writes the 3D model (DXF and OBJ) and the sections the project asks for.
+Projects without `trays` keep the single-line drawing. The example office building now uses it.

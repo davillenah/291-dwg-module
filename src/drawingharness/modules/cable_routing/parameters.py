@@ -1,11 +1,18 @@
-"""The network the person draws (nodes and stretches), the way each circuit must go, and the sizes the project buys."""
-from dataclasses import dataclass
+"""The network the person draws (nodes and stretches), the way each circuit must go, and the sizes the project buys.
+
+Optional, for drawing the trays as what they are: `trays` (kind, height, rail height and drawing sizes of the trays, and
+the clearances of a crossing), per stretch its `tray_kind`, `z_m` and `compartments`, per route its `compartment`, and
+the `sections` cut through the 3D model.
+"""
+from dataclasses import dataclass, field
 
 from drawingharness.core.errors import ParameterError
 from drawingharness.core.parameters import ParameterReader
 
 NODE_KINDS = ("board", "box", "plenum", "point")
 STRETCH_KINDS = ("tray", "conduit")
+TRAY_KINDS = ("ladder", "perforated", "solid", "wire-mesh", "channel")
+DRAWING_KEYS = ("lip", "rung_pitch", "rung_width", "slot_pitch", "slot_length", "wire_pitch", "radius", "joint_pitch")
 
 
 @dataclass(frozen=True)
@@ -23,6 +30,9 @@ class Stretch:
     start: str
     end: str
     kind: str
+    tray_kind: str = ""  # empty: the kind of `trays`
+    z_m: float = None  # height of the axis; None: the height of `trays`
+    compartments: tuple = ()  # ((id, share of the width), ...) from left to right walking from start to end
 
 
 @dataclass(frozen=True)
@@ -31,6 +41,28 @@ class Route:
     start: str
     end: str
     via: tuple
+    compartment: str = ""
+
+
+@dataclass(frozen=True)
+class TrayDrawing:
+    """How trays are drawn: their kind and height by default, their rail height, the drawing sizes (mm) and the
+    clearance around an upper tray and the least gap between two trays that cross."""
+    kind: str
+    z_m: float
+    rail_height_mm: float
+    sizes_mm: dict
+    crossing_clearance_mm: float
+    crossing_min_gap_mm: float
+
+
+@dataclass(frozen=True)
+class Section:
+    name: str
+    axis: str
+    at_m: float
+    look: str
+    depth_m: float = None
 
 
 @dataclass(frozen=True)
@@ -52,6 +84,14 @@ class Parameters:
     routes: tuple
     sizing: Sizing
     text_height_m: float
+    trays: TrayDrawing = None  # None: the network is drawn as lines, with no 3D model
+    sections: tuple = field(default_factory=tuple)
+
+    def z_of(self, stretch):
+        return stretch.z_m if stretch.z_m is not None else self.trays.z_m
+
+    def tray_kind_of(self, stretch):
+        return stretch.tray_kind or self.trays.kind
 
 
 def _choice(reader, key, allowed):
@@ -87,23 +127,75 @@ def _sizing(r):
                   {k: float(v) for k, v in fill.items()}, r.number("near_ratio", minimum=0, maximum=1))
 
 
+def _compartments(r):
+    items = r.raw("compartments", [])
+    if not items:
+        return ()
+    if not isinstance(items, list):
+        raise ParameterError(f"{r._where('compartments')}: expected a list")
+    found = []
+    for i, item in enumerate(items):
+        c = ParameterReader(item, f"{r._where('compartments')}[{i}]")
+        found.append((c.text("id"), c.number("share", minimum=0.01, maximum=1)))
+    if len({c[0] for c in found}) != len(found) or abs(sum(c[1] for c in found) - 1) > 1e-6:
+        raise ParameterError(f"{r._where('compartments')}: give each compartment once, with shares that add up to 1")
+    return tuple(found)
+
+
+def _stretch(r):
+    kind = _choice(r, "kind", STRETCH_KINDS)
+    tray_kind = _choice(r, "tray_kind", TRAY_KINDS) if "tray_kind" in r.data else ""
+    z = r.number("z_m", minimum=0) if "z_m" in r.data else None
+    compartments = _compartments(r)
+    if compartments and kind != "tray":
+        raise ParameterError(f"{r._where('compartments')}: only a tray has compartments")
+    return Stretch(r.text("id"), r.text("from"), r.text("to"), kind, tray_kind, z, compartments)
+
+
+def _trays(reader):
+    if "trays" not in reader.data:
+        return None
+    r = reader.section("trays")
+    sizes = r.section("drawing_mm")
+    return TrayDrawing(_choice(r, "kind", TRAY_KINDS), r.number("z_m", minimum=0), r.number("rail_height_mm", minimum=1),
+                       {k: float(sizes.number(k, minimum=0.1)) for k in DRAWING_KEYS},
+                       r.number("crossing_clearance_mm", minimum=0), r.number("crossing_min_gap_mm", minimum=0))
+
+
+def _sections(reader, trays):
+    items = reader.raw("sections", [])
+    if items and trays is None:
+        raise ParameterError("cable-routing.sections: a section needs the 3D model, give `trays` first")
+    found = []
+    for i, item in enumerate(items or []):
+        r = ParameterReader(item, f"cable-routing.sections[{i}]")
+        found.append(Section(r.text("name"), _choice(r, "axis", ("x", "y")), r.number("at_m"), _choice(r, "look", ("+", "-")),
+                             r.number("depth_m", minimum=0.01) if "depth_m" in r.data else None))
+    if len({s.name for s in found}) != len(found):
+        raise ParameterError("cable-routing.sections: a section name appears twice")
+    return tuple(found)
+
+
 def parse(raw):
     reader = ParameterReader(raw, "cable-routing")
     nodes = tuple(_node(r) for r in _items(reader, "nodes"))
     ids = {n.id for n in nodes}
     if len(ids) != len(nodes):
         raise ParameterError("cable-routing.nodes: a node appears twice")
-    stretches = tuple(Stretch(r.text("id"), r.text("from"), r.text("to"), _choice(r, "kind", STRETCH_KINDS)) for r in _items(reader, "stretches"))
+    stretches = tuple(_stretch(r) for r in _items(reader, "stretches"))
     for s in stretches:
         if {s.start, s.end} - ids:
             raise ParameterError(f"cable-routing.stretches: {s.id} joins a node that does not exist")
         if s.start == s.end:
             raise ParameterError(f"cable-routing.stretches: {s.id} starts and ends at the same node")
-    routes = tuple(Route(r.text("circuit"), r.text("from"), r.text("to"), tuple(r.raw("via", []))) for r in _items(reader, "routes"))
+    routes = tuple(Route(r.text("circuit"), r.text("from"), r.text("to"), tuple(r.raw("via", [])), r.text("compartment", ""))
+                   for r in _items(reader, "routes"))
     for route in routes:
         if {route.start, route.end, *route.via} - ids:
             raise ParameterError(f"cable-routing.routes: circuit {route.circuit} names a node that does not exist")
     if len({r.circuit for r in routes}) != len(routes):
         raise ParameterError("cable-routing.routes: a circuit appears twice")
+    trays = _trays(reader)
     return Parameters(reader.text("drawing_code"), nodes, stretches, routes,
-                      _sizing(ParameterReader(reader.raw("sizing"), "cable-routing.sizing")), reader.number("text_height_m", minimum=0.01))
+                      _sizing(ParameterReader(reader.raw("sizing"), "cable-routing.sizing")), reader.number("text_height_m", minimum=0.01),
+                      trays, _sections(reader, trays))

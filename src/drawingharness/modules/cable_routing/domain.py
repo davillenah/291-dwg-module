@@ -3,11 +3,15 @@
 Ported from EPC-291 (`epc_draw.plan.routing`, `sizing`, `occupancy`, ADR 0006): the shortest way from the origin to the
 destination through the declared stops; a conduit carries one circuit and is blocked for the others, a tray takes them
 all; a plenum adds its height once to every circuit that goes through it. Each container takes the smallest size whose
-free section holds its cables within the fill limit.
+free section holds its cables within the fill limit; a tray split into compartments takes the smallest size in which
+every compartment holds its own cables within the limit, over its share of the width. Two trays that cross in plan
+without meeting at a node must be far enough apart in height.
 """
 import heapq
 import math
 from dataclasses import dataclass
+
+from drawingharness.shared import trays
 
 
 @dataclass(frozen=True)
@@ -30,6 +34,23 @@ class Container:
     used_pct: float
     limit_pct: float
     status: str  # ok, near, over (even the largest size does not hold them)
+    compartments: tuple = ()  # ((id, circuits, used %), ...) of a tray split into compartments
+
+
+@dataclass(frozen=True)
+class Crossing:
+    upper: str
+    lower: str
+    at_m: tuple
+    gap_m: float
+    ok: bool
+
+
+@dataclass(frozen=True)
+class Misplaced:
+    circuit: str
+    stretch: str
+    compartment: str  # the compartment the circuit asked for, empty when none
 
 
 def lengths(nodes, stretches):
@@ -119,20 +140,84 @@ def size_container(kind, cables, sizing):
     return options[-1], used_area / section(options[-1]) * 100, limit, False
 
 
-def containers(stretches, nodes, results, cables_of, sizing):
+def size_compartments(shares, cables, sizing):
+    """The smallest tray in which every compartment holds its cables: (size, [used % each], limit %, fits).
+
+    `shares` are the shares of the width, `cables` the diameters in each compartment, in the same order."""
+    limit = sizing.tray_fill_pct
+
+    def used(size):
+        return [sum(_area(d) for d in group) / (size[0] * share * size[1]) * 100 for share, group in zip(shares, cables)]
+
+    for size in sizing.tray_sizes:
+        if max(used(size)) <= limit:
+            return size, used(size), limit, True
+    return sizing.tray_sizes[-1], used(sizing.tray_sizes[-1]), limit, False
+
+
+def _sorted_into(stretch, circuits, compartment_of):
+    """The cables of each compartment of a tray, and the circuits that name no compartment of it."""
+    names = [c for c, _ in stretch.compartments]
+    groups = {c: [] for c in names}
+    misplaced = []
+    for circuit in circuits:
+        wanted = compartment_of.get(circuit, "")
+        if wanted not in groups:
+            misplaced.append(Misplaced(circuit, stretch.id, wanted))
+            continue
+        groups[wanted].append(circuit)
+    return groups, misplaced
+
+
+def _compartment_container(s, length, circuits, compartment_of, cables_of, sizing):
+    groups, misplaced = _sorted_into(s, circuits, compartment_of)
+    shares = [share for _, share in s.compartments]
+    cables = [[d for c in groups[name] for d in cables_of[c]] for name, _ in s.compartments]
+    chosen, used, limit, fits = size_compartments(shares, cables, sizing)
+    worst = max(used)
+    status = "over" if not fits else "near" if worst > limit * sizing.near_ratio else "ok"
+    detail = tuple((name, tuple(groups[name]), round(u, 1)) for (name, _), u in zip(s.compartments, used))
+    container = Container(s.id, s.kind, round(length, 3), circuits, tuple(d for group in cables for d in group), chosen,
+                          round(worst, 1), limit, status, detail)
+    return container, misplaced
+
+
+def containers(stretches, nodes, results, cables_of, sizing, compartment_of=None):
     """Every stretch that carries circuits, with its cables and the size that holds them."""
     size = lengths(nodes, stretches)
     carried = {}
     for r in results:
         for sid in r.stretches:
             carried.setdefault(sid, []).append(r.circuit)
-    found = []
+    found, misplaced = [], []
     for s in stretches:
         circuits = tuple(carried.get(s.id, ()))
         if not circuits:
+            continue
+        if s.compartments:
+            container, wrong = _compartment_container(s, size[s.id], circuits, compartment_of or {}, cables_of, sizing)
+            found.append(container)
+            misplaced += wrong
             continue
         cables = tuple(d for c in circuits for d in cables_of[c])
         chosen, used, limit, fits = size_container(s.kind, cables, sizing)
         status = "over" if not fits else "near" if used > limit * sizing.near_ratio else "ok"
         found.append(Container(s.id, s.kind, round(size[s.id], 3), circuits, cables, chosen, round(used, 1), limit, status))
+    return tuple(found), tuple(misplaced)
+
+
+def crossings(nodes, stretches, z_of, min_gap_m):
+    """Every pair of trays that cross in plan without sharing a node, with the gap between their heights."""
+    at = {n.id: (n.x_m, n.y_m) for n in nodes}
+    runs = [s for s in stretches if s.kind == "tray"]
+    found = []
+    for i, a in enumerate(runs):
+        for b in runs[i + 1:]:
+            if {a.start, a.end} & {b.start, b.end}:
+                continue
+            pa = [(*at[a.start], z_of(a)), (*at[a.end], z_of(a))]
+            pb = [(*at[b.start], z_of(b)), (*at[b.end], z_of(b))]
+            for c in trays.crossings(pa, pb, min_gap_m):
+                upper, lower = (a, b) if c["upper"] == "a" else (b, a)
+                found.append(Crossing(upper.id, lower.id, tuple(round(v, 3) for v in c["at"]), round(c["gap"], 3), c["ok"]))
     return tuple(found)
