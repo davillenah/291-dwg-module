@@ -33,6 +33,25 @@ class DrawnTest(unittest.TestCase):
         self.assertEqual(size(D.pieces_mesh([piece], {}, 40, axes=(2, 0, 1))), [0.01, 0.04, 0.01])
         self.assertEqual(size(D.pieces_mesh([piece], {}, 40, axes=(0, 1, 2))), [0.01, 0.01, 0.04])
 
+    def test_a_web_stands_along_x_between_its_sides(self):
+        self.assertEqual(size(D.pieces_mesh([dict(SQUARE, k="side", y=[0, 1.5])], {})), [0.01, 0.0015, 0.01])
+
+
+class CutTest(unittest.TestCase):
+    def stretch(self, x0, x1):
+        ring = [x0, 0, x1, 0, x1, 50, x0, 50]
+        return {"k": "prism", "r": [ring], "t": [0, 1, 2, 0, 2, 3], "z": [0, 1.5], "x": [x0, x1], "b": [0, 50]}
+
+    def test_stretches_past_the_cut_go_and_the_one_it_falls_in_is_plain(self):
+        pieces = [self.stretch(0, 100), self.stretch(100, 200), self.stretch(200, 300),
+                  dict(SQUARE, k="extrude", len=300)]
+        out = D.cut(pieces, 150)
+        stretches = [p for p in out if "x" in p]
+        self.assertEqual([p["x"] for p in stretches], [[0, 100], [100, 150]])
+        self.assertTrue(stretches[1]["plain"])
+        self.assertEqual([p["len"] for p in out if p["k"] == "extrude"], [150])
+        self.assertEqual(size(D.pieces_mesh(out, {}))[0], 0.15)
+
 
 class ViewsTest(unittest.TestCase):
     def test_a_cut_keeps_the_lines_up_to_it_and_closes_it(self):
