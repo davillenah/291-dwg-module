@@ -3,12 +3,11 @@ from pathlib import Path
 
 from drawingharness.core.errors import ProjectError
 from drawingharness.core.installation import DIMENSIONS
-from drawingharness.core.project import DEFAULT_SYSTEM, PROJECT_FILE
-from drawingharness.core.storage import read_json, write_json, write_text
+from drawingharness.core.project import DEFAULT_SYSTEM, PENDING_FILE, PROJECT_FILE, Project
+from drawingharness.core.storage import read_json
 
 # sections kept when another project is the model: wording, not design values
 WORDING = ("output_text", "clause_options")
-PENDING_FILE = "pending-data.md"
 
 
 def blank(value):
@@ -53,28 +52,28 @@ def create(directory, project_id, modules, inputs, discipline="drawing", transla
     directory = Path(directory)
     if directory.exists() and any(directory.iterdir()):
         raise ProjectError(f"{directory}: the directory is not empty")
-    write_json(directory / PROJECT_FILE, dict(id=project_id, discipline=discipline, system_type=system_type,
+    Project.write_document(directory, dict(id=project_id, discipline=discipline, system_type=system_type,
                                               modules=list(modules), publish={}))
     missing = []
     for module_id in modules:
-        write_json(directory / "inputs" / f"{module_id}.json", inputs[module_id])
+        Project.write_inputs(directory, module_id, inputs[module_id])
         missing += pending(inputs[module_id], module_id)
     for (language, module_id), overlay in (translations or {}).items():
-        write_json(directory / "inputs" / "i18n" / language / f"{module_id}.json", overlay)
+        Project.write_translation(directory, language, module_id, overlay)
     lines = ["# Data to fill in", "", "Review also the wording kept in `output_text`.", ""]
     lines += _installation_lines()
-    write_text(directory / PENDING_FILE, "\n".join(lines + [f"- [ ] `{p}`" for p in missing]) + "\n")
+    Project.write_pending(directory, "\n".join(lines + [f"- [ ] `{p}`" for p in missing]) + "\n")
     return len(missing)
 
 
 def from_project(directory, source):
     """Blank copy of an existing project: modules and wording are kept; assets, cache and publishing are not."""
     source = Path(source)
-    model = read_json(source / PROJECT_FILE)
+    model = Project.read_document(source)
     modules = model["modules"]
-    inputs = {m: blank(read_json(source / "inputs" / f"{m}.json")) for m in modules}
+    inputs = {m: blank(read_json(Project.inputs_file(source, m))) for m in modules}
     translations = {}
-    for path in source.glob("inputs/i18n/*/*.json"):
+    for path in Project.translation_files(source):
         text = read_json(path).get("output_text")
         if path.stem in modules and text is not None:
             translations[(path.parent.name, path.stem)] = dict(output_text=text)

@@ -5,9 +5,10 @@ them is its own business.
 """
 from pathlib import Path
 
-from drawingharness.core import questionnaire
 from drawingharness.core.errors import ProjectError
-from drawingharness.core.project import PROJECT_FILE, Project
+from drawingharness.core.hidden import INTERNAL
+from drawingharness.core.project import Project
+from drawingharness.core import questionnaire
 from drawingharness.core.storage import read_json
 
 SUBJECTS = ("project", "questions", "answers", "requests")
@@ -20,29 +21,24 @@ def read(subject, directory):
 
 
 def _project(directory):
-    file = directory / PROJECT_FILE
+    file = Project.document_file(directory)
     if not file.is_file():
-        raise ProjectError(f"{directory.resolve()} is not a project: {file} does not exist")
-    data = read_json(file)
-    if not isinstance(data, dict):
-        raise ProjectError(f"{file}: the project file must be a JSON object")
+        raise ProjectError(f"{file}: no project file")
+    data = Project.read_document(directory)
     return {"id": data.get("id"), "discipline": data.get("discipline")}
 
 
 def _questions(directory):
-    path = directory / questionnaire.FOLDER / questionnaire.QUESTIONS
-    return read_json(path) if path.is_file() else None
+    return questionnaire.recorded(directory)[0]
 
 
 def _answers(directory):
-    path = directory / questionnaire.FOLDER / questionnaire.ANSWERS
-    return read_json(path) if path.is_file() else None
+    return questionnaire.recorded(directory)[1]
 
 
 def _requests(directory):
     """Every distinct request of the last run, as ``{"discipline": ..., "requests": [...]}``."""
-    _project(directory)
-    path = Project.load(directory).build_path / "exchange.json"
+    path = directory / INTERNAL / "build" / "exchange.json"
     if not path.is_file():
         return None
     data = read_json(path)

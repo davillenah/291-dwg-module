@@ -25,6 +25,7 @@ class ShowTest(unittest.TestCase):
 
     def test_nothing_recorded_answers_none(self):
         self.write_project()
-        for subject in ("questions", "answers", "requests"):
+        for subject in ("questions", "requests"):
             with self.subTest(subject=subject):
                 self.assertIsNone(show.read(subject, self.project))
+        self.assertEqual({}, show.read("answers", self.project))  # no answers saved: an empty object, as in every harness

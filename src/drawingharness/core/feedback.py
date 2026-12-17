@@ -6,9 +6,9 @@ until no module asks for anything else.
 from dataclasses import asdict, dataclass
 
 from drawingharness.core.errors import FeedbackError
-from drawingharness.core.storage import read_json, write_json
+from drawingharness.core.project import DECISIONS_FILE, Project
+from drawingharness.core.storage import read_json
 
-DECISIONS_FILE = "decisions.json"
 MAX_ITERATIONS = 5
 
 
@@ -70,10 +70,8 @@ class DesignLedger:
             inputs = read_json(path)
             previous = current_value(inputs, proposal.path)
             assign(inputs, proposal.path, proposal.value)
-            write_json(path, inputs)
+            Project.write_inputs(self.project.directory, proposal.module, inputs)
             self._record(dict(asdict(proposal), date=date, requested_by=requester, previous=previous))
 
     def _record(self, entry):
-        path = self.project.directory / DECISIONS_FILE
-        history = read_json(path) if path.exists() else []
-        write_json(path, history + [entry])
+        Project.record_decision(self.project.directory, entry)
