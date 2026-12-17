@@ -10,6 +10,7 @@ its own.
     solid, junction                3D trays of every kind, reducers, covers, tee and cross
     hardware, accessories          3D supports and fasteners
     library                        every part of the system for one size, one solid each
+    models                         our own models measured from a CAD library: 507 parts of six lines, one solid each
     brackets                       wall brackets found on the nearest wall within reach
     drawing                        meshes written as DXF 3D faces, in millimetres
 """

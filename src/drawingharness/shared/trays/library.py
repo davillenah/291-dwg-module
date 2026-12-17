@@ -6,6 +6,7 @@ the supports (wall, heavy and adjustable brackets, trapeze hanger, threaded rod,
 mounting plates, clamps) and the fasteners (bolts, nut, washer, coupler).
 
     pieces(width_m, height_m, catalogue=None, sizes=None, gauge="", finish="") -> [piece]
+    part_mesh(kind, fitting, width_m, height_m, **sizes)  -> mesh of one fitting or cover at any size
 
 `catalogue` and `sizes` default to the extract kept with the harness (`data/`, pending review); a project may give
 its own. A piece: id, code, name, group (tray, support, fastener), layer role, path and mesh, in metres.
@@ -205,3 +206,17 @@ def pieces(width_m=0.3, height_m=0.09, catalogue=None, sizes=None, gauge="", fin
     s = _Set(catalogue or C.reference_catalogue(), sizes or C.reference_sizes(), height_m, width_m, gauge, finish)
     return (_trays(width_m, height_m, s) + _covers(width_m, height_m, s) + _supports(width_m, height_m, s)
             + _fasteners(s) + _accessories(width_m, height_m, s))
+
+
+def part_mesh(kind, fitting, width_m, height_m, **sizes):
+    """The mesh of one fitting or cover of `kind` at any width and height; `sizes` change sizes of the library
+    (`adjustable_elbow_deg`, `reduction_ratio`, `straight_m`, `leg_m`...) for this part only."""
+    s = _Set(C.reference_catalogue(), C.reference_sizes(), height_m, width_m, "", "")
+    s.q = dict(s.q, **sizes)
+    covered = {cover: fitting for fitting, cover in COVERS.items()}
+    if fitting in covered:
+        axes = _cover_axes(s, covered[fitting], width_m)
+        return join(*[cover_mesh(axis, width_m, height_m, dict(s.p, **s.cover)) for axis in axes])
+    if fitting not in FITTINGS:
+        raise ParameterError(f"tray fitting {fitting!r} has no builder; use one of: {', '.join(FITTINGS + tuple(covered))}")
+    return _fitting(kind, width_m, height_m, s, fitting)

@@ -206,6 +206,153 @@
     "en": "Articulated union",
     "es": "Unión articulada"
    }
+  },
+  "elbow30": {
+   "code": "C30",
+   "name": {
+    "en": "Horizontal elbow 30°",
+    "es": "Curva plana 30°"
+   }
+  },
+  "elbow60": {
+   "code": "C60",
+   "name": {
+    "en": "Horizontal elbow 60°",
+    "es": "Curva plana 60°"
+   }
+  },
+  "vertical_up": {
+   "code": "CVS",
+   "name": {
+    "en": "Vertical bend, rising",
+    "es": "Curva vertical ascendente"
+   }
+  },
+  "vertical_down": {
+   "code": "CVB",
+   "name": {
+    "en": "Vertical bend, falling",
+    "es": "Curva vertical descendente"
+   }
+  },
+  "link": {
+   "code": "ESL",
+   "name": {
+    "en": "Link of a vertical bend",
+    "es": "Eslabón de curva vertical"
+   }
+  },
+  "branch": {
+   "code": "DER",
+   "name": {
+    "en": "Branch",
+    "es": "Derivación"
+   }
+  },
+  "branch_universal": {
+   "code": "DEU",
+   "name": {
+    "en": "Universal branch",
+    "es": "Derivación universal"
+   }
+  },
+  "funnel_parallel": {
+   "code": "EMB",
+   "name": {
+    "en": "Funnel, parallel",
+    "es": "Embudo paralelo"
+   }
+  },
+  "funnel_perpendicular": {
+   "code": "EMP",
+   "name": {
+    "en": "Funnel, perpendicular",
+    "es": "Embudo perpendicular"
+   }
+  },
+  "panel_entry": {
+   "code": "ACO",
+   "name": {
+    "en": "Entry into a board",
+    "es": "Acometida a tablero"
+   }
+  },
+  "end_reduction": {
+   "code": "RFN",
+   "name": {
+    "en": "End reduction",
+    "es": "Reducción final"
+   }
+  },
+  "reduction_left": {
+   "code": "RIZ",
+   "name": {
+    "en": "Left reducer",
+    "es": "Reducción izquierda"
+   }
+  },
+  "reduction_right": {
+   "code": "RDE",
+   "name": {
+    "en": "Right reducer",
+    "es": "Reducción derecha"
+   }
+  },
+  "reduction_plate": {
+   "code": "RPL",
+   "name": {
+    "en": "Reducing plate",
+    "es": "Placa de reducción"
+   }
+  },
+  "floor_solid": {
+   "code": "PCI",
+   "name": {
+    "en": "Solid floor of a ladder",
+    "es": "Piso ciego de escalera"
+   }
+  },
+  "floor_perforated": {
+   "code": "PPE",
+   "name": {
+    "en": "Perforated floor of a ladder",
+    "es": "Piso perforado de escalera"
+   }
+  },
+  "base_union": {
+   "code": "UBA",
+   "name": {
+    "en": "Union to a base",
+    "es": "Unión a base"
+   }
+  },
+  "cover_vertical_up": {
+   "code": "TCVS",
+   "name": {
+    "en": "Cover of a rising vertical bend",
+    "es": "Tapa de curva vertical ascendente"
+   }
+  },
+  "cover_vertical_down": {
+   "code": "TCVB",
+   "name": {
+    "en": "Cover of a falling vertical bend",
+    "es": "Tapa de curva vertical descendente"
+   }
+  },
+  "cover_funnel_parallel": {
+   "code": "TEMB",
+   "name": {
+    "en": "Cover of a parallel funnel",
+    "es": "Tapa de embudo paralelo"
+   }
+  },
+  "cover_funnel_perpendicular": {
+   "code": "TEMP",
+   "name": {
+    "en": "Cover of a perpendicular funnel",
+    "es": "Tapa de embudo perpendicular"
+   }
   }
  },
  "hardware": {
@@ -315,6 +462,111 @@
     "name": {
      "en": "Universal mounting plate",
      "es": "Placa universal de montaje"
+    }
+   },
+   "support_universal": {
+    "code": "SUN",
+    "name": {
+     "en": "Universal support",
+     "es": "Soporte universal"
+    }
+   },
+   "support_underfloor": {
+    "code": "SBP",
+    "name": {
+     "en": "Underfloor support",
+     "es": "Soporte bajo piso"
+    }
+   },
+   "support_box": {
+    "code": "SCJ",
+    "name": {
+     "en": "Support of a box",
+     "es": "Soporte de caja"
+    }
+   },
+   "bracket_wall": {
+    "code": "MPA",
+    "name": {
+     "en": "Wall bracket",
+     "es": "Ménsula de pared"
+    }
+   },
+   "bracket_heavy": {
+    "code": "MRE",
+    "name": {
+     "en": "Heavy bracket",
+     "es": "Ménsula reforzada"
+    }
+   },
+   "bracket_simple": {
+    "code": "MSI",
+    "name": {
+     "en": "Simple bracket",
+     "es": "Soporte simple"
+    }
+   },
+   "bracket_strut": {
+    "code": "MPF",
+    "name": {
+     "en": "Bracket on a strut",
+     "es": "Soporte de perfil"
+    }
+   },
+   "bracket_strut_double": {
+    "code": "MPD",
+    "name": {
+     "en": "Bracket on a double strut",
+     "es": "Soporte de perfil doble"
+    }
+   },
+   "trapeze_bar": {
+    "code": "BTR",
+    "name": {
+     "en": "Trapeze bar",
+     "es": "Barra de trapecio"
+    }
+   },
+   "angle90": {
+    "code": "ANG",
+    "name": {
+     "en": "90° angle",
+     "es": "Ángulo a 90°"
+    }
+   },
+   "outlet_box": {
+    "code": "CJT",
+    "name": {
+     "en": "Socket outlet box",
+     "es": "Caja de toma corriente"
+    }
+   },
+   "flat_bar": {
+    "code": "PLB",
+    "name": {
+     "en": "Flat bar",
+     "es": "Platabanda"
+    }
+   },
+   "strut_splice": {
+    "code": "UPF",
+    "name": {
+     "en": "Strut splice",
+     "es": "Unión de perfil"
+    }
+   },
+   "strut_clamp": {
+    "code": "GPF",
+    "name": {
+     "en": "Strut suspension clamp",
+     "es": "Grampa de suspensión de perfil"
+    }
+   },
+   "nipple": {
+    "code": "NIP",
+    "name": {
+     "en": "Nipple",
+     "es": "Niple"
     }
    }
   }
