@@ -2,8 +2,10 @@
 
 Trays that meet at a node are joined: two in line with the same width and kind run through; two at an angle make one
 run with a bend of the inside radius; two in line with different widths meet at a central reducer; three (two in line
-and one square to them) at a tee; four square to each other at a cross. Any other meeting is left as the stretches
-drawn up to the node. The dividers of a tray split into compartments run along it, and where two trays cross in plan
+and one square to them) at a tee; four square to each other at a cross. The two in line of a tee or a cross are of one
+kind, the fitting's; a branch may be of another kind (a perforated branch off a ladder trunk joins the arm of the
+ladder tee). A tray at another height than most of those at the node passes by and takes no part in the fitting. Any
+other meeting is left as the stretches drawn up to the node. The dividers of a tray split into compartments run along it, and where two trays cross in plan
 the lower one is broken under the upper one.
 """
 import math
@@ -61,20 +63,24 @@ def _two(node, pair):
 
 
 def _many(pairs):
-    """A tee or a cross: (main direction u, the branches) or None."""
-    kinds = {t.kind for t, _ in pairs}
-    if len(kinds) != 1:
-        return None
+    """A tee or a cross: (main direction u, the kind of the two in line) or None."""
     dirs = [u for _, u in pairs]
     for i, u in enumerate(dirs):
         mains = [j for j, v in enumerate(dirs) if j != i and _opposite(u, v)]
         rest = [v for j, v in enumerate(dirs) if j != i and j not in mains]
-        if mains and all(_square(u, v) for v in rest):
+        if mains and all(_square(u, v) for v in rest) and pairs[i][0].kind == pairs[mains[0]][0].kind:
             branch = (u[1], -u[0])  # the branch of a tee goes to the right of u (-y of the fitting)
             if len(pairs) == 3 and _opposite(rest[0], branch):
                 u = (-u[0], -u[1])
-            return u
+            return u, pairs[i][0].kind
     return None
+
+
+def _at_one_height(items):
+    """The trays at the height most of them have (the first such height in their order)."""
+    heights = [t.z_m for t in items]
+    z = max(heights, key=heights.count)
+    return [t for t in items if t.z_m == z]
 
 
 def junctions(node_at, trays_):
@@ -84,15 +90,16 @@ def junctions(node_at, trays_):
         for n in (t.start, t.end):
             meeting.setdefault(n, []).append(t)
     found = {}
-    for node, items in meeting.items():
+    for node, every in meeting.items():
+        items = _at_one_height(every)
         pairs = [(t, _away(t, node)[0]) for t in items]
         kind = None
         if len(items) == 2:
             kind = _two(node, pairs)
         elif len(items) in (3, 4):
-            u = _many(pairs)
-            if u:
-                kind = {"type": "tee" if len(items) == 3 else "cross", "u": u, "kind": items[0].kind,
+            main = _many(pairs)
+            if main:
+                kind = {"type": "tee" if len(items) == 3 else "cross", "u": main[0], "kind": main[1],
                         "width": max(t.width for t in items)}
         found[node] = dict(kind or {"type": "open"}, at=node_at[node])
     return found
