@@ -7,8 +7,10 @@
 
 A model: line, part, the sizes its name gives (width_mm, rail_mm, angle_deg, gauge...), the measured extents of its
 views (front_mm, plan_mm, side_mm, bottom_mm) and notes on views that disagree or were drawn in metres. The `shape`
-of a piece is "parametric" when one of our builders draws the part at the model's sizes, and "envelope" when the part
-is shown by the box of its measured views until a builder is written for it. Maker names and codes are not kept.
+of a piece is "parametric" when one of our builders draws the part at the model's sizes and the solid fits the measured
+views (`fits`); otherwise "outline", the measured outline of its plan view (tray parts: a floor and walls; covers and
+plates: a slab) or of its front view (supports and fasteners) extruded to the measured size (`data/outlines.json`);
+"envelope", the box of the measured views, only for a part whose views draw nothing. Maker names and codes are not kept.
 """
 import json
 from functools import lru_cache
@@ -18,6 +20,7 @@ from drawingharness.core.errors import ParameterError
 from drawingharness.shared.trays import accessories as A
 from drawingharness.shared.trays import codes
 from drawingharness.shared.trays import hardware as H
+from drawingharness.shared.trays import outline as O
 from drawingharness.shared.trays.catalogue import reference_sizes
 from drawingharness.shared.trays.library import ROLES, part_mesh
 
@@ -29,8 +32,18 @@ BENDS = {"elbow30": "elbow_adjustable", "elbow60": "elbow_adjustable", "elbow_ad
          "cover_vertical_up": "cover_link", "cover_vertical_down": "cover_link"}
 BUILT = ("straight", "elbow90", "elbow45", "tee", "cross", "reduction_central", "divider", "splice", "cover",
          "cover_elbow90", "cover_elbow45", "cover_tee", "cover_cross") + tuple(BENDS)
+CARRY = ("straight", "elbow90", "elbow45", "elbow30", "elbow60", "elbow_adjustable", "tee", "cross", "branch",
+         "branch_universal", "funnel_parallel", "funnel_perpendicular", "panel_entry", "end_reduction", "reduction_central",
+         "reduction_right", "reduction_left", "vertical_up", "vertical_down", "link")
 MM = 1000.0
 INCH_MM = 25.4
+TOLERANCE = (3.0, 0.02)  # mm and fraction: a solid fits a measured size within the larger of the two
+
+
+@lru_cache(maxsize=1)
+def outlines():
+    """The measured outlines of the plan and front views, by our code: {code: {"plan": [x0, y0, ...], "front": [...]}}."""
+    return json.loads((Path(__file__).with_name("data") / "outlines.json").read_text(encoding="utf-8"))["outlines"]
 
 
 @lru_cache(maxsize=1)
@@ -105,16 +118,25 @@ def _variant(m):
     return ""
 
 
+def _near_any(value, sizes, within=2.0):
+    return any(abs(value - s) <= within for s in sizes)
+
+
 def _envelope_mm(m):
     """(x, y, z) of the box the measured views give: plan across and along, front height."""
     plan, front, side = m.get("plan_mm"), m.get("front_mm"), m.get("side_mm") or m.get("bottom_mm")
     x, y = plan if plan else (front[0] if front else side[0], side[0] if side and front else 0.0)
     z = front[1] if front else (side[1] if side else min(x, y))
+    if front and plan and not _near_any(front[0], plan) and _near_any(front[1], plan):
+        z = front[0]  # the front view was drawn turned: its width is the height
     return [max(v, 1.0) for v in (x, y, z)]
 
 
 def _tray_mesh(m):
     w, h = m["width_mm"] / MM, height_mm(m) / MM
+    if m["line"] == "wire-mesh":  # the measured sizes are over the wires: our builder adds the wire outside
+        wire = reference_sizes()["ladder"]["wire_m"]
+        w, h = w - wire, h - wire
     sizes = {}
     if m["part"] in ("elbow30", "elbow60", "elbow_adjustable") and m.get("angle_deg"):
         sizes["adjustable_elbow_deg"] = m["angle_deg"]
@@ -161,6 +183,49 @@ def _inches(text):
     return int(top) / int(bottom) * INCH_MM
 
 
+def extents_mm(mesh):
+    """(x, y, z) size of a mesh in metres, given in mm."""
+    return [round((max(v[k] for v in mesh["vertices"]) - min(v[k] for v in mesh["vertices"])) * MM, 1) for k in range(3)]
+
+
+def fits(mesh, m):
+    """True when the solid has the measured plan (either way round) and height of the model, within TOLERANCE."""
+    x, y, z = extents_mm(mesh)
+    want = _envelope_mm(m)
+
+    def near(a, b):
+        return abs(a - b) <= max(TOLERANCE[0], TOLERANCE[1] * b)
+    across = all(near(a, b) for a, b in zip(sorted((x, y)), sorted(want[:2])))
+    return across and near(z, want[2])
+
+
+def _turned(mesh):
+    """The mesh turned a quarter about z: x and y swapped (and the faces turned back outwards)."""
+    return {"vertices": [[y, x, z] for x, y, z in mesh["vertices"]], "faces": [list(reversed(f)) for f in mesh["faces"]]}
+
+
+def _candidates(m, found):
+    """Solids from the measured outlines, the most telling first: the plan of a tray part, else the side and the front
+    views standing (either way round), then the plan as a slab."""
+    x, y, z = (v / MM for v in _envelope_mm(m))
+    views = {v: [(a / MM, b / MM) for a, b in O.pairs(found[v])] for v in ("plan", "front", "side") if v in found}
+    if "plan" in views and m["line"] in TRAY_LINES:
+        wall = reference_sizes()["library"]["outline_wall_m"]
+        yield O.tub(views["plan"], z, wall, floor=m["line"] != "ladder") if m["part"] in CARRY else O.prism(views["plan"], z)
+    for view in ("side", "front"):
+        if view in views:
+            yield O.standing(views[view], y)
+            yield _turned(O.standing(views[view], x))
+    if "plan" in views:
+        yield O.prism(views["plan"], z)
+
+
+def _outline_mesh(m, code):
+    """The first solid from the measured outlines that fits the measured views; the first one when none fits."""
+    made = list(_candidates(m, outlines().get(code, {})))
+    return next((mesh for mesh in made if fits(mesh, m)), made[0] if made else None)
+
+
 def piece(m):
     """One model as a solid: our code and name, the group and layer role, its shape and mesh in metres."""
     item = code_of(m)
@@ -169,10 +234,12 @@ def piece(m):
     else:
         group = "tray" if m["line"] in TRAY_LINES else GROUPS[m["line"]]
         mesh = _support_mesh(m) if group != "tray" else None
-    shape = "parametric" if mesh else "envelope"
+    shape = "parametric"
+    if mesh is None or not fits(mesh, m):
+        mesh, shape = _outline_mesh(m, item["code"]), "outline"
     if mesh is None:
         x, y, z = (v / MM for v in _envelope_mm(m))
-        mesh = H.block((x / 2, 0.0, z / 2), (x, y, z))
+        mesh, shape = H.block((x / 2, 0.0, z / 2), (x, y, z)), "envelope"
     return {"id": item["code"], "code": item["code"], "name": item["name"], "group": group, "layer": ROLES[group],
             "kind": "tray_part", "line": m["line"], "part": m["part"], "shape": shape, "notes": m.get("notes", []),
             "mesh": mesh}

@@ -3,6 +3,7 @@ import unittest
 
 from drawingharness.core.errors import ParameterError
 from drawingharness.shared.trays import models as M
+from drawingharness.shared.trays import outline as O
 
 KEYS = {"part", "width_mm", "small_width_mm", "rail_mm", "angle_deg", "gauge", "variant", "type", "size", "size_mm",
         "width_from_mm", "width_to_mm", "thread_inch", "profile", "length_mm", "front_mm", "plan_mm", "side_mm",
@@ -51,14 +52,16 @@ class ModelDataTest(unittest.TestCase):
 
 
 class ModelSolidTest(unittest.TestCase):
-    def test_every_model_gives_a_solid(self):
-        shapes = {"parametric": 0, "envelope": 0}
+    def test_every_model_is_a_solid_that_fits_its_measured_views(self):
+        shapes = {"parametric": 0, "outline": 0}
         for m in M.models():
             p = M.piece(m)
             self.assertTrue(p["mesh"]["vertices"] and p["mesh"]["faces"], p["code"])
+            self.assertTrue(all(len(f) in (3, 4) for f in p["mesh"]["faces"]), p["code"])
+            self.assertTrue(M.fits(p["mesh"], m), (p["code"], M.extents_mm(p["mesh"]), M._envelope_mm(m)))
             shapes[p["shape"]] += 1
         self.assertEqual(sum(shapes.values()), 507)
-        self.assertGreater(shapes["parametric"], shapes["envelope"])
+        self.assertGreater(shapes["parametric"], 30)
 
     def test_a_tray_is_built_at_its_measured_width_height_and_length(self):
         p = M.piece(M.find("perforated", "straight", width_mm=100))
@@ -66,30 +69,74 @@ class ModelSolidTest(unittest.TestCase):
         self.assertAlmostEqual(extent(p["mesh"], 0), 3.0, places=2)
         self.assertAlmostEqual(extent(p["mesh"], 2), 0.049, places=2)
         ladder = M.piece(M.find("ladder", "straight", width_mm=300, rail_mm=90))
-        self.assertEqual(ladder["code"], "BN-ESC-300x90-18")
+        self.assertEqual((ladder["code"], ladder["shape"]), ("BN-ESC-300x90-18", "parametric"))
         self.assertAlmostEqual(extent(ladder["mesh"], 2), 0.09, places=2)
+        wire = M.piece(M.find("wire-mesh", "straight", width_mm=100))
+        self.assertEqual((wire["shape"], M.extents_mm(wire["mesh"])), ("parametric", [3000.0, 100.0, 80.0]))
 
-    def test_bends_take_their_angle_and_reducers_their_narrow_width(self):
+    def test_mitred_fittings_have_the_measured_short_footprint(self):
+        elbow = M.piece(M.find("perforated", "elbow90", width_mm=100))
+        self.assertEqual((elbow["code"], elbow["shape"]), ("BN-PER-C90-100x49", "outline"))
+        self.assertEqual(M.extents_mm(elbow["mesh"]), [176.0, 175.6, 49.1])
+        cross = M.piece(M.find("perforated", "cross", width_mm=100))
+        self.assertEqual(M.extents_mm(cross["mesh"])[:2], [250.2, 250.2])
+
+    def test_a_front_view_drawn_turned_gives_the_height_of_the_rail(self):
+        tee = M.piece(M.find("ladder", "tee", width_mm=150, rail_mm=115))
+        self.assertIn("front view drawn turned", tee["notes"])
+        self.assertAlmostEqual(M.extents_mm(tee["mesh"])[2], 115.2, places=1)
+
+    def test_bends_and_reducers_keep_their_own_sizes(self):
         e30 = M.piece(M.find("ladder", "elbow30", width_mm=300, rail_mm=90))
         e60 = M.piece(M.find("ladder", "elbow60", width_mm=300, rail_mm=90))
-        self.assertLess(extent(e30["mesh"], 1), extent(e60["mesh"], 1))
+        self.assertLess(extent(e30["mesh"], 0), extent(e60["mesh"], 0))
         left = M.piece(M.find("ladder", "reduction_left", width_mm=600, small_width_mm=300, rail_mm=90))
-        right = M.piece(M.find("ladder", "reduction_right", width_mm=600, small_width_mm=300, rail_mm=90))
         self.assertEqual(left["code"], "BN-ESC-RIZ-600x90-18-R300")
-        ys = lambda p: sum(v[1] for v in p["mesh"]["vertices"]) / len(p["mesh"]["vertices"])
-        self.assertAlmostEqual(ys(left), -ys(right), places=6)
+        self.assertEqual(M.extents_mm(left["mesh"])[1:], [450.8, 90.0])
 
-    def test_a_part_without_a_builder_is_the_box_of_its_measured_views(self):
+    def test_a_part_without_a_builder_is_its_measured_outline(self):
         p = M.piece(M.find("perforated", "panel_entry", width_mm=100))
-        self.assertEqual(p["shape"], "envelope")
-        self.assertEqual([round(extent(p["mesh"], a) * 1000, 1) for a in range(3)], [95.0, 150.0, 25.1])
+        self.assertEqual(p["shape"], "outline")
+        self.assertEqual(M.extents_mm(p["mesh"]), [95.8, 150.8, 25.1])
+        bracket = M.piece(M.find("supports", "bracket_heavy", size_mm=130))
+        self.assertEqual((bracket["shape"], bracket["layer"]), ("outline", "plan.mechanical-support"))
+        self.assertEqual(M.extents_mm(bracket["mesh"]), [135.4, 45.0, 107.8])
+
+    def test_outlines_are_keyed_by_our_own_codes_only(self):
+        self.assertEqual(set(M.outlines()), {M.code_of(m)["code"] for m in M.models()})
 
     def test_supports_and_rods_take_their_sizes(self):
         rod = M.piece(M.find("accessories", "rod", thread_inch="3/8"))
-        self.assertEqual((rod["code"], rod["shape"], rod["group"]), ("SB-VR-3-8", "parametric", "fastener"))
-        self.assertAlmostEqual(min(extent(rod["mesh"], a) for a in range(3)), 0.0095, places=3)
-        trapeze = M.piece(M.find("supports", "trapeze", size_mm=300))
-        self.assertEqual((trapeze["shape"], trapeze["layer"]), ("parametric", "plan.mechanical-support"))
+        self.assertEqual((rod["code"], rod["group"]), ("SB-VR-3-8", "fastener"))
+        strut = M.piece(M.models("strut", "strut")[0])
+        self.assertEqual(strut["shape"], "parametric")
+
+
+class OutlineSolidTest(unittest.TestCase):
+    SQUARE = [(0, 0), (2, 0), (2, 2), (0, 2)]
+    ELL = [(0, 0), (3, 0), (3, 1), (1, 1), (1, 3), (0, 3)]
+
+    def test_caps_are_cut_into_triangles_that_cover_the_outline(self):
+        triangles = O.triangulate(self.ELL)
+        self.assertEqual(len(triangles), 4)
+        self.assertAlmostEqual(sum(O.area([self.ELL[i] for i in t]) for t in triangles), 5.0)
+
+    def test_a_prism_is_closed_every_edge_shared_by_two_faces(self):
+        mesh = O.prism(self.ELL, 1.0)
+        edges = {}
+        for f in mesh["faces"]:
+            for a, b in zip(f, f[1:] + f[:1]):
+                edges[frozenset((a, b))] = edges.get(frozenset((a, b)), 0) + 1
+        self.assertEqual(set(edges.values()), {2})
+
+    def test_a_tub_has_walls_and_its_floor_only_when_asked(self):
+        with_floor, rails = O.tub(self.SQUARE, 1.0, 0.1), O.tub(self.SQUARE, 1.0, 0.1, floor=False)
+        self.assertEqual(len(with_floor["vertices"]) - len(rails["vertices"]), 8)
+        self.assertLessEqual(max(v[0] for v in rails["vertices"]), 2.0)
+
+    def test_a_front_view_stands_up(self):
+        mesh = O.standing(self.SQUARE, 0.5)
+        self.assertEqual([round(max(v[k] for v in mesh["vertices"]), 6) for k in range(3)], [2, 0.5, 2])
 
 
 if __name__ == "__main__":
