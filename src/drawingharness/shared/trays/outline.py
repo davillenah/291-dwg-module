@@ -4,6 +4,8 @@
     tub(points, height, wall)       a tray part: a floor and walls of thickness `wall` standing on every edge of the outline
                                     (`floor=False`: the walls only, as the rails of a ladder part)
     standing(points, depth)         the outline of a front view (x across, z up), from y = 0 to `depth`
+    clip_x(points, limit)           the part of a polygon with x at most `limit` (a straight cut short)
+    overlap(a, b, eps)              whether two plan polygons share area (touching along an edge is not overlap)
 
 The caps are cut into triangles (ear clipping), so every face has three or four corners, as the other meshes.
 """
@@ -98,3 +100,64 @@ def standing(points, depth):
 def pairs(flat):
     """[x0, y0, x1, y1, ...] as [(x0, y0), (x1, y1), ...]."""
     return list(zip(flat[0::2], flat[1::2]))
+
+
+def clip_x(points, limit):
+    """The part of a polygon with x at most `limit` (Sutherland-Hodgman against one half-plane)."""
+    out = []
+    for a, b in zip(points, points[1:] + points[:1]):
+        a_in, b_in = a[0] <= limit, b[0] <= limit
+        if a_in:
+            out.append(tuple(a))
+        if a_in != b_in:
+            t = (limit - a[0]) / (b[0] - a[0])
+            out.append((limit, a[1] + (b[1] - a[1]) * t))
+    return out
+
+
+def _cross(o, a, b):
+    return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])
+
+
+def _segment_distance(p, a, b):
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    span = dx * dx + dy * dy
+    t = 0.0 if span == 0 else max(0.0, min(1.0, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / span))
+    return ((p[0] - a[0] - t * dx) ** 2 + (p[1] - a[1] - t * dy) ** 2) ** 0.5
+
+
+def strictly_inside(p, ring, eps):
+    """Whether `p` lies inside the polygon and farther than `eps` from its boundary."""
+    edges = list(zip(ring, ring[1:] + ring[:1]))
+    if any(_segment_distance(p, a, b) <= eps for a, b in edges):
+        return False
+    inside = False
+    for a, b in edges:
+        if (a[1] > p[1]) != (b[1] > p[1]) and p[0] < a[0] + (p[1] - a[1]) * (b[0] - a[0]) / (b[1] - a[1]):
+            inside = not inside
+    return inside
+
+
+def _crossing(a, b, c, d, eps):
+    """Whether the segments a-b and c-d cross each other at a point inside both (not at an end, not along)."""
+    d1, d2, d3, d4 = _cross(c, d, a), _cross(c, d, b), _cross(a, b, c), _cross(a, b, d)
+    scale = eps * max(abs(b[0] - a[0]) + abs(b[1] - a[1]), abs(d[0] - c[0]) + abs(d[1] - c[1]), 1e-12)
+    return ((d1 > scale and d2 < -scale) or (d1 < -scale and d2 > scale)) and \
+        ((d3 > scale and d4 < -scale) or (d3 < -scale and d4 > scale))
+
+
+def _samples(ring):
+    """Points that show the area of a polygon: its corners, the middles of its edges and of its triangles."""
+    pts = _clean(ring)
+    found = list(pts) + [((a[0] + b[0]) / 2, (a[1] + b[1]) / 2) for a, b in zip(pts, pts[1:] + pts[:1])]
+    found += [tuple(sum(pts[k][j] for k in tri) / 3 for j in (0, 1)) for tri in triangulate(pts)]
+    return found
+
+
+def overlap(a, b, eps=1e-6):
+    """Whether two plan polygons share area: their edges cross, or a point of one lies inside the other farther than
+    `eps` from its edge. Polygons that only touch do not overlap."""
+    edges_a, edges_b = list(zip(a, a[1:] + a[:1])), list(zip(b, b[1:] + b[:1]))
+    if any(_crossing(p, q, r, s, eps) for p, q in edges_a for r, s in edges_b):
+        return True
+    return any(strictly_inside(p, b, eps) for p in _samples(a)) or any(strictly_inside(p, a, eps) for p in _samples(b))

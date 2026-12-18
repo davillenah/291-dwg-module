@@ -1,6 +1,7 @@
 """A tray network built from our measured models, as an installer builds it (research R-001 to R-007 in knowledge/).
 
     ports(model)                         -> [(x, y, dx, dy)] mm: the open ends of a model in its own plan, outward
+    reducer_ports(model)                 -> the two ends of a central reducer, the wide end first
     assemble(nodes, runs, rules, above)  -> [solid]: fittings at the nodes, straights between them, trapezes under
     plan_boxes(solids)                   -> the plan boxes of the trays of a tier, for the rods of the tier below
     rules()                              -> the rules kept with the harness (pending review)
@@ -12,7 +13,8 @@ tray; `rules` {"straight_m", "shortest_cut_m", "support_span_m", "support_from_f
 the cut length. A node where two runs meet at a right angle takes an elbow, three a tee, four a cross, two in line of
 different widths a central reducer; a run of another line joins the arm of the fitting. A trapeze stands under the
 tray (the top of its strut at the underside), its rods outside the rails, up to the slab: one near each end of every
-fitting and at most one span apart.
+fitting and at most one span apart. A change of width closer to a fitting than the fitting's arm and the reducer can
+take moves away from it, so the reducer starts where the arm ends and never sits inside the fitting.
 """
 import math
 
@@ -112,7 +114,7 @@ def _solid(ident, m, kind, mesh, plan):
             "discipline": "electrical", "level": "", "layer": ROLES["tray"], "mesh": mesh, "plan": plan}
 
 
-def _reducer_ports(m):
+def reducer_ports(m):
     """A central reducer: its two ends (y = 0 and the far side), outward, the wide end first."""
     ring = O.pairs(M.outlines()[M.code_of(m)["code"]]["plan"])
     Y = max(p[1] for p in ring)
@@ -151,7 +153,7 @@ def _fitting(node, at, legs):
     """The fitting of a node, placed: (solid, {run id: where the run starts, metres})."""
     part, main, sizes = _choice(legs)
     m = _model(main["line"], part, main["width_mm"], main.get("rail_mm"), **sizes)
-    found = _reducer_ports(m) if part.startswith("reduction") else ports(m, len(legs))
+    found = reducer_ports(m) if part.startswith("reduction") else ports(m, len(legs))
     centre = _centre(found)
     angle = _wide_turn(found, legs) if part.startswith("reduction") else _fit_turn(found, [u for _, u in legs])
     if angle is None:
@@ -262,15 +264,54 @@ def plan_boxes(solids):
     return boxes
 
 
-def assemble(nodes, runs, rules, above=()):
-    """Fittings at the nodes, the straights between them and the trapezes under them, as solids in metres; the rods
-    clear the plan boxes `above` of the trays of a tier above (`plan_boxes`)."""
+def _legs(nodes, runs):
+    """{node: [(run, outward unit direction)]}."""
     legs = {}
     for r in runs:
         (x0, y0), (x1, y1) = nodes[r["from"]], nodes[r["to"]]
         d = math.hypot(x1 - x0, y1 - y0)
         legs.setdefault(r["from"], []).append((r, ((x1 - x0) / d, (y1 - y0) / d)))
         legs.setdefault(r["to"], []).append((r, ((x0 - x1) / d, (y0 - y1) / d)))
+    return legs
+
+
+def _reach(node, at, items, run_id):
+    """How far from its node a fitting's port for `run_id` lies (metres); 0 where the runs just run on."""
+    if len(items) == 1 or _choice(items) is None:
+        return 0.0
+    return math.dist(at, _fitting(node, at, items)[1][run_id])
+
+
+def _clear_reducers(nodes, runs):
+    """The nodes with every in-line change of width moved off the fitting next to it, so the reducer starts where the
+    fitting's arm ends (a change of width inside the arm of a fitting would put the reducer inside it)."""
+    nodes = dict(nodes)
+    for _ in range(len(runs)):
+        legs, moved = _legs(nodes, runs), False
+        for r in runs:
+            for near, far in ((r["from"], r["to"]), (r["to"], r["from"])):
+                items = legs[far]
+                if len(items) != 2 or _choice(items) is None or _choice(items)[0] != "reduction_central":
+                    continue
+                if len(legs[near]) == 1 or _choice(legs[near]) is None:
+                    continue
+                need = _reach(near, nodes[near], legs[near], r["id"]) + _reach(far, nodes[far], items, r["id"])
+                gap = math.dist(nodes[near], nodes[far])
+                if gap < need - 1e-6:
+                    u = ((nodes[far][0] - nodes[near][0]) / gap, (nodes[far][1] - nodes[near][1]) / gap)
+                    nodes[far] = (nodes[near][0] + u[0] * need, nodes[near][1] + u[1] * need)
+                    moved = True
+        if not moved:
+            return nodes
+    return nodes
+
+
+def assemble(nodes, runs, rules, above=()):
+    """Fittings at the nodes, the straights between them and the trapezes under them, as solids in metres; the rods
+    clear the plan boxes `above` of the trays of a tier above (`plan_boxes`). A change of width that falls within the
+    arm of a fitting moves to the end of the arm."""
+    nodes = _clear_reducers(nodes, runs)
+    legs = _legs(nodes, runs)
     solids, ends = [], {}
     for node, items in legs.items():
         if len(items) == 1 or _choice(items) is None:
@@ -281,5 +322,6 @@ def assemble(nodes, runs, rules, above=()):
         ends.update({(rid, node): at for rid, at in starts.items()})
     for r in runs:
         a, b = ends[(r["id"], r["from"])], ends[(r["id"], r["to"])]
-        solids += _straights(r, a, b, rules) + _supports(r, a, b, rules, above)
+        if math.dist(a, b) > 1e-6:
+            solids += _straights(r, a, b, rules) + _supports(r, a, b, rules, above)
     return solids
