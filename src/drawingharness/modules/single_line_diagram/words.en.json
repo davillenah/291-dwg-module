@@ -8,5 +8,6 @@
   "page": "Page",
   "circuits": "Circuits",
   "all_protected": "Every circuit has a protection device in the data received.",
-  "sheet": "Sheet"
+  "sheet": "Sheet",
+  "line_inside": "Sheet {page} of board {board}: a line runs inside symbol {symbol}; redraw it so it stops at the terminals."
 }

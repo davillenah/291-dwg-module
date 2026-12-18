@@ -6,5 +6,6 @@
   "board": "Board",
   "page": "Page",
   "circuits": "Circuits",
-  "sheet": "Sheet"
+  "sheet": "Sheet",
+  "line_inside": "Sheet {page} of board {board}: a line runs inside symbol {symbol}; redraw it so it stops at the terminals."
 }

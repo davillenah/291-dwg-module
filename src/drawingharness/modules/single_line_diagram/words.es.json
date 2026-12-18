@@ -8,5 +8,6 @@
   "page": "Página",
   "circuits": "Circuitos",
   "all_protected": "Todos los circuitos tienen dispositivo de protección en los datos recibidos.",
-  "sheet": "Lámina"
+  "sheet": "Lámina",
+  "line_inside": "Hoja {page} del tablero {board}: una línea pasa por dentro del símbolo {symbol}; redibujarla para que corte en los bornes."
 }
