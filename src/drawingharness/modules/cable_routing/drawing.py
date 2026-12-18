@@ -65,18 +65,30 @@ def dxf(catalog, font, p, containers, labels, crossings=()):
     return doc.to_bytes()
 
 
-def preview(nodes, stretches, containers, text, path):
+LABELLED = 60  # above this many stretches only boards, boxes and plenums are named, so a large network stays readable
+
+
+def preview(nodes, stretches, containers, text, path, obstacles=()):
     at = {n.id: (n.x_m, n.y_m) for n in nodes}
     status = {c.stretch: c.status for c in containers}
-    figure, axis = plt.subplots(figsize=(11, 6))
+    crowded = len(stretches) > LABELLED
+    figure, axis = plt.subplots(figsize=(16, 9) if crowded else (11, 6))
+    for ob in obstacles:
+        ring = list(ob.outline) + [ob.outline[0]]
+        axis.fill([p[0] for p in ring], [p[1] for p in ring], color="#b8b8b8" if ob.kind == "tray" else "#e0a040", alpha=0.6,
+                  linewidth=0)
     for s in stretches:
         (x1, y1), (x2, y2) = at[s.start], at[s.end]
-        axis.plot([x1, x2], [y1, y2], color=STATUS[status.get(s.id)], linewidth=4 if s.kind == "tray" else 1.5,
+        axis.plot([x1, x2], [y1, y2], color=STATUS[status.get(s.id)], linewidth=(2.5 if crowded else 4) if s.kind == "tray" else 1,
                   linestyle="-" if s.kind == "tray" else "--")
-        axis.annotate(s.id, ((x1 + x2) / 2, (y1 + y2) / 2), textcoords="offset points", xytext=(3, 3), fontsize=7)
+        if not crowded:
+            axis.annotate(s.id, ((x1 + x2) / 2, (y1 + y2) / 2), textcoords="offset points", xytext=(3, 3), fontsize=7)
     for n in nodes:
-        axis.plot(*at[n.id], marker={"board": "s", "box": "D", "plenum": "^", "point": "o"}[n.kind], color="#1f2a44", markersize=7)
-        axis.annotate(n.id, at[n.id], textcoords="offset points", xytext=(4, -10), fontsize=7, color="#1f2a44")
+        if crowded and n.kind == "point":
+            continue
+        axis.plot(*at[n.id], marker={"board": "s", "box": "D", "plenum": "^", "point": "o"}[n.kind], color="#1f2a44",
+                  markersize=4 if crowded else 7)
+        axis.annotate(n.id, at[n.id], textcoords="offset points", xytext=(4, -10), fontsize=6 if crowded else 7, color="#1f2a44")
     handles = [plt.Line2D([], [], color=STATUS[k], linewidth=3, label=text["status"][k]) for k in ("ok", "near", "over")]
     handles += [plt.Line2D([], [], color="#1f2a44", linewidth=4, label=text["kinds"]["tray"]),
                 plt.Line2D([], [], color="#1f2a44", linewidth=1.5, linestyle="--", label=text["kinds"]["conduit"])]
