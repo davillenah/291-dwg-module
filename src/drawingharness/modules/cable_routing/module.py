@@ -1,14 +1,17 @@
 """Plugin facade of the cable routing and raceway sizing."""
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 from drawingharness.contracts.envelope import Output
 from drawingharness.core import language
+from drawingharness.core.errors import ParameterError
 from drawingharness.core.formatting import compact
 from drawingharness.core.module import Module
 from drawingharness.core.storage import read_json
 from drawingharness.modules.cable_routing import domain, drawing, parameters
 from drawingharness.shared import scene3d
+from drawingharness.shared.dxf import reader
+from drawingharness.shared.trays import existing
 from drawingharness.shared.styles import default_catalog
 
 HERE = Path(__file__).parent
@@ -27,6 +30,7 @@ class Results:
     unrouted: tuple  # circuits of the low-voltage design without a route
     misplaced: tuple = ()  # circuits in a tray with compartments that name none of them
     crossings: tuple = ()  # trays that cross in plan at different heights
+    conflicts: tuple = ()  # new trays against what is already built (existing.Conflict)
 
 
 def size_text(container):
@@ -40,6 +44,23 @@ class CableRoutingModule(Module):
     def parse(self, raw):
         return parameters.parse(raw)
 
+    def acquire(self, p, services):
+        """Read the raceways and ladders already built from the DXF of the base, when the project gives it."""
+        if p.existing is None or not p.existing.dxf:
+            return p
+        if services.project_directory is None:
+            raise ParameterError("cable-routing.existing: the project folder is not known")
+        path = services.project_directory / p.existing.dxf
+        try:
+            text = path.read_text(encoding="utf-8", errors="replace")
+        except OSError as error:
+            raise ParameterError(f"cable-routing.existing.dxf: {path} cannot be read ({error.strerror})") from None
+        scale = p.existing.units_per_metre or reader.units_per_metre(text)
+        if not scale:
+            raise ParameterError("cable-routing.existing: the DXF does not say its units: declare units_per_metre")
+        found = existing.select(reader.references(text, scale), p.existing.rules)
+        return replace(p, existing=replace(p.existing, obstacles=p.existing.obstacles + tuple(found)))
+
     def compute(self, p, requirements):
         circuits = {c["id"] for c in requirements["loads.circuits"]}
         feeders = {f["circuit"]: f for f in requirements["feeders.sections"]}
@@ -51,7 +72,19 @@ class CableRoutingModule(Module):
         found, misplaced = domain.containers(p.stretches, p.nodes, results, cables, p.sizing, compartment_of)
         crossed = domain.crossings(p.nodes, p.stretches, p.z_of, p.trays.crossing_min_gap_mm / 1000) if p.trays else ()
         routed = {r.circuit for r in p.routes}
-        return Results(results, found, tuple(sorted(routed - circuits)), tuple(sorted(circuits - routed)), misplaced, crossed)
+        return Results(results, found, tuple(sorted(routed - circuits)), tuple(sorted(circuits - routed)), misplaced, crossed,
+                       self._conflicts(p, found))
+
+    @staticmethod
+    def _conflicts(p, found):
+        """The tray stretches, as bands of the width adopted, against the raceways and ladders already built."""
+        if p.existing is None:
+            return ()
+        at = {n.id: (n.x_m, n.y_m) for n in p.nodes}
+        width = {c.stretch: c.size[0] / 1000 for c in found if c.kind == "tray"}
+        least = p.sizing.tray_sizes[0][0] / 1000 if p.sizing.tray_sizes else 0.0
+        parts = {s.id: existing.band(at[s.start], at[s.end], width.get(s.id, least)) for s in p.stretches if s.kind == "tray"}
+        return tuple(existing.check(parts, p.existing.obstacles, p.existing.gap_m))
 
     def outputs(self, p, r):
         routes = [dict(circuit=x.circuit, found=x.found, length_m=x.length_m, rise_m=x.rise_m, stretches=list(x.stretches))
@@ -89,16 +122,23 @@ class CableRoutingModule(Module):
         found += [("compartment", m["compartment"].format(circuit=x.circuit, stretch=x.stretch)) for x in r.misplaced]
         found += [("crossing", m["crossing"].format(upper=c.upper, lower=c.lower, gap=compact(round(c.gap_m * 1000))))
                   for c in r.crossings if not c.ok]
+        found += [(c.kind, m[c.kind].format(stretch=c.part, obstacle=c.obstacle)) for c in r.conflicts if c.kind in ("on_top", "access")]
         found += [("unrouted", m["unrouted"].format(circuits=", ".join(r.unrouted)))] if r.unrouted else []
         return found
 
     def serialize(self, p, r):
         return dict(routes=[x.__dict__ for x in r.routes], containers=[c.__dict__ for c in r.containers],
                     unknown=list(r.unknown), unrouted=list(r.unrouted), misplaced=[x.__dict__ for x in r.misplaced],
-                    crossings=[c.__dict__ for c in r.crossings])
+                    crossings=[c.__dict__ for c in r.crossings], conflicts=[c.__dict__ for c in r.conflicts])
 
     def blockers(self, p, r):
         return [text for kind, text in self._matters(r, words()) if kind != "unrouted"]
+
+    def warnings(self, p, r):
+        m = words()["matters"]
+        return [m["near"].format(stretch=c.part, obstacle=c.obstacle, gap=compact(round(c.gap_m * 1000))) for c in r.conflicts
+                if c.kind == "near"] + [m["crossing_existing"].format(stretch=c.part, obstacle=c.obstacle) for c in r.conflicts
+                                        if c.kind == "crossing"]
 
     def figures(self, p, r, directory):
         directory = Path(directory)

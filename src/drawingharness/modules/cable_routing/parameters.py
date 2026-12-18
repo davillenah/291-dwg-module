@@ -3,11 +3,16 @@
 Optional, for drawing the trays as what they are: `trays` (kind, height, rail height and drawing sizes of the trays, and
 the clearances of a crossing), per stretch its `tray_kind`, `z_m` and `compartments`, per route its `compartment`, and
 the `sections` cut through the 3D model.
+
+Optional, for keeping new trays off what is already built: `existing` (CHG-052), the raceways of other systems and the
+access ladders of the base plan, read from its DXF (`dxf`, by the project's layers and name patterns) or declared
+(`items`), with the least gap kept beside them.
 """
 from dataclasses import dataclass, field
 
 from drawingharness.core.errors import ParameterError
 from drawingharness.core.parameters import ParameterReader
+from drawingharness.shared.trays.existing import Obstacle
 
 NODE_KINDS = ("board", "box", "plenum", "point")
 STRETCH_KINDS = ("tray", "conduit")
@@ -77,6 +82,16 @@ class Sizing:
 
 
 @dataclass(frozen=True)
+class Existing:
+    """What is already built: the obstacles declared or read from the base DXF, and how they are recognised there."""
+    dxf: str
+    units_per_metre: float  # 0: from the DXF header
+    rules: dict  # tray_layers, tray_names, access_names, largest_m
+    gap_m: float
+    obstacles: tuple = ()
+
+
+@dataclass(frozen=True)
 class Parameters:
     drawing_code: str
     nodes: tuple
@@ -86,6 +101,7 @@ class Parameters:
     text_height_m: float
     trays: TrayDrawing = None  # None: the network is drawn as lines, with no 3D model
     sections: tuple = field(default_factory=tuple)
+    existing: Existing = None
 
     def z_of(self, stretch):
         return stretch.z_m if stretch.z_m is not None else self.trays.z_m
@@ -176,6 +192,37 @@ def _sections(reader, trays):
     return tuple(found)
 
 
+def _texts(reader, key):
+    value = reader.raw(key, [])
+    if not isinstance(value, list) or not all(isinstance(v, str) for v in value):
+        raise ParameterError(f"{reader._where(key)}: expected a list of texts")
+    return tuple(value)
+
+
+def _obstacle(r):
+    points = r.raw("points")
+    if not isinstance(points, list) or len(points) < 3:
+        raise ParameterError(f"{r._where('points')}: expected at least three [x, y] points")
+    return Obstacle(r.text("id"), _choice(r, "kind", ("tray", "access")), tuple((float(x), float(y)) for x, y in points))
+
+
+def _existing(reader):
+    if "existing" not in reader.data:
+        return None
+    r = reader.section("existing")
+    dxf = r.text("dxf", "")
+    items = tuple(_obstacle(ParameterReader(item, f"cable-routing.existing.items[{i}]"))
+                  for i, item in enumerate(r.raw("items", []) or []))
+    rules = {"tray_layers": _texts(r, "tray_layers"), "tray_names": _texts(r, "tray_names"),
+             "access_names": _texts(r, "access_names"), "largest_m": r.number("largest_m", minimum=0.1) if dxf else 0.0}
+    if dxf and not (rules["tray_layers"] or rules["tray_names"] or rules["access_names"]):
+        raise ParameterError("cable-routing.existing: say which layers or block names of the DXF are trays or ladders")
+    if not dxf and not items:
+        raise ParameterError("cable-routing.existing: give the DXF of the base or the items")
+    units = r.number("units_per_metre", minimum=0.001) if "units_per_metre" in r.data else 0.0
+    return Existing(dxf, units, rules, r.number("gap_m", minimum=0), items)
+
+
 def parse(raw):
     reader = ParameterReader(raw, "cable-routing")
     nodes = tuple(_node(r) for r in _items(reader, "nodes"))
@@ -198,4 +245,4 @@ def parse(raw):
     trays = _trays(reader)
     return Parameters(reader.text("drawing_code"), nodes, stretches, routes,
                       _sizing(ParameterReader(reader.raw("sizing"), "cable-routing.sizing")), reader.number("text_height_m", minimum=0.01),
-                      trays, _sections(reader, trays))
+                      trays, _sections(reader, trays), _existing(reader))
