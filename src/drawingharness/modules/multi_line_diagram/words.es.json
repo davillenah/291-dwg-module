@@ -6,5 +6,6 @@
   "board": "Tablero",
   "page": "Página",
   "circuits": "Circuitos",
-  "sheet": "Lámina"
+  "sheet": "Lámina",
+  "line_inside": "Hoja {page} del tablero {board}: una línea pasa por dentro del símbolo {symbol}; redibujarla para que corte en los bornes."
 }

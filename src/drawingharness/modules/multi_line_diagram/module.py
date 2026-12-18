@@ -10,7 +10,7 @@ from drawingharness.core.module import Module
 from drawingharness.core.storage import read_json, write_text
 from drawingharness.knowledge.standards import default_standards
 from drawingharness.modules.multi_line_diagram import domain, parameters
-from drawingharness.shared.diagrams import labels, render
+from drawingharness.shared.diagrams import labels, render, terminals
 from drawingharness.shared.styles import default_catalog
 from drawingharness.shared.symbols import default_library
 from drawingharness.shared.titleblock import load_spec
@@ -106,3 +106,9 @@ class MultiLineDiagramModule(Module):
             (Path(directory) / f"{code}.dxf").write_bytes(dxf)
             written += [Path(directory) / f"{code}.svg", Path(directory) / f"{code}.dxf"]
         return written
+
+    def warnings(self, p, r):
+        """A line still lying inside a symbol after the cut at its terminals (one drawn across it) must be redrawn."""
+        spans, w = terminals.spans(self._symbol_data()), words()
+        return [w["line_inside"].format(board=page.board, page=page.number, symbol=symbol)
+                for page in r.pages for _, symbol in terminals.lines_inside(page.items, spans)]

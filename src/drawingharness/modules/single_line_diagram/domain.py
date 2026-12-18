@@ -3,6 +3,7 @@
 Coordinates are paper millimetres, origin upper left, y down. A symbol is placed by its upper port.
 """
 from drawingharness.core.errors import DiagramError
+from drawingharness.shared.diagrams import terminals
 from drawingharness.shared.diagrams.scene import Line, Page, Place, Text
 
 
@@ -62,7 +63,7 @@ def _page(board, number, total, group, by_device, by_feeder, symbols, mapping, z
     for i, circuit in enumerate(group):
         chain = _chain(circuit, by_device.get(circuit["id"]), by_feeder.get(circuit["id"]), mapping)
         items += _column(circuit, chain, left + (i + 0.5) * layout.circuit_pitch_mm, bus_y, symbols, layout, limit_y)
-    return Page(board["id"], number, total, tuple(c["id"] for c in group), tuple(items))
+    return Page(board["id"], number, total, tuple(c["id"] for c in group), terminals.cut_at_terminals(items, terminals.spans(symbols)))
 
 
 def unprotected(circuits, devices):
