@@ -4,6 +4,7 @@ Coordinates are paper millimetres, origin upper left, y down. A symbol is placed
 """
 from drawingharness.core.errors import DiagramError
 from drawingharness.shared.diagrams import terminals
+from drawingharness.shared.diagrams.devices import by_circuit
 from drawingharness.shared.diagrams.scene import Line, Page, Place, Text
 
 
@@ -80,7 +81,7 @@ def _column(circuit, x0, bus_y, taps, device, cable, data, mapping, available, l
 
 def plan_board(board, circuits, devices, feeders, data, available, mapping, zone, layout, poles_of, bus_count):
     """Pages of one board. ``poles_of`` maps a circuit to its pole count; ``data`` maps symbol ids to ``{"ports", "height"}``."""
-    by_device = {d["circuit"]: d for d in devices if d.get("circuit")}
+    by_device = by_circuit(devices)[0]  # the device fed from outside the circuit, not one at the foot of the machine
     cables = {f["circuit"]: f"{f['section_mm2']:g} mm² {f['material']}" for f in feeders}
     per_page = columns_per_page(zone["width_mm"], layout)
     groups = [circuits[i:i + per_page] for i in range(0, len(circuits), per_page)] or [[]]

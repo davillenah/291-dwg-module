@@ -8,8 +8,12 @@ def _a(value):
 
 def protection_slots(v):
     """Label slots of a protection device: tag, poles, curve and rating, breaking capacity, residual current."""
-    slots = {"tag": v["id"], "poles": f"{v['phases']}P", "rated_current": _a(v["in_a"]), "breaking_capacity": f"{compact(v['icu_ka'])} kA"}
-    if v.get("curve"):
+    slots = {"tag": v["id"], "poles": f"{v['phases']}P"}
+    if v.get("in_a"):
+        slots["rated_current"] = _a(v["in_a"])
+    if v.get("icu_ka"):
+        slots["breaking_capacity"] = f"{compact(v['icu_ka'])} kA"
+    if v.get("curve") and v.get("in_a"):
         slots["curve_rating"] = f"{v['curve']}{compact(v['in_a'])}"
     if v.get("rcd_ma"):
         slots["sensitivity"] = f"{compact(v['rcd_ma'])} mA"

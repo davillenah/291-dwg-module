@@ -30,6 +30,7 @@ class Results:
     unprotected: tuple
     circuit_count: int
     context: dict  # what the drawing basis published and the sheets need
+    unfused: tuple = ()  # pilot lamps not fed through a fuse
 
 
 def stem(prefix, board, number):
@@ -76,7 +77,8 @@ class SingleLineDiagramModule(Module):
             pages += domain.plan_board(board, own, devices, feeders, symbols, self.mapping, requirements["drawing.free_zone"], p.layout,
                                        self._table(p), tuple(self.mapping.get("group_types", ())))
         context = {name: requirements[f"drawing.{name}"] for name in ("sheet_format", "title_block", "free_zone", "identity", "modifications_list")}
-        return Results(tuple(pages), tuple(domain.unprotected(circuits, devices)), len(circuits), context)
+        unfused = domain.unfused(devices, self.mapping.get("pilot_types", ()), self.mapping.get("fuse_types", ()))
+        return Results(tuple(pages), tuple(domain.unprotected(circuits, devices)), len(circuits), context, tuple(unfused))
 
     def outputs(self, p, r):
         title = words()["title"]
@@ -133,7 +135,9 @@ class SingleLineDiagramModule(Module):
         return written
 
     def warnings(self, p, r):
-        """A line still lying inside a symbol after the cut at its terminals (one drawn across it) must be redrawn."""
+        """A line still lying inside a symbol after the cut at its terminals (one drawn across it) must be redrawn; a pilot
+        lamp not fed through a fuse must be."""
         spans, w = terminals.spans(self._symbol_data()), words()
-        return [w["line_inside"].format(board=page.board, page=page.number, symbol=symbol)
-                for page in r.pages for _, symbol in terminals.lines_inside(page.items, spans)]
+        lines = [w["line_inside"].format(board=page.board, page=page.number, symbol=symbol)
+                 for page in r.pages for _, symbol in terminals.lines_inside(page.items, spans)]
+        return lines + [w["pilot_unfused"].format(device=d) for d in r.unfused]

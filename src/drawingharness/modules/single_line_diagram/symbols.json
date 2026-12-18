@@ -1,7 +1,10 @@
 {
  "status": "pending review",
- "note": "Which symbol of the library draws each protection type, the cable and each kind of load; a device with a residual-current function is drawn as an RCBO, or as its device followed by an RCCB (device map of EPC-291). Chosen by the drafter, not by a standard. A device with no circuit is an incomer above the busbar, or a group when its type is a group type (CHG-014).",
- "protection": {"mcb": "lv_mcb", "mccb": "lv_mccb_basic", "fusible_gg": "lv_fuse", "rccb": "lv_rccb", "lbs": "lv_switch_disconnector", "acb": "lv_acb_basic"},
+ "note": "Which symbol of the library draws each protection type, the cable and each kind of load; a device with a residual-current function is drawn as an RCBO, or as its device followed by an RCCB (device map of EPC-291). Chosen by the drafter, not by a standard. A device with no circuit is an incomer above the busbar, or a group when its type is a group type (CHG-014); one fed from above the busbar that feeds no circuit is head equipment, and a device of a circuit fed by another of the same circuit sits at the foot of the machine (CHG-039). Pilot lamps must be fed through a fuse type.",
+ "protection": {"mcb": "lv_mcb", "mccb": "lv_mccb_basic", "fusible_gg": "lv_fuse", "rccb": "lv_rccb", "lbs": "lv_switch_disconnector", "acb": "lv_acb_basic",
+  "pilot_lamp": "lv_pilot_lamp", "spd": "lv_spd_varistor", "meter": "lv_energy_meter_kwh"},
+ "pilot_types": ["pilot_lamp"],
+ "fuse_types": ["fusible_gg"],
  "group_types": ["rccb"],
  "with_residual_current": {"mcb": ["lv_rcbo"], "mccb": ["lv_mccb_basic", "lv_rccb"], "fusible_gg": ["lv_fuse", "lv_rccb"]},
  "cable": "lv_cable_run",
