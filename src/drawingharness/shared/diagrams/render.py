@@ -8,6 +8,8 @@ from html import escape
 from drawingharness.shared.diagrams.scene import Line, Place, Text
 from drawingharness.shared.dxf import DxfDocument
 from drawingharness.shared.dxf.svg_blocks import add_symbol_block
+from drawingharness.shared.symbols.dxf_blocks import add_master_block, master_path
+from drawingharness.shared.symbols.dxf_source import read_dxf
 from drawingharness.shared.titleblock import build_sheet, fill_fields
 
 SYMBOL_ROLES = {"geometry": "sld.diagram", "text": "sld.text"}
@@ -58,10 +60,20 @@ def page_dxf(catalog, spec, library, slots, language, sheet_format, modification
     doc.insert("sld.sheet", "SHEET", (0, height))
     placed = [i for i in items if isinstance(i, Place)]
     for symbol in sorted({i.symbol for i in placed}):
-        add_symbol_block(doc, symbol.upper(), library.markup(symbol), SYMBOL_ROLES, curve_segments, spec.cap_height_ratio)
+        _symbol_block(doc, library, symbol, curve_segments, spec.cap_height_ratio)
     for item in items:
         _entity(doc, library, item, slots, height, spec.cap_height_ratio)
     return doc.to_bytes()
+
+
+def _symbol_block(doc, library, symbol, curve_segments, ratio):
+    """The block of a symbol from its master DXF (ADR 0008); from its SVG only when the library has no master."""
+    record = library.resolve(symbol)
+    master = master_path(record)
+    if master:
+        add_master_block(doc, symbol.upper(), read_dxf(master), master.stem, SYMBOL_ROLES, curve_segments)
+    else:
+        add_symbol_block(doc, symbol.upper(), library.markup(symbol), SYMBOL_ROLES, curve_segments, ratio)
 
 
 def _entity(doc, library, item, slots, height, ratio):
