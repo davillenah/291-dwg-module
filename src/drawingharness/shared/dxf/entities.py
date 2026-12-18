@@ -17,6 +17,15 @@ def polyline(layer, points, closed):
     return pairs + [(0, "SEQEND"), (8, layer)]
 
 
+def solid(layer, corners):
+    """A filled 2D solid of three or four corners, in the order DXF draws them (the third and fourth crossed)."""
+    points = list(corners) + [corners[-1]] * (4 - len(corners))
+    pairs = [(0, "SOLID"), (8, layer)]
+    for i, (x, y) in enumerate(points):
+        pairs += [(10 + i, x), (20 + i, y), (30 + i, 0.0)]
+    return pairs
+
+
 def face(layer, corners):
     """A 3D face of three or four corners (x, y, z); a triangle repeats its last corner, as R12 requires."""
     points = list(corners) + [corners[-1]] * (4 - len(corners))

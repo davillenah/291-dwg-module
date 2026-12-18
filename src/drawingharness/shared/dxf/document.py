@@ -70,6 +70,12 @@ class DxfDocument:
     def polyline(self, role, points, closed=False, block=None):
         self._target(block).append(entities.polyline(self._layer(role), points, closed))
 
+    def solid(self, role, corners, block=None):
+        """A filled 2D solid of three or four corners, in DXF order."""
+        if not 3 <= len(corners) <= 4:
+            raise DxfError(f"a solid has three or four corners, not {len(corners)}")
+        self._target(block).append(entities.solid(self._layer(role), corners))
+
     def face(self, role, corners, block=None):
         """A 3D face of three or four corners."""
         if not 3 <= len(corners) <= 4:
