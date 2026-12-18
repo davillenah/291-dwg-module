@@ -2,6 +2,8 @@
 
     rows(loads, axis, tolerance)               -> the loads grouped in rows along `axis`
     generate(source, loads, obstacles, rules)  -> Network: straight runs, the fittings they make, each load's tap
+    build(nodes, networks, obstacles, rules)   -> (nodes, stretches) of `cable-routing`: the trays of every network
+                                                  generated, split at the taps, and a conduit drop to each load
 
 How an installer lays it out: the loads in line form a row, and each row gets ONE straight run under it; one spine
 square to the rows joins them and the source. The spine may stand at the source, at an end of a row or past the far
@@ -17,6 +19,8 @@ crossing_cost_m, drop_cost (per metre of drop). All are the project's: nothing h
 import math
 from dataclasses import dataclass
 
+from drawingharness.core.errors import ParameterError
+from drawingharness.modules.cable_routing.parameters import Node, Stretch
 from drawingharness.shared.trays import existing
 
 FITTINGS = {2: "elbow", 3: "tee", 4: "cross"}
@@ -222,3 +226,47 @@ def generate(source, loads, obstacles, rules):
             if found and (best is None or found.cost < best.cost - 1e-9):
                 best = found
     return best
+
+
+def _cut_at(runs, points):
+    """The runs cut at every point that lies inside one of them."""
+    pieces = []
+    for a, b in runs:
+        on = sorted({a, b, *(p for p in points if _on(p, a, b))}, key=lambda p: math.dist(a, p))
+        pieces += [(p, q) for p, q in zip(on, on[1:]) if math.dist(p, q) > 1e-9]
+    return pieces
+
+
+class _Points:
+    """Node ids of plan points: a declared node where one stands, a new point node elsewhere."""
+    def __init__(self, nodes):
+        self.ids = {_key((n.x_m, n.y_m)): n.id for n in nodes}
+        self.new = []
+
+    def id(self, p, prefix):
+        key = _key(p)
+        if key not in self.ids:
+            ident = f"{prefix}-P{len(self.new) + 1}"
+            self.ids[key] = ident
+            self.new.append(Node(ident, "point", p[0], p[1], 0.0))
+        return self.ids[key]
+
+
+def build(nodes, networks, obstacles, rules):
+    """The nodes and stretches of every network (source id, [load ids]) generated: tray stretches split at the taps
+    of the loads, and a conduit from each tap to its load (none where the load stands on the tray)."""
+    at = {n.id: n for n in nodes}
+    points, stretches = _Points(nodes), []
+    for i, (source, loads) in enumerate(networks):
+        prefix = f"N{i + 1}"
+        found = generate((at[source].x_m, at[source].y_m), [(q, at[q].x_m, at[q].y_m) for q in loads], obstacles, rules)
+        if found is None:
+            raise ParameterError(f"cable-routing.generate: network {prefix} from {source} finds no layout clear of what is built")
+        taps = {load: tap for load, tap, _ in found.taps}
+        for k, (a, b) in enumerate(_cut_at(found.runs, taps.values())):
+            stretches.append(Stretch(f"{prefix}-T{k + 1}", points.id(a, prefix), points.id(b, prefix), "tray"))
+        for k, (load, tap) in enumerate(sorted(taps.items())):
+            here = points.id(tap, prefix)
+            if here != load:
+                stretches.append(Stretch(f"{prefix}-D{k + 1}", here, load, "conduit"))
+    return tuple(nodes) + tuple(points.new), tuple(stretches)

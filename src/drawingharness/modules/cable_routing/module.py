@@ -8,7 +8,7 @@ from drawingharness.core.errors import ParameterError
 from drawingharness.core.formatting import compact
 from drawingharness.core.module import Module
 from drawingharness.core.storage import read_json
-from drawingharness.modules.cable_routing import domain, drawing, parameters
+from drawingharness.modules.cable_routing import domain, drawing, network, parameters
 from drawingharness.shared import scene3d
 from drawingharness.shared.dxf import reader
 from drawingharness.shared.trays import existing
@@ -45,7 +45,20 @@ class CableRoutingModule(Module):
         return parameters.parse(raw)
 
     def acquire(self, p, services):
-        """Read the raceways and ladders already built from the DXF of the base, when the project gives it."""
+        """Read the raceways and ladders already built from the DXF of the base, when the project gives it, then lay out
+        the networks the project asks to generate."""
+        return self._generated(self._read_existing(p, services))
+
+    @staticmethod
+    def _generated(p):
+        if p.generate is None:
+            return p
+        obstacles = p.existing.obstacles if p.existing else ()
+        nodes, made = network.build(p.nodes, p.generate.networks, obstacles, p.generate.rules)
+        return replace(p, nodes=nodes, stretches=p.stretches + made)
+
+    @staticmethod
+    def _read_existing(p, services):
         if p.existing is None or not p.existing.dxf:
             return p
         if services.project_directory is None:
@@ -145,7 +158,8 @@ class CableRoutingModule(Module):
         labels = {c.stretch: size_text(c) for c in r.containers}
         font = self.catalog.text_style["font"]["regular"]
         (directory / f"{p.drawing_code}.dxf").write_bytes(drawing.dxf(self.catalog, font, p, r.containers, labels, r.crossings))
-        files = [directory / f"{p.drawing_code}.dxf", drawing.preview(p.nodes, p.stretches, r.containers, words(), directory / PREVIEW)]
+        files = [directory / f"{p.drawing_code}.dxf", drawing.preview(p.nodes, p.stretches, r.containers, words(), directory / PREVIEW,
+                                                                         p.existing.obstacles if p.existing else ())]
         return files + (self._model(p, r, directory, font) if p.trays else [])
 
     def _model(self, p, r, directory, font):

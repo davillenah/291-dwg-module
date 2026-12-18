@@ -4,6 +4,9 @@ Optional, for drawing the trays as what they are: `trays` (kind, height, rail he
 the clearances of a crossing), per stretch its `tray_kind`, `z_m` and `compartments`, per route its `compartment`, and
 the `sections` cut through the 3D model.
 
+Optional, instead of `stretches`: `generate` (CHG-045), the networks to lay out (a source node and the load nodes it
+feeds) and the weights of the layout (`network`): the trays and the drops to the loads are made from them.
+
 Optional, for keeping new trays off what is already built: `existing` (CHG-052), the raceways of other systems and the
 access ladders of the base plan, read from its DXF (`dxf`, by the project's layers and name patterns) or declared
 (`items`), with the least gap kept beside them.
@@ -82,6 +85,13 @@ class Sizing:
 
 
 @dataclass(frozen=True)
+class Generate:
+    """The networks to lay out ((source node, (load nodes, ...)), ...) and the rules of `network.generate`."""
+    networks: tuple
+    rules: dict
+
+
+@dataclass(frozen=True)
 class Existing:
     """What is already built: the obstacles declared or read from the base DXF, and how they are recognised there."""
     dxf: str
@@ -102,6 +112,7 @@ class Parameters:
     trays: TrayDrawing = None  # None: the network is drawn as lines, with no 3D model
     sections: tuple = field(default_factory=tuple)
     existing: Existing = None
+    generate: Generate = None
 
     def z_of(self, stretch):
         return stretch.z_m if stretch.z_m is not None else self.trays.z_m
@@ -223,13 +234,34 @@ def _existing(reader):
     return Existing(dxf, units, rules, r.number("gap_m", minimum=0), items)
 
 
+GENERATE_RULES = ("row_tolerance_m", "width_m", "gap_m", "share_m", "fitting_cost_m", "crossing_cost_m", "drop_cost")
+
+
+def _generate(reader, ids):
+    if "generate" not in reader.data:
+        return None
+    r = reader.section("generate")
+    networks = []
+    for i, item in enumerate(r.raw("networks", []) or []):
+        n = ParameterReader(item, f"cable-routing.generate.networks[{i}]")
+        loads = tuple(n.raw("loads", []))
+        if not loads or {n.text("source"), *loads} - ids:
+            raise ParameterError(f"{n._where('loads')}: give the source and its loads as nodes that exist")
+        networks.append((n.text("source"), loads))
+    if not networks:
+        raise ParameterError("cable-routing.generate.networks: expected a non-empty list")
+    rules = r.section("rules")
+    return Generate(tuple(networks), {k: rules.number(k, minimum=0) for k in GENERATE_RULES})
+
+
 def parse(raw):
     reader = ParameterReader(raw, "cable-routing")
     nodes = tuple(_node(r) for r in _items(reader, "nodes"))
     ids = {n.id for n in nodes}
     if len(ids) != len(nodes):
         raise ParameterError("cable-routing.nodes: a node appears twice")
-    stretches = tuple(_stretch(r) for r in _items(reader, "stretches"))
+    generate = _generate(reader, ids)
+    stretches = tuple(_stretch(r) for r in _items(reader, "stretches")) if "stretches" in reader.data or not generate else ()
     for s in stretches:
         if {s.start, s.end} - ids:
             raise ParameterError(f"cable-routing.stretches: {s.id} joins a node that does not exist")
@@ -245,4 +277,4 @@ def parse(raw):
     trays = _trays(reader)
     return Parameters(reader.text("drawing_code"), nodes, stretches, routes,
                       _sizing(ParameterReader(reader.raw("sizing"), "cable-routing.sizing")), reader.number("text_height_m", minimum=0.01),
-                      trays, _sections(reader, trays), _existing(reader))
+                      trays, _sections(reader, trays), _existing(reader), generate)
