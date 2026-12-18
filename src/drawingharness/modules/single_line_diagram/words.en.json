@@ -19,5 +19,6 @@
     "cable": "Cable",
     "length_m": "Length [m]",
     "device": "Protection"
-  }
+  },
+  "pilot_unfused": "Pilot lamp {device} is not fed through a fuse: signalling is protected with fuses, never a breaker; change it in the low-voltage data."
 }

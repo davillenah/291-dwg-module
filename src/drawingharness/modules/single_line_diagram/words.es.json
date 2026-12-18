@@ -19,5 +19,6 @@
     "cable": "Cable",
     "length_m": "Longitud [m]",
     "device": "Protección"
-  }
+  },
+  "pilot_unfused": "La lámpara piloto {device} no está alimentada a través de un fusible: la señalización se protege con fusibles, nunca con un interruptor; corregirlo en los datos de baja tensión."
 }
