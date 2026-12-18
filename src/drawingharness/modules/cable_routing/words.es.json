@@ -26,7 +26,11 @@
   "unknown": "El circuito {circuit} tiene recorrido pero el diseño de baja tensión no lo tiene.",
   "unrouted": "Circuitos del diseño de baja tensión sin recorrido declarado: {circuits}.",
   "compartment": "El circuito {circuit} pasa por la bandeja {stretch}, que está dividida en compartimentos, pero no indica ninguno: decir en qué compartimento va.",
-  "crossing": "Las bandejas {upper} y {lower} se cruzan con {gap} mm entre sus alturas, menos de lo que pide el proyecto: subir una de ellas o cambiar el recorrido."
+  "crossing": "Las bandejas {upper} y {lower} se cruzan con {gap} mm entre sus alturas, menos de lo que pide el proyecto: subir una de ellas o cambiar el recorrido.",
+  "on_top": "La bandeja {stretch} queda encima de la canalización existente {obstacle}: correrla al costado, o cruzarla en escuadra a otra altura.",
+  "access": "La bandeja {stretch} queda sobre la escalera de acceso {obstacle}: dejar libre la escalera.",
+  "near": "La bandeja {stretch} pasa a {gap} mm de la canalización o escalera existente {obstacle}, menos de lo que pide el proyecto.",
+  "crossing_existing": "La bandeja {stretch} cruza en escuadra la canalización existente {obstacle}: deben pasar a distinta altura."
  },
  "no_matters": "Sin asuntos abiertos.",
  "figure_title": "Recorridos y ocupación de canalizaciones"

@@ -26,7 +26,11 @@
   "unknown": "Circuit {circuit} has a route but the low-voltage design does not have it.",
   "unrouted": "Circuits of the low-voltage design without a declared route: {circuits}.",
   "compartment": "Circuit {circuit} goes through tray {stretch}, which is split into compartments, but it names none of them: say which compartment it takes.",
-  "crossing": "Trays {upper} and {lower} cross with {gap} mm between their heights, less than the project asks: raise one of them or change the route."
+  "crossing": "Trays {upper} and {lower} cross with {gap} mm between their heights, less than the project asks: raise one of them or change the route.",
+  "on_top": "Tray {stretch} lies on top of the existing raceway {obstacle}: move it beside it, or cross it square at another height.",
+  "access": "Tray {stretch} lies on the access ladder {obstacle}: keep the ladder free.",
+  "near": "Tray {stretch} runs {gap} mm from the existing raceway or ladder {obstacle}, less than the project asks.",
+  "crossing_existing": "Tray {stretch} crosses the existing raceway {obstacle} square: they must pass at different heights."
  },
  "no_matters": "No open matters.",
  "figure_title": "Cable routes and raceway fill"
