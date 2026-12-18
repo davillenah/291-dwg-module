@@ -56,6 +56,13 @@ class SingleLineDiagramModule(Module):
         return data
 
     @staticmethod
+    def _table(p):
+        """The rows under the columns, when the project asks for them, with their titles in the language of the run."""
+        if not p.table_rows:
+            return None
+        return domain.Table(p.table_rows, words()["table_rows"], p.table_row_mm, labels.table_cell)
+
+    @staticmethod
     def _voltage(circuit, system):
         return system["nominal_voltage_v"] if circuit["phases"] == 3 else system["phase_voltage_v"]
 
@@ -66,7 +73,8 @@ class SingleLineDiagramModule(Module):
         pages = []
         for board in requirements["loads.boards"]:
             own = [c for c in circuits if c["board"] == board["id"]]
-            pages += domain.plan_board(board, own, devices, feeders, symbols, self.mapping, requirements["drawing.free_zone"], p.layout)
+            pages += domain.plan_board(board, own, devices, feeders, symbols, self.mapping, requirements["drawing.free_zone"], p.layout,
+                                       self._table(p), tuple(self.mapping.get("group_types", ())))
         context = {name: requirements[f"drawing.{name}"] for name in ("sheet_format", "title_block", "free_zone", "identity", "modifications_list")}
         return Results(tuple(pages), tuple(domain.unprotected(circuits, devices)), len(circuits), context)
 

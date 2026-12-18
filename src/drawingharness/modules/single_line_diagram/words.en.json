@@ -9,5 +9,15 @@
   "circuits": "Circuits",
   "all_protected": "Every circuit has a protection device in the data received.",
   "sheet": "Sheet",
-  "line_inside": "Sheet {page} of board {board}: a line runs inside symbol {symbol}; redraw it so it stops at the terminals."
+  "line_inside": "Sheet {page} of board {board}: a line runs inside symbol {symbol}; redraw it so it stops at the terminals.",
+  "table_rows": {
+    "circuit": "Circuit",
+    "description": "Description",
+    "power_kw": "Power [kW]",
+    "ib_a": "Ib [A]",
+    "phases": "Phases",
+    "cable": "Cable",
+    "length_m": "Length [m]",
+    "device": "Protection"
+  }
 }

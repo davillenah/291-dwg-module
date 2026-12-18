@@ -30,6 +30,25 @@ def load_slots(v):
             "power": f"{compact(round(v['power_w'] / 1000, 3))} kW"}
 
 
+def table_cell(key, circuit, device, feeder):
+    """The text of one cell of the table of circuits under a single-line diagram (CHG-014); empty when not known."""
+    if key == "circuit":
+        return circuit["id"]
+    if key == "description":
+        return circuit["description"]
+    if key == "power_kw":
+        return compact(round(circuit["power_w"] / 1000, 2))
+    if key == "ib_a":
+        return compact(round(circuit["ib_a"], 1))
+    if key == "phases":
+        return str(circuit["phases"])
+    if key == "cable":
+        return cable_slots(feeder)["cable_spec"] if feeder else ""
+    if key == "length_m":
+        return compact(feeder["length_m"]) if feeder and "length_m" in feeder else ""
+    return f"{device['id']} {_a(device['in_a'])}" if device else ""
+
+
 def slots_for(kind, values):
     """Slot texts for a placed symbol; ``kind`` is ``protection``, ``cable`` or ``load``."""
     if kind == "protection":

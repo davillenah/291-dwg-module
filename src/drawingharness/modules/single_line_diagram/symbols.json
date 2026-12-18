@@ -1,7 +1,8 @@
 {
  "status": "pending review",
- "note": "Which symbol of the library draws each protection type, the cable and each kind of load; a device with a residual-current function is drawn as an RCBO, or as its device followed by an RCCB (device map of EPC-291). Chosen by the drafter, not by a standard.",
- "protection": {"mcb": "lv_mcb", "mccb": "lv_mccb_basic", "fusible_gg": "lv_fuse"},
+ "note": "Which symbol of the library draws each protection type, the cable and each kind of load; a device with a residual-current function is drawn as an RCBO, or as its device followed by an RCCB (device map of EPC-291). Chosen by the drafter, not by a standard. A device with no circuit is an incomer above the busbar, or a group when its type is a group type (CHG-014).",
+ "protection": {"mcb": "lv_mcb", "mccb": "lv_mccb_basic", "fusible_gg": "lv_fuse", "rccb": "lv_rccb", "lbs": "lv_switch_disconnector", "acb": "lv_acb_basic"},
+ "group_types": ["rccb"],
  "with_residual_current": {"mcb": ["lv_rcbo"], "mccb": ["lv_mccb_basic", "lv_rccb"], "fusible_gg": ["lv_fuse", "lv_rccb"]},
  "cable": "lv_cable_run",
  "load": {"lighting": "lv_lighting_load", "sockets": "lv_socket_outlet", "power": "lv_generic_load", "motor": "lv_motor_3ph", "hvac": "lv_generic_load", "other": "lv_generic_load"}
