@@ -10,5 +10,6 @@
     "en": ["05_Coordination", "DWG-CO-01_Clashes_between_Disciplines"]
   },
   "requires": [],
+  "optional": ["raceways.elements"],
   "publishes": ["coordination.clashes"]
 }

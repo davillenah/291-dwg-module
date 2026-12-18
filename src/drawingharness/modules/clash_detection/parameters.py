@@ -1,4 +1,7 @@
-"""The elements each discipline places and the separations the project asks between disciplines. Every value is declared."""
+"""The elements each discipline places and the separations the project asks between disciplines. Every value is declared.
+
+`use_raceways` (CHG-019): also check the trays and conduits `cable-routing` publishes (`raceways.elements`), so they
+need not be declared again."""
 from dataclasses import dataclass
 
 from drawingharness.core.errors import ParameterError
@@ -10,6 +13,7 @@ from drawingharness.modules.clash_detection.domain import Element, Rule
 class Parameters:
     elements: tuple
     rules: tuple
+    use_raceways: bool = False
 
 
 def _element(reader):
@@ -29,11 +33,12 @@ def _rule(reader):
 
 def parse(raw):
     reader = ParameterReader(raw, "clash-detection")
-    items = reader.raw("elements")
-    if not isinstance(items, list) or not items:
+    use_raceways = bool(reader.raw("use_raceways", False))
+    items = reader.raw("elements", [])
+    if not isinstance(items, list) or not (items or use_raceways):
         raise ParameterError("clash-detection.elements: expected a non-empty list")
     elements = tuple(_element(ParameterReader(x, f"clash-detection.elements[{i}]")) for i, x in enumerate(items))
     if len({e.id for e in elements}) != len(elements):
         raise ParameterError("clash-detection.elements: an id appears twice")
     rules = tuple(_rule(ParameterReader(x, f"clash-detection.rules[{i}]")) for i, x in enumerate(reader.raw("rules", [])))
-    return Parameters(elements, rules)
+    return Parameters(elements, rules, use_raceways)
