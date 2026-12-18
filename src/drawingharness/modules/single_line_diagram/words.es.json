@@ -9,5 +9,15 @@
   "circuits": "Circuitos",
   "all_protected": "Todos los circuitos tienen dispositivo de protección en los datos recibidos.",
   "sheet": "Lámina",
-  "line_inside": "Hoja {page} del tablero {board}: una línea pasa por dentro del símbolo {symbol}; redibujarla para que corte en los bornes."
+  "line_inside": "Hoja {page} del tablero {board}: una línea pasa por dentro del símbolo {symbol}; redibujarla para que corte en los bornes.",
+  "table_rows": {
+    "circuit": "Circuito",
+    "description": "Descripción",
+    "power_kw": "Potencia [kW]",
+    "ib_a": "Ib [A]",
+    "phases": "Fases",
+    "cable": "Cable",
+    "length_m": "Longitud [m]",
+    "device": "Protección"
+  }
 }
