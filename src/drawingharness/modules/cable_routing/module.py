@@ -106,7 +106,25 @@ class CableRoutingModule(Module):
                       used_pct=c.used_pct, limit_pct=c.limit_pct, status=c.status,
                       **({"compartments": [dict(id=i, circuits=list(cs), used_pct=u) for i, cs, u in c.compartments]}
                          if c.compartments else {})) for c in r.containers]
-        return [Output("routes.circuits", routes, "m", "calculated"), Output("raceways.sized", sized, "-", "calculated")]
+        return [Output("routes.circuits", routes, "m", "calculated"), Output("raceways.sized", sized, "-", "calculated"),
+                Output("raceways.elements", self._elements(p, r), "m", "calculated")]
+
+    @staticmethod
+    def _elements(p, r):
+        """Every tray and conduit as an element of the clash check: its axis in plan, its width and the band of heights
+        it fills (the axis height plus and minus half the rail, or half the diameter); none without `trays`."""
+        if p.trays is None:
+            return []
+        at = {n.id: [n.x_m, n.y_m] for n in p.nodes}
+        size = {c.stretch: c.size[0] / 1000 for c in r.containers}
+        least = {"tray": p.sizing.tray_sizes[0][0] / 1000, "conduit": p.sizing.conduit_mm[0] / 1000}
+        found = []
+        for s in p.stretches:
+            width = size.get(s.id, least[s.kind])
+            half = p.trays.rail_height_mm / 2000 if s.kind == "tray" else width / 2
+            found.append(dict(id=s.id, discipline="electrical", kind=s.kind, points=[at[s.start], at[s.end]], width_m=width,
+                              z_bottom_m=round(p.z_of(s) - half, 4), z_top_m=round(p.z_of(s) + half, 4)))
+        return found
 
     def markers(self, p, r):
         w = words()
