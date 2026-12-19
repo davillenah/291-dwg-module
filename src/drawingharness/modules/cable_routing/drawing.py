@@ -43,6 +43,16 @@ def _real_trays(doc, p, containers, crossings):
         doc.line(ROLES["tray"], a, b)
 
 
+def bill(p, containers):
+    """The parts of the drawn trays (CHG-060), counted on the plan the drawing is made of; none without `trays`."""
+    if not p.trays:
+        return []
+    at = {n.id: (n.x_m * MM, n.y_m * MM) for n in p.nodes}
+    sizes = trays_sizes(p)
+    runs = trays_of(p, containers)
+    return layout.bill(layout.plan(at, runs, sizes), runs, sizes.joint_pitch)
+
+
 def trays_sizes(p):
     return TraySizes(**p.trays.sizes_mm)
 

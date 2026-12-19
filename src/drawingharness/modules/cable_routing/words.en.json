@@ -33,5 +33,6 @@
   "crossing_existing": "Tray {stretch} crosses the existing raceway {obstacle} square: they must pass at different heights."
  },
  "no_matters": "No open matters.",
- "figure_title": "Cable routes and raceway fill"
+ "figure_title": "Cable routes and raceway fill",
+ "bill": {"none": "The trays are drawn as lines: there are no parts to count (declare them with `trays`).", "part": "Part", "width": "Width [mm]", "count": "Quantity", "length": "Metres", "parts": {"straight": "Straight", "bend": "Bend", "tee": "Tee", "cross": "Cross", "reducer": "Reducer"}, "kinds": {"ladder": "ladder", "perforated": "perforated", "solid": "solid", "wire_mesh": "wire mesh", "channel": "channel"}}, "dash": "–"
 }

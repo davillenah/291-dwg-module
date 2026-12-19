@@ -107,7 +107,8 @@ class CableRoutingModule(Module):
                       **({"compartments": [dict(id=i, circuits=list(cs), used_pct=u) for i, cs, u in c.compartments]}
                          if c.compartments else {})) for c in r.containers]
         return [Output("routes.circuits", routes, "m", "calculated"), Output("raceways.sized", sized, "-", "calculated"),
-                Output("raceways.elements", self._elements(p, r), "m", "calculated")]
+                Output("raceways.elements", self._elements(p, r), "m", "calculated"),
+                Output("raceways.bill", drawing.bill(p, r.containers), "-", "calculated")]
 
     @staticmethod
     def _elements(p, r):
@@ -140,8 +141,22 @@ class CableRoutingModule(Module):
         return {"DRAWING": f"{p.drawing_code}.dxf", "TABLE_ROUTES": "\n".join(routes), "TABLE_RACEWAYS": "\n".join(sized),
                 "TRAY_FILL": compact(s.tray_fill_pct), "CONDUIT_FILL": " / ".join(compact(s.conduit_fill_pct[k]) for k in ("1", "2", "many")),
                 "NEAR": compact(round(s.near_ratio * 100)), "NODES": str(len(p.nodes)), "STRETCHES": str(len(p.stretches)),
-                "ROUTED": str(sum(x.found for x in r.routes)),
+                "ROUTED": str(sum(x.found for x in r.routes)), "TRAY_BILL": self._bill(p, r, w),
                 "OPEN_MATTERS": "\n".join(f"- {m}" for _, m in self._matters(r, w)) or w["no_matters"]}
+
+    @staticmethod
+    def _bill(p, r, w):
+        """The parts of the drawn trays as a table (CHG-060), or a line when the trays are drawn as lines."""
+        rows = drawing.bill(p, r.containers)
+        if not rows:
+            return w["bill"]["none"]
+        b = w["bill"]
+        table = [f"| {b['part']} | {w['kind']} | {b['width']} | {b['count']} | {b['length']} |", "|---|---|---|---|---|"]
+        for x in rows:
+            width = compact(x["width_mm"]) + (f" / {compact(x['other_mm'])}" if x["other_mm"] else "")
+            length = compact(round(x["length_m"], 1)) if x["part"] == "straight" else w["dash"]
+            table.append(f"| {b['parts'][x['part']]} | {b['kinds'].get(x['kind'], x['kind'])} | {width} | {x['count']} | {length} |")
+        return "\n".join(table)
 
     @staticmethod
     def _matters(r, w):

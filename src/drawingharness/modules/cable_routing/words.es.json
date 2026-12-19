@@ -33,5 +33,6 @@
   "crossing_existing": "La bandeja {stretch} cruza en escuadra la canalización existente {obstacle}: deben pasar a distinta altura."
  },
  "no_matters": "Sin asuntos abiertos.",
- "figure_title": "Recorridos y ocupación de canalizaciones"
+ "figure_title": "Recorridos y ocupación de canalizaciones",
+ "bill": {"none": "Las bandejas se dibujan como líneas: no hay piezas que contar (se declaran con `trays`).", "part": "Pieza", "width": "Ancho [mm]", "count": "Cantidad", "length": "Metros", "parts": {"straight": "Tramo recto", "bend": "Curva", "tee": "Te", "cross": "Cruz", "reducer": "Reducción"}, "kinds": {"ladder": "escalera", "perforated": "perforada", "solid": "ciega", "wire_mesh": "de alambre", "channel": "canal"}}, "dash": "–"
 }

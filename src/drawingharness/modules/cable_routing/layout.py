@@ -239,3 +239,39 @@ def broken(drawn, trays_, crossings, clearance):
         upper, key = by_id[c.upper], drawn["owner"][c.lower]
         lines[key] = trays.break_under(lines[key], [upper.a, upper.b], upper.width, clearance)
     return lines
+
+
+def _bends(points):
+    """How many times a run turns between its ends (each turn is one bend of the run)."""
+    turns = 0
+    for p, q, r in zip(points, points[1:], points[2:]):
+        if not _opposite(_unit(q, p), _unit(q, r)):
+            turns += 1
+    return turns
+
+
+def bill(drawn, trays_, straight_mm):
+    """The parts of the drawn trays (CHG-060): per kind and width the metres of straight tray and the sections of
+    `straight_mm` they take (each run cut from whole sections, its offcut not reused), the bends of the runs, and each tee, cross and reducer, as rows
+    ``{part, kind, width_mm, other_mm, count, length_m}`` sorted by part, kind and width."""
+    by_id, rows = {t.id: t for t in trays_}, {}
+
+    def add(part, kind, width, other=0.0, count=1, length=0.0):
+        row = rows.setdefault((part, kind, width, other), dict(part=part, kind=kind, width_mm=width, other_mm=other, count=0, length_m=0.0))
+        row["count"] += count
+        row["length_m"] += length
+    for ids, points in drawn["runs"]:
+        tray = by_id[ids[0]]
+        length = sum(math.dist(p, q) for p, q in zip(points, points[1:])) / 1000.0
+        add("straight", tray.kind, tray.width, length=length, count=math.ceil(length * 1000.0 / straight_mm - 1e-9))
+        if _bends(points):
+            add("bend", tray.kind, tray.width, count=_bends(points))
+    for j in drawn["junctions"].values():
+        if j["type"] in ("tee", "cross"):
+            add(j["type"], j["kind"], j["width"])
+        elif j["type"] == "reducer":
+            add("reducer", j["kind"], j["big"], j["small"])
+    for row in rows.values():
+        row["length_m"] = round(row["length_m"], 3)
+    order = ("straight", "bend", "tee", "cross", "reducer")
+    return sorted(rows.values(), key=lambda r: (order.index(r["part"]), r["kind"], r["width_mm"], r["other_mm"]))
