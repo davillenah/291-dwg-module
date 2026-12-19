@@ -1595,7 +1595,8 @@
      "x": -0.8,
      "y": 50.07,
      "anchor": "start",
-     "size": 2.5
+     "size": 2.5,
+     "rotation": 90.0
     },
     {
      "key": "cable_spec",
@@ -1604,7 +1605,8 @@
      "x": 2.9,
      "y": 50.07,
      "anchor": "start",
-     "size": 1.7
+     "size": 1.7,
+     "rotation": 90.0
     },
     {
      "key": "cable_insulation",
@@ -1613,7 +1615,8 @@
      "x": 6.0,
      "y": 50.07,
      "anchor": "start",
-     "size": 1.7
+     "size": 1.7,
+     "rotation": 90.0
     },
     {
      "key": "manufacturer",

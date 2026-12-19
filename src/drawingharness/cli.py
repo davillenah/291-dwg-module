@@ -25,6 +25,7 @@ from drawingharness.knowledge.library import BLOCK_PAGES, Library
 from drawingharness.knowledge.standards import Standards
 from drawingharness.knowledge.repository import STATUSES, KnowledgeBase
 from drawingharness.shared.dxf.checks import background_fills, layouts_without_page_setup, unnamed_anonymous_blocks
+from drawingharness.shared.dxf.overlaps import overlapping_texts
 from drawingharness.shared.dxf.preview import preview_svg
 from drawingharness.shared.symbols import sync as symbol_sync
 
@@ -290,6 +291,9 @@ def _add_checks(commands):
     view = commands.add_parser("preview-dxf", help="write a check view (SVG) of a DXF with its texts, on a light and a dark background")
     view.add_argument("files", nargs="+")
     view.add_argument("--background", choices=("light", "dark", "both"), default="both")
+    delivery = commands.add_parser("delivery-check", help="check the drawings of a job before they go to the client (CHG-070)")
+    delivery.add_argument("directory")
+    delivery.add_argument("--job", required=True, help="the job folder whose drawings are checked")
 
 
 def _check_dxf(arguments):
@@ -306,6 +310,35 @@ def _check_dxf(arguments):
             print(f"{name}: warning: anonymous block {block} has no dynamic block behind it; a bound XREF loses that data (CHG-067)")
     print(f"{found} fill(s) of colour 7")
     return 1 if found else 0
+
+
+def _drawing_findings(path):
+    """What must be fixed in one finished drawing, and what is only worth a look."""
+    text = path.read_text(encoding="cp1252", errors="replace")
+    fix = [f"{fill.kind} on layer {fill.layer} ({fill.where}) has colour 7" for fill in background_fills(text)]
+    fix += [f"texts overlap in {o.space} at {o.at[0]:g}, {o.at[1]:g}: {o.first!r} and {o.second!r}" for o in overlapping_texts(text)]
+    look = [f"layout {name} has no page setup" for name in layouts_without_page_setup(text)]
+    look += [f"anonymous block {name} has no dynamic block behind it" for name in unnamed_anonymous_blocks(text)]
+    return fix, look
+
+
+def _delivery_check(arguments):
+    """The drawing discipline's part of the delivery check the coordinator runs (CHG-051, CHG-070): every DXF of the job;
+    a non-zero exit when one has to be fixed. External references and forbidden words are the coordinator's own checks."""
+    job = Path(arguments.job)
+    if not job.is_dir():
+        raise ProjectError(f"{job}: the job folder does not exist")
+    drawings = sorted(p for p in job.rglob("*") if p.suffix.lower() == ".dxf" and p.is_file())
+    errors = 0
+    for path in drawings:
+        fix, look = _drawing_findings(path)
+        errors += len(fix)
+        for line in fix:
+            print(f"{path}: {line}")
+        for line in look:
+            print(f"{path}: warning: {line}")
+    print(f"delivery check: {len(drawings)} drawing(s), {errors} to fix", file=sys.stderr if errors else sys.stdout)
+    return 1 if errors else 0
 
 
 def _preview_dxf(arguments):
@@ -390,7 +423,8 @@ def _symbols(arguments):
 
 HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "import": _import, "show": _show, "new": _new, "simulate": _simulate, "status": _status,
             "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "knowledge": _knowledge,
-            "council": _council, "questionnaire": _questionnaire, "symbols": _symbols, "check-dxf": _check_dxf, "preview-dxf": _preview_dxf}
+            "council": _council, "questionnaire": _questionnaire, "symbols": _symbols, "check-dxf": _check_dxf, "preview-dxf": _preview_dxf,
+            "delivery-check": _delivery_check}
 
 
 def main(argv=None):
