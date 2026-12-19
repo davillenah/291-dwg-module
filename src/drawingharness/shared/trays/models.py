@@ -39,6 +39,7 @@ CARRY = ("straight", "elbow90", "elbow45", "elbow30", "elbow60", "elbow_adjustab
 MM = 1000.0
 INCH_MM = 25.4
 TOLERANCE = (3.0, 0.02)  # mm and fraction: a solid fits a measured size within the larger of the two
+HULL_TOLERANCE = (3.0, 0.15)  # a solid banded from all the views of a part, whose drawings disagree among themselves
 
 
 @lru_cache(maxsize=1)
@@ -206,6 +207,18 @@ def fits(mesh, m):
     return across and near(z, want[2])
 
 
+def fits_within(mesh, m):
+    """True when a solid banded from the views stands inside the measured box (either way round, within
+    HULL_TOLERANCE: the measured box may hold centre lines, the views may disagree) and is nearly as tall."""
+    x, y, z = extents_mm(mesh)
+    want = _envelope_mm(m)
+
+    def room(b):
+        return max(HULL_TOLERANCE[0], HULL_TOLERANCE[1] * b)
+    inside = all(a <= b + room(b) for a, b in zip(sorted((x, y)), sorted(want[:2])))
+    return inside and abs(z - want[2]) <= room(want[2])
+
+
 def _turned(mesh):
     """The mesh turned a quarter about z: x and y swapped (and the faces turned back outwards)."""
     return {"vertices": [[y, x, z] for x, y, z in mesh["vertices"]], "faces": [list(reversed(f)) for f in mesh["faces"]]}
@@ -243,7 +256,8 @@ def _drawn_mesh(m, code):
     args = (found["pieces"], solids()["profiles"])
     if not any(p["k"] == "view" for p in found["pieces"]):
         mesh = D.pieces_mesh(*args, 0.0, found.get("profile", ""))
-        return mesh if mesh and fits(mesh, m) else None
+        check = fits_within if found.get("hull") else fits
+        return mesh if mesh and check(mesh, m) else None
     for axes in D.VIEW_AXES:
         mesh = D.pieces_mesh(*args, size[axes[2]], found.get("profile", ""), axes)
         if mesh and fits(mesh, m):
@@ -262,7 +276,7 @@ def piece(m):
     drawn = _drawn_mesh(m, item["code"])
     shape = "drawn" if drawn else "parametric"
     mesh = drawn or mesh
-    if mesh is None or not fits(mesh, m):
+    if mesh is None or not (drawn or fits(mesh, m)):  # a drawn solid passed its own check
         mesh, shape = _outline_mesh(m, item["code"]), "outline"
     if mesh is None:
         x, y, z = (v / MM for v in _envelope_mm(m))

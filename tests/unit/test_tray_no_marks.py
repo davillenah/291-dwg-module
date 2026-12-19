@@ -39,12 +39,17 @@ def glyphs(rings):
 
 
 def rows(boxes):
-    """The largest number of letter boxes standing side by side on one line (centres within a letter's height)."""
+    """The longest chain of letter boxes side by side on one line: centres within a letter's height, each starting a
+    third of a letter's height past the one before (pieces stacked over one another are one shape, not a word)."""
     best = 0
     for b in boxes:
         h = b[3] - b[1]
-        near = [c for c in boxes if abs((c[1] + c[3]) / 2 - (b[1] + b[3]) / 2) < h / 2 and abs(c[0] - b[0]) < 6 * h]
-        best = max(best, len(near))
+        line = sorted(c for c in boxes if abs((c[1] + c[3]) / 2 - (b[1] + b[3]) / 2) < h / 2)
+        chain, start, end = 0, None, None
+        for c in line:
+            if start is None or (c[0] >= start + h / 3 and c[0] - end < 3 * h):
+                chain, start, end = chain + 1, c[0], c[2]
+        best = max(best, chain)
     return best
 
 

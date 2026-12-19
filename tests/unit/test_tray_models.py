@@ -58,7 +58,9 @@ class ModelSolidTest(unittest.TestCase):
             p = M.piece(m)
             self.assertTrue(p["mesh"]["vertices"] and p["mesh"]["faces"], p["code"])
             self.assertTrue(all(len(f) in (3, 4) for f in p["mesh"]["faces"]), p["code"])
-            self.assertTrue(M.fits(p["mesh"], m), (p["code"], M.extents_mm(p["mesh"]), M._envelope_mm(m)))
+            hull = M.solids()["models"].get(p["code"], {}).get("hull") and p["shape"] == "drawn"
+            check = M.fits_within if hull else M.fits  # CHG-072: banded from views that disagree
+            self.assertTrue(check(p["mesh"], m), (p["code"], M.extents_mm(p["mesh"]), M._envelope_mm(m)))
             shapes[p["shape"]] += 1
         self.assertEqual(sum(shapes.values()), 507)
         self.assertGreater(shapes["drawn"], 400)
