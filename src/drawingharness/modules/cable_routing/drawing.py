@@ -137,8 +137,10 @@ def _junction_mesh(j, rail_m, sizes_mm, z):
     if j["type"] in ("tee", "cross"):
         width = j["width"] / MM
         p = _mesh_sizes(rail_m, j["width"])
-        arm = layout.trim(j, sizes_mm) / MM
-        mesh = junction.junction_mesh(j["kind"], width, rail_m, p, arm, radius, (1,) if j["type"] == "tee" else (-1, 1))
+        branch = j.get("branch_width")
+        arm = layout.trim(j, sizes_mm, "" if branch else None) / MM  # the main arms; the branches reach half the run
+        mesh = junction.junction_mesh(j["kind"], width, rail_m, p, arm, radius, (1,) if j["type"] == "tee" else (-1, 1),
+                                      branch / MM if branch else None, layout.trim(j, sizes_mm) / MM)
         u = (-j["u"][0], -j["u"][1])  # the 3D tee has its branch to +y, the plan one to -y
     else:
         big, small, length = j["big"] / MM, j["small"] / MM, j["big"] / MM

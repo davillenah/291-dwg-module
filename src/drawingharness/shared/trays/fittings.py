@@ -46,35 +46,38 @@ def _arc(centre, radius, first, turn, steps=8):
     return list(zip(pts, pts[1:]))
 
 
-def _junction(width, sizes, arm, branches, kind):
-    """A tee (one branch towards -y) or a cross (`branches` -1 and +1).
+def _junction(width, sizes, arm, branches, kind, branch=None):
+    """A tee (one branch towards -y) or a cross (`branches` -1 and +1); `branch` is the width of the branches when it is
+    narrower than the main run (CHG-069), the main width otherwise.
 
-    The arms start where the arcs that join the rails of a branch to the rails of the main run end.
+    The arms start where the arcs that join the rails of a branch to the rails of the main run end: the main arms at half
+    the branch plus the radius, the branches at half the main run plus the radius.
     """
     half, r = width / 2, sizes.radius
-    reach = half + r
-    far = max(arm, reach + sizes.joint_pitch / 4)
+    branch = branch if branch and 0 < branch < width else width
+    reach_x, reach_y = branch / 2 + r, half + r
+    far_x, far_y = max(arm, reach_x + sizes.joint_pitch / 4), max(arm, reach_y + sizes.joint_pitch / 4)
     lines = []
     for sx in (-1, 1):  # main run, each side
-        lines += tray_lines([(sx * reach, 0.0), (sx * far, 0.0)], kind, width, sizes)
+        lines += tray_lines([(sx * reach_x, 0.0), (sx * far_x, 0.0)], kind, width, sizes)
     for sy in branches:
-        lines += tray_lines([(0.0, sy * reach), (0.0, sy * far)], kind, width, sizes)
+        lines += tray_lines([(0.0, sy * reach_y), (0.0, sy * far_y)], kind, branch, sizes)
         for sx in (-1, 1):  # the arc from the branch rail to the main rail, centred on the corner of the two
             first = math.pi if sx == 1 else 0.0
             turn = (-sy * math.pi / 2 - first + math.pi) % (2 * math.pi) - math.pi
-            lines += _arc((sx * reach, sy * reach), r, first, turn)
+            lines += _arc((sx * reach_x, sy * reach_y), r, first, turn)
     if len(branches) == 1:  # the main rails on the side with no branch run through
         for d in (-branches[0] * half, -branches[0] * (half - sizes.lip)):
-            lines.append(((-reach, d), (reach, d)))
+            lines.append(((-reach_x, d), (reach_x, d)))
     return lines
 
 
-def tee(width, sizes, arm=None, kind="ladder", **_):
-    return _junction(width, sizes, _arm(width, arm), (-1,), kind)
+def tee(width, sizes, arm=None, kind="ladder", branch=None, **_):
+    return _junction(width, sizes, _arm(width, arm), (-1,), kind, branch)
 
 
-def cross(width, sizes, arm=None, kind="ladder", **_):
-    return _junction(width, sizes, _arm(width, arm), (-1, 1), kind)
+def cross(width, sizes, arm=None, kind="ladder", branch=None, **_):
+    return _junction(width, sizes, _arm(width, arm), (-1, 1), kind, branch)
 
 
 def _taper(big, small, sizes, length, offset, kind):

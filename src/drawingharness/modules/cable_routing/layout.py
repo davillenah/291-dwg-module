@@ -2,7 +2,7 @@
 
 Trays that meet at a node are joined: two in line with the same width and kind run through; two at an angle make one
 run with a bend of the inside radius; two in line with different widths meet at a central reducer; three (two in line
-and one square to them) at a tee; four square to each other at a cross. The two in line of a tee or a cross are of one
+and one square to them) at a tee; four square to each other at a cross; a branch narrower than the run keeps its width. The two in line of a tee or a cross are of one
 kind, the fitting's; a branch may be of another kind (a perforated branch off a ladder trunk joins the arm of the
 ladder tee). A tray at another height than most of those at the node passes by and takes no part in the fitting. Any
 other meeting is left as the stretches drawn up to the node. The dividers of a tray split into compartments run along it, and where two trays cross in plan
@@ -63,7 +63,7 @@ def _two(node, pair):
 
 
 def _many(pairs):
-    """A tee or a cross: (main direction u, the kind of the two in line) or None."""
+    """A tee or a cross: (main direction u, the kind of the two in line, the two in line) or None."""
     dirs = [u for _, u in pairs]
     for i, u in enumerate(dirs):
         mains = [j for j, v in enumerate(dirs) if j != i and _opposite(u, v)]
@@ -72,8 +72,20 @@ def _many(pairs):
             branch = (u[1], -u[0])  # the branch of a tee goes to the right of u (-y of the fitting)
             if len(pairs) == 3 and _opposite(rest[0], branch):
                 u = (-u[0], -u[1])
-            return u, pairs[i][0].kind
+            return u, pairs[i][0].kind, (pairs[i][0], pairs[mains[0]][0])
     return None
+
+
+def _crossing(items, main):
+    """The tee or cross of `items`; its branches narrower than the main run keep their own width (CHG-069)."""
+    u, kind, mains = main
+    width = max(t.width for t in mains)
+    branches = [t for t in items if t not in mains]
+    found = {"type": "tee" if len(items) == 3 else "cross", "u": u, "kind": kind, "width": max(t.width for t in items)}
+    narrow = max(t.width for t in branches)
+    if narrow < width:
+        found.update(width=width, branch_width=narrow, branches=tuple(t.id for t in branches))
+    return found
 
 
 def _at_one_height(items):
@@ -99,16 +111,18 @@ def junctions(node_at, trays_):
         elif len(items) in (3, 4):
             main = _many(pairs)
             if main:
-                kind = {"type": "tee" if len(items) == 3 else "cross", "u": main[0], "kind": main[1],
-                        "width": max(t.width for t in items)}
+                kind = _crossing(items, main)
         found[node] = dict(kind or {"type": "open"}, at=node_at[node])
     return found
 
 
-def trim(junction, sizes):
-    """How far from the node the stretches stop for the fitting of a junction (mm)."""
+def trim(junction, sizes, tray=None):
+    """How far from the node the stretches stop for the fitting of a junction (mm); with a narrower branch, the main
+    run stops at half the branch plus the radius and the branch (or `tray=None`) at half the main run (CHG-069)."""
     if junction["type"] in ("tee", "cross"):
-        return junction["width"] / 2 + sizes.radius + sizes.joint_pitch / 4
+        branch = junction.get("branch_width")
+        across = branch if branch and tray is not None and tray not in junction["branches"] else junction["width"]
+        return across / 2 + sizes.radius + sizes.joint_pitch / 4
     if junction["type"] == "reducer":
         return 1.5 * junction["big"]
     return 0.0
@@ -162,8 +176,8 @@ def _placed(lines, at, u, shift=0.0):
 def _fitting(junction, sizes):
     j = junction
     if j["type"] in ("tee", "cross"):
-        reach = j["width"] / 2 + sizes.radius
-        lines = trays.fitting_lines(j["type"], j["width"], sizes, arm=reach, kind=j["kind"])
+        reach = (j.get("branch_width") or j["width"]) / 2 + sizes.radius
+        lines = trays.fitting_lines(j["type"], j["width"], sizes, arm=reach, kind=j["kind"], branch=j.get("branch_width"))
         return _placed(lines, j["at"], j["u"])
     if j["type"] == "reducer":
         length = j["big"]
@@ -176,7 +190,7 @@ def _divider_cut(tray, node, found, sizes, by_id):
     """How far from `node` the dividers of a tray stop: clear of a fitting, or of the bend where two trays turn."""
     j = found[node]
     if j["type"] != "join":
-        return trim(j, sizes)
+        return trim(j, sizes, tray.id)
     other = next((t for t in by_id.values() if t.id != tray.id and node in (t.start, t.end)), None)
     if other is None or _opposite(_away(tray, node)[0], _away(other, node)[0]):
         return 0.0
@@ -204,9 +218,9 @@ def _settle(found, runs, sizes):
     changed = True
     while changed:
         changed = False
-        for _, points, (first, last) in runs:
+        for ids, points, (first, last) in runs:
             length = sum(math.dist(p, q) for p, q in zip(points, points[1:]))
-            if trim(found[first], sizes) + trim(found[last], sizes) >= length - 1e-6:
+            if trim(found[first], sizes, ids[0]) + trim(found[last], sizes, ids[-1]) >= length - 1e-6:
                 for node in (first, last):
                     if found[node]["type"] in ("tee", "cross", "reducer"):
                         found[node] = dict(found[node], type="open")
@@ -223,11 +237,11 @@ def plan(node_at, trays_, sizes):
     lines, owner = {}, {}
     for ids, points, (first, last) in runs:
         tray = by_id[ids[0]]
-        cut = _cut(points, trim(found[first], sizes), trim(found[last], sizes))
+        cut = _cut(points, trim(found[first], sizes, ids[0]), trim(found[last], sizes, ids[-1]))
         lines[ids[0]] = trays.tray_lines(cut, tray.kind, tray.width, sizes) + [d for i in ids for d in _dividers(by_id[i], found, sizes, by_id)]
         owner.update({i: ids[0] for i in ids})
     fittings = [ln for j in found.values() for ln in _fitting(j, sizes)]
-    runs = [(ids, _cut(points, trim(found[a], sizes), trim(found[b], sizes))) for ids, points, (a, b) in runs]
+    runs = [(ids, _cut(points, trim(found[a], sizes, ids[0]), trim(found[b], sizes, ids[-1]))) for ids, points, (a, b) in runs]
     return {"lines": lines, "owner": owner, "fittings": fittings, "junctions": found, "runs": runs}
 
 
@@ -268,7 +282,7 @@ def bill(drawn, trays_, straight_mm):
             add("bend", tray.kind, tray.width, count=_bends(points))
     for j in drawn["junctions"].values():
         if j["type"] in ("tee", "cross"):
-            add(j["type"], j["kind"], j["width"])
+            add(j["type"], j["kind"], j["width"], j.get("branch_width", 0.0))  # a narrower branch has its own piece
         elif j["type"] == "reducer":
             add("reducer", j["kind"], j["big"], j["small"])
     for row in rows.values():
