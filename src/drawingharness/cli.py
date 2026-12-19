@@ -25,6 +25,7 @@ from drawingharness.knowledge.library import BLOCK_PAGES, Library
 from drawingharness.knowledge.standards import Standards
 from drawingharness.knowledge.repository import STATUSES, KnowledgeBase
 from drawingharness.shared.dxf.checks import background_fills
+from drawingharness.shared.dxf.preview import preview_svg
 from drawingharness.shared.symbols import sync as symbol_sync
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -286,6 +287,9 @@ def _add_checks(commands):
     commands.add_parser("validate", help="validate an exchange envelope or exchange file").add_argument("file")
     fills = commands.add_parser("check-dxf", help="list the fills of colour 7 of DXF files, which cover the plan on a dark background")
     fills.add_argument("files", nargs="+")
+    view = commands.add_parser("preview-dxf", help="write a check view (SVG) of a DXF with its texts, on a light and a dark background")
+    view.add_argument("files", nargs="+")
+    view.add_argument("--background", choices=("light", "dark", "both"), default="both")
 
 
 def _check_dxf(arguments):
@@ -297,6 +301,17 @@ def _check_dxf(arguments):
             found += 1
     print(f"{found} fill(s) of colour 7")
     return 1 if found else 0
+
+
+def _preview_dxf(arguments):
+    """``<name>.light.svg`` and ``<name>.dark.svg`` beside each DXF (CHG-062)."""
+    for name in arguments.files:
+        path = Path(name)
+        text = path.read_text(encoding="cp1252", errors="replace")
+        for background in (("light", "dark") if arguments.background == "both" else (arguments.background,)):
+            out = path.with_suffix(f".{background}.svg")
+            out.write_text(preview_svg(text, background), encoding="utf-8")
+            print(f"written: {out}")
 
 
 def _library(arguments):
@@ -370,7 +385,7 @@ def _symbols(arguments):
 
 HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "import": _import, "show": _show, "new": _new, "simulate": _simulate, "status": _status,
             "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "knowledge": _knowledge,
-            "council": _council, "questionnaire": _questionnaire, "symbols": _symbols, "check-dxf": _check_dxf}
+            "council": _council, "questionnaire": _questionnaire, "symbols": _symbols, "check-dxf": _check_dxf, "preview-dxf": _preview_dxf}
 
 
 def main(argv=None):
