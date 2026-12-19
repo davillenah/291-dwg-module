@@ -51,7 +51,8 @@ def _slot_texts(doc, library, item, slots, height, ratio):
     for slot in record.label_slots:
         content = values.get(slot["key"])
         if content:
-            doc.text("sld.text", (item.x + slot["x"], _y(height, item.y + slot["y"])), slot["size"] * ratio, content, anchor=slot.get("anchor", "start"))
+            doc.text("sld.text", (item.x + slot["x"], _y(height, item.y + slot["y"])), slot["size"] * ratio, content,
+                     slot.get("rotation", 0.0), anchor=slot.get("anchor", "start"))
 
 
 def page_dxf(catalog, spec, library, slots, language, sheet_format, modifications, items, fields, curve_segments, font):

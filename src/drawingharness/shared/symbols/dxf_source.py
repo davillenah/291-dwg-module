@@ -283,6 +283,8 @@ def symbol_from_dxf(dxf_text, name, record):
 def _slot_record(entity, examples):
     key = entity.get("2", "").lower()
     x, y = _text_position(entity)
-    return {"key": key, "placeholder": "{" + key + "}", "example": examples.get(key) or entity.get("1", ""),
-            "x": round(x, 4), "y": round(-y, 4), "anchor": ANCHORS.get(int(entity.get("72", "0")), "start"),
-            "size": round(entity.number("40"), 4)}
+    record = {"key": key, "placeholder": "{" + key + "}", "example": examples.get(key) or entity.get("1", ""),
+              "x": round(x, 4), "y": round(-y, 4), "anchor": ANCHORS.get(int(entity.get("72", "0")), "start"),
+              "size": round(entity.number("40"), 4)}
+    angle = entity.number("50")
+    return dict(record, rotation=round(angle, 4)) if angle else record  # a slot turned in the master keeps its turn (CHG-070)
