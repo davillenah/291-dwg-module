@@ -80,16 +80,50 @@ class SymbolLibrary:
         root = ElementTree.parse(record.svg).getroot()
         return next((e for e in root.iter() if e.get("id") == record.catalog_id), root)
 
+    def type_label(self, symbol_id, view=None):
+        """The fixed text naming the kind of device (``MCB``, ``RCCB``) in the column of the tag slot, as
+        ``{content, x, y, size, anchor}``, or None when the symbol has no tag slot or no such text (CHG-059)."""
+        record = self.resolve(symbol_id, view)
+        found = _type_label_node(ElementTree.parse(record.svg).getroot(), record)
+        if found is None:
+            return None
+        node = found[0]
+        return dict(content=node.text.strip(), x=float(node.get("x")), y=float(node.get("y")), size=float(node.get("font-size")),
+                    anchor=node.get("text-anchor", "start"))
+
     def markup(self, symbol_id, values=None, view=None):
         """The whole symbol as SVG markup: geometry, fixed texts and label slots, without ports and metadata.
 
         ``values`` fills the slots by key (``{"tag": "-Q1"}``); a slot nobody fills stays blank. The origin of
         the markup is the upper port of the symbol, in millimetres.
         """
-        root = ElementTree.parse(self.resolve(symbol_id, view).svg).getroot()
+        record = self.resolve(symbol_id, view)
+        root = ElementTree.parse(record.svg).getroot()
+        if (values or {}).get("tag"):  # one name per symbol: the tag replaces the fixed name of the kind (CHG-059)
+            _drop_type_label(root, record)
         parts = [ElementTree.tostring(_clean(child), encoding="unicode") for child in root if _is_drawing(child)]
         text = "".join(part.replace(f' xmlns="{SVG_NAMESPACE}"', "") for part in parts)
         return fill_fields(text, values or {})
+
+
+def _type_label_node(root, record):
+    """``(text node, its parent)`` of the fixed text in the tag column: same x and anchor as the tag slot, not a slot."""
+    tag = next((s for s in record.label_slots if s["key"] == "tag"), None)
+    if tag is None:
+        return None
+    for parent in root.iter():
+        for node in parent:
+            if node.tag.split("}")[-1] != "text" or node.get("id") or node.get("transform") or not (node.text or "").strip():
+                continue
+            if abs(float(node.get("x", "nan")) - tag["x"]) < 0.05 and node.get("text-anchor", "start") == tag.get("anchor", "start"):
+                return node, parent
+    return None
+
+
+def _drop_type_label(root, record):
+    found = _type_label_node(root, record)
+    if found:
+        found[1].remove(found[0])
 
 
 def _is_drawing(element):

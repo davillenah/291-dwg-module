@@ -8,7 +8,9 @@
     <line x1="4.601" y1="13.333" x2="7.924" y2="13.333" stroke="#0000ff" stroke-width="0.25" />
     <polygon points="7.924,8.804 17.029,8.804 17.029,17.863 7.924,17.863" fill="none" stroke="#0000ff" stroke-width="0.25" />
     <text x="11.576" y="13.946" font-size="1.7" text-anchor="middle" fill="#0000ff">I</text>
-    <text x="13.377" y="13.946" font-size="1.7" text-anchor="middle" fill="#0000ff">Δ</text>
+    <line x1="12.765" y1="13.946" x2="13.989" y2="13.946" stroke="#0000ff" stroke-width="0.25" />
+    <line x1="13.989" y1="13.946" x2="13.377" y2="12.246" stroke="#0000ff" stroke-width="0.25" />
+    <line x1="13.377" y1="12.246" x2="12.765" y2="13.946" stroke="#0000ff" stroke-width="0.25" />
     <line x1="12.5" y1="8.804" x2="12.5" y2="5" stroke="#0000ff" stroke-width="0.25" stroke-dasharray="3 1" />
     <text x="-6.505" y="6" font-size="1.7" text-anchor="end" font-weight="bold" fill="#0000ff">RCD</text>
   </g>
