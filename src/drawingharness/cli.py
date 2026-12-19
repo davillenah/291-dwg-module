@@ -24,6 +24,7 @@ from drawingharness.knowledge.library import FOLDER as LIBRARY_FOLDER
 from drawingharness.knowledge.library import BLOCK_PAGES, Library
 from drawingharness.knowledge.standards import Standards
 from drawingharness.knowledge.repository import STATUSES, KnowledgeBase
+from drawingharness.shared.dxf.checks import background_fills
 from drawingharness.shared.symbols import sync as symbol_sync
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -116,8 +117,7 @@ def build_parser():
     status.add_argument("project", help="project directory, already run")
     schemas = commands.add_parser("schemas", help="regenerate the input schemas from a project")
     schemas.add_argument("project", help="project directory")
-    check = commands.add_parser("validate", help="validate an exchange envelope or exchange file")
-    check.add_argument("file")
+    _add_checks(commands)
     _add_library(commands)
     _add_standards(commands)
     symbols = commands.add_parser("symbols", help="symbol library: the DXF of each symbol is its master drawing")
@@ -281,6 +281,24 @@ def _validate(arguments):
     print(f"valid: {len(envelopes)} envelope(s)")
 
 
+def _add_checks(commands):
+    """Validation of exchange files, and checks of finished drawings as a CAD program shows them (CHG-063)."""
+    commands.add_parser("validate", help="validate an exchange envelope or exchange file").add_argument("file")
+    fills = commands.add_parser("check-dxf", help="list the fills of colour 7 of DXF files, which cover the plan on a dark background")
+    fills.add_argument("files", nargs="+")
+
+
+def _check_dxf(arguments):
+    """Every HATCH or SOLID of colour 7 of each file (CHG-063); a non-zero exit when one is found."""
+    found = 0
+    for name in arguments.files:
+        for fill in background_fills(Path(name).read_text(encoding="cp1252", errors="replace")):
+            print(f"{name}: {fill.kind} on layer {fill.layer} ({fill.where}) has colour 7: draw the zone as an outline or give it a colour")
+            found += 1
+    print(f"{found} fill(s) of colour 7")
+    return 1 if found else 0
+
+
 def _library(arguments):
     library = Library(arguments.root)
     if arguments.action == "done":
@@ -352,14 +370,14 @@ def _symbols(arguments):
 
 HANDLERS = {"modules": _modules, "run": _run, "handoff": _handoff, "import": _import, "show": _show, "new": _new, "simulate": _simulate, "status": _status,
             "schemas": _schemas, "validate": _validate, "library": _library, "standards": _standards, "knowledge": _knowledge,
-            "council": _council, "questionnaire": _questionnaire, "symbols": _symbols}
+            "council": _council, "questionnaire": _questionnaire, "symbols": _symbols, "check-dxf": _check_dxf}
 
 
 def main(argv=None):
     arguments = build_parser().parse_args(argv)
     try:
-        HANDLERS[arguments.command](arguments)
+        code = HANDLERS[arguments.command](arguments)
     except HarnessError as error:
         print(f"error: {error}", file=sys.stderr)
         return 1
-    return 0
+    return code if isinstance(code, int) else 0

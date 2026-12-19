@@ -80,6 +80,8 @@ class DxfDocument:
         """A filled 2D solid of three or four corners, in DXF order."""
         if not 3 <= len(corners) <= 4:
             raise DxfError(f"a solid has three or four corners, not {len(corners)}")
+        if self.catalog.layer(role).color == DEFAULT_COLOR:  # colour 7 is white on a dark background and covers the plan (CHG-063)
+            raise DxfError(f"role {role}: a fill on a layer of colour {DEFAULT_COLOR} covers the drawing on a dark background; give the layer a colour")
         self._target(block).append(entities.solid(self._layer(role), corners))
 
     def face(self, role, corners, block=None):
