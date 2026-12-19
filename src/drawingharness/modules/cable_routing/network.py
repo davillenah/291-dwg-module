@@ -14,7 +14,9 @@ costs `crossing_cost_m`. Of every layout the one of least cost is kept: metres o
 and the drops from the run to the loads. Runs are square to the axes of the plan.
 
 `rules`: row_tolerance_m, width_m (the band kept clear), gap_m (beside an obstacle), share_m, fitting_cost_m,
-crossing_cost_m, drop_cost (per metre of drop). All are the project's: nothing here is a design value.
+crossing_cost_m, drop_cost (per metre of drop); optional merge_m (parallel lines of tray closer than this become one,
+except a line through a source) and min_spacing_m (the least spacing of two nodes on a line: the real length of a
+part). All are the project's: nothing here is a design value.
 """
 import math
 from dataclasses import dataclass
@@ -252,21 +254,82 @@ class _Points:
         return self.ids[key]
 
 
+def _clusters(values, reach, anchors):
+    """{value: the value it moves to}: values closer than `reach` in a chain join, on an anchor when one is among them
+    (a line through a source never moves), else on the value carrying the most tray."""
+    moved, group = {}, []
+    for v in sorted(values) + [math.inf]:
+        if group and v - group[-1] > reach:
+            fixed = [g for g in group if any(abs(g - a) < 1e-9 for a in anchors)]
+            target = fixed[0] if fixed else max(group, key=lambda g: (values[g], -g))
+            moved.update({g: target for g in group})
+            group = []
+        group.append(v)
+    return moved
+
+
+def _snap(runs, sources, merge_m):
+    """Close parallel lines of tray become one line (CHG-061): (move point, runs moved and merged)."""
+    across = {"h": {}, "v": {}}
+    for a, b in runs:
+        kind, at = ("h", round(a[1], 9)) if abs(a[1] - b[1]) < 1e-9 else ("v", round(a[0], 9))
+        across[kind][at] = across[kind].get(at, 0.0) + math.dist(a, b)
+    ys = _clusters(across["h"], merge_m, [s[1] for s in sources]) if merge_m else {}
+    xs = _clusters(across["v"], merge_m, [s[0] for s in sources]) if merge_m else {}
+
+    def move(p):
+        return xs.get(round(p[0], 9), p[0]), ys.get(round(p[1], 9), p[1])
+    return move, _merge([(move(a), move(b)) for a, b in runs if math.dist(move(a), move(b)) > 1e-9])
+
+
+def _gather(taps, pieces, min_spacing_m):
+    """Taps closer than `min_spacing_m` to a fitting or to an earlier tap on the same line go to that point, so no part
+    is shorter than the least spacing of two nodes (CHG-061)."""
+    fixed = [p for piece in pieces for p in piece]
+    gathered = {}
+    for load, tap in sorted(taps.items()):
+        near = [q for q in fixed + list(gathered.values())
+                if (abs(q[0] - tap[0]) < 1e-9 or abs(q[1] - tap[1]) < 1e-9) and 1e-9 < math.dist(q, tap) < min_spacing_m]
+        gathered[load] = min(near, key=lambda q: math.dist(q, tap)) if near else tap
+    return gathered
+
+
+def _trim(pieces, keep):
+    """Pieces that end nowhere (not at a tap, a source or another piece) are cut back: no tray goes and comes back."""
+    pieces = list(pieces)
+    while True:
+        degree = {}
+        for a, b in pieces:
+            for p in (a, b):
+                degree[_key(p)] = degree.get(_key(p), 0) + 1
+        loose = [(a, b) for a, b in pieces if any(degree[_key(p)] == 1 and _key(p) not in keep for p in (a, b))]
+        if not loose:
+            return pieces
+        pieces = [x for x in pieces if x not in loose]
+
+
 def build(nodes, networks, obstacles, rules):
-    """The nodes and stretches of every network (source id, [load ids]) generated: tray stretches split at the taps
-    of the loads, and a conduit from each tap to its load (none where the load stands on the tray)."""
+    """The nodes and stretches of every network (source id, [load ids]) generated, laid as ONE tray network: the runs of
+    all of them merged where they share a line, close lines joined, taps gathered, dead ends cut; the trays split at
+    the taps of the loads, and a conduit from each tap to its load (none where the load stands on the tray)."""
     at = {n.id: n for n in nodes}
-    points, stretches = _Points(nodes), []
+    points, stretches, runs, taps, sources = _Points(nodes), [], [], {}, []
     for i, (source, loads) in enumerate(networks):
-        prefix = f"N{i + 1}"
         found = generate((at[source].x_m, at[source].y_m), [(q, at[q].x_m, at[q].y_m) for q in loads], obstacles, rules)
         if found is None:
-            raise ParameterError(f"cable-routing.generate: network {prefix} from {source} finds no layout clear of what is built")
-        taps = {load: tap for load, tap, _ in found.taps}
-        for k, (a, b) in enumerate(_cut_at(found.runs, taps.values())):
-            stretches.append(Stretch(f"{prefix}-T{k + 1}", points.id(a, prefix), points.id(b, prefix), "tray"))
-        for k, (load, tap) in enumerate(sorted(taps.items())):
-            here = points.id(tap, prefix)
-            if here != load:
-                stretches.append(Stretch(f"{prefix}-D{k + 1}", here, load, "conduit"))
+            raise ParameterError(f"cable-routing.generate: network N{i + 1} from {source} finds no layout clear of what is built")
+        runs += found.runs
+        taps.update({load: tap for load, tap, _ in found.taps})
+        sources.append((at[source].x_m, at[source].y_m))
+    move, merged = _snap(runs, sources, rules.get("merge_m", 0.0))
+    taps = {load: move(tap) for load, tap in taps.items()}
+    pieces = _split(merged)
+    taps = _gather(taps, pieces, rules.get("min_spacing_m", 0.0)) if rules.get("min_spacing_m") else taps
+    keep = {_key(p) for p in [*taps.values(), *sources]}
+    for k, (a, b) in enumerate(_trim(_cut_at(pieces, taps.values()), keep)):
+        stretches.append(Stretch(f"N1-T{k + 1}", points.id(a, "N1"), points.id(b, "N1"), "tray"))
+    for k, (load, tap) in enumerate(sorted(taps.items())):
+        here = points.id(tap, "N1")
+        if here != load:
+            stretches.append(Stretch(f"N1-D{k + 1}", here, load, "conduit"))
     return tuple(nodes) + tuple(points.new), tuple(stretches)

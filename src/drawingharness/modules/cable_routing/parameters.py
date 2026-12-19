@@ -235,6 +235,7 @@ def _existing(reader):
 
 
 GENERATE_RULES = ("row_tolerance_m", "width_m", "gap_m", "share_m", "fitting_cost_m", "crossing_cost_m", "drop_cost")
+OPTIONAL_RULES = ("merge_m", "min_spacing_m")  # one tray network: close lines joined, least spacing of nodes (CHG-061)
 
 
 def _generate(reader, ids):
@@ -251,7 +252,9 @@ def _generate(reader, ids):
     if not networks:
         raise ParameterError("cable-routing.generate.networks: expected a non-empty list")
     rules = r.section("rules")
-    return Generate(tuple(networks), {k: rules.number(k, minimum=0) for k in GENERATE_RULES})
+    found = {k: rules.number(k, minimum=0) for k in GENERATE_RULES}
+    found.update({k: rules.number(k, minimum=0, default=0) for k in OPTIONAL_RULES})
+    return Generate(tuple(networks), found)
 
 
 def parse(raw):
