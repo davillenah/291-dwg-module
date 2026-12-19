@@ -28,6 +28,10 @@ Each raceway takes the smallest commercial size whose free section holds that of
 
 ![](./assets/cable_routing.png){ width=95% }
 
+Tray parts counted on the drawing (straights in whole sections):
+
+@@TRAY_BILL@@
+
 ::: {custom-style="Anexo"}
 Figure 1. Cable routes and raceway fill.
 :::

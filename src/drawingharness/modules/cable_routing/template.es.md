@@ -28,6 +28,10 @@ Cada canalización adopta la menor medida comercial cuya sección libre contiene
 
 ![](./assets/cable_routing.png){ width=95% }
 
+Piezas de bandeja contadas sobre el plano (tramos rectos en secciones enteras):
+
+@@TRAY_BILL@@
+
 ::: {custom-style="Anexo"}
 Figura 1. Recorridos y ocupación de las canalizaciones.
 :::

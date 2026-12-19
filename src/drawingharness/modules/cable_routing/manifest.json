@@ -10,5 +10,5 @@
     "en": ["04_Raceways", "DWG-MC-03_Cable_Routes_and_Raceways"]
   },
   "requires": ["loads.circuits", "feeders.sections"],
-  "publishes": ["routes.circuits", "raceways.sized", "raceways.elements"]
+  "publishes": ["routes.circuits", "raceways.sized", "raceways.elements", "raceways.bill"]
 }
