@@ -24,7 +24,7 @@ from drawingharness.knowledge.library import FOLDER as LIBRARY_FOLDER
 from drawingharness.knowledge.library import BLOCK_PAGES, Library
 from drawingharness.knowledge.standards import Standards
 from drawingharness.knowledge.repository import STATUSES, KnowledgeBase
-from drawingharness.shared.dxf.checks import background_fills
+from drawingharness.shared.dxf.checks import background_fills, layouts_without_page_setup, unnamed_anonymous_blocks
 from drawingharness.shared.dxf.preview import preview_svg
 from drawingharness.shared.symbols import sync as symbol_sync
 
@@ -296,9 +296,14 @@ def _check_dxf(arguments):
     """Every HATCH or SOLID of colour 7 of each file (CHG-063); a non-zero exit when one is found."""
     found = 0
     for name in arguments.files:
-        for fill in background_fills(Path(name).read_text(encoding="cp1252", errors="replace")):
+        text = Path(name).read_text(encoding="cp1252", errors="replace")
+        for fill in background_fills(text):
             print(f"{name}: {fill.kind} on layer {fill.layer} ({fill.where}) has colour 7: draw the zone as an outline or give it a colour")
             found += 1
+        for layout in layouts_without_page_setup(text):
+            print(f"{name}: warning: layout {layout} has no page setup and prints at an absurd scale (CHG-067)")
+        for block in unnamed_anonymous_blocks(text):
+            print(f"{name}: warning: anonymous block {block} has no dynamic block behind it; a bound XREF loses that data (CHG-067)")
     print(f"{found} fill(s) of colour 7")
     return 1 if found else 0
 
