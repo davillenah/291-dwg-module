@@ -85,11 +85,19 @@ def _moved(code, value, bx, by):
     return code, value
 
 
-def add_master_block(doc, name, text, block, roles, segments):
-    """Define block `name` in `doc` from block `block` of the master DXF `text`, its base point at the origin."""
+def _is_label(e, label):
+    """The fixed text naming the kind of device, which the drawing writes beside the insert instead (CHG-059)."""
+    return (label is not None and e.kind == "TEXT" and decode_text(e.get("1", "")).strip() == label["content"]
+            and abs(_text_position(e)[0] - label["x"]) < 0.05)
+
+
+def add_master_block(doc, name, text, block, roles, segments, type_label=None):
+    """Define block `name` in `doc` from block `block` of the master DXF `text`, its base point at the origin. The text
+    `type_label` (``{content, x}``) is left out of the block: the drawing writes it only beside an insert with no tag."""
     bx, by = _base(text, block)
     doc.define_block(name)
     for e in block_entities(text, block):
         if bx or by:
             e.codes = [_moved(c, v, bx, by) for c, v in e.codes]
-        _write(doc, e, name, block, roles, segments)
+        if not _is_label(e, type_label):
+            _write(doc, e, name, block, roles, segments)

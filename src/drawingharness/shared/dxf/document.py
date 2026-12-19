@@ -13,8 +13,14 @@ CODE_PAGE = "cp1252"
 CODE_PAGE_NAME = "ANSI_1252"
 
 
+PLAIN = {"\u2212": "-", "\u2082": "2", "\u2083": "3", "\u2084": "4", "\u2010": "-", "\u2011": "-"}  # no escape a CAD program may show raw (CHG-059)
+
+
 def _printable(character):
-    """The character itself when the Windows Latin code page (the one of the file) has it, else a U+XXXX escape sequence."""
+    """The character itself when the Windows Latin code page (the one of the file) has it, its plain twin (a minus sign as a
+    hyphen, a subscript digit as the digit), else a U+XXXX escape sequence."""
+    if character in PLAIN:
+        return PLAIN[character]
     try:
         character.encode(CODE_PAGE)
         return character

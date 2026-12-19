@@ -5189,7 +5189,6 @@
    ],
    "fixed_texts": [
     "I",
-    "Δ",
     "RCBO"
    ],
    "label_slots": [
@@ -5309,7 +5308,6 @@
     }
    ],
    "fixed_texts": [
-    "Δ",
     "I",
     "RCCB"
    ],
@@ -5412,7 +5410,6 @@
    ],
    "fixed_texts": [
     "I",
-    "Δ",
     "RCD"
    ],
    "label_slots": [

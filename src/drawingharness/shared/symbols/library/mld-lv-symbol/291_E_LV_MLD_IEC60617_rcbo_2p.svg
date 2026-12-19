@@ -30,7 +30,9 @@
     <line x1="10" y1="10.029" x2="10" y2="32.5" stroke="#0000ff" stroke-width="0.25" />
     <polygon points="15.701,5.662 17.73,5.662 17.73,10.191 15.701,10.191" fill="none" stroke="#0000ff" stroke-width="0.25" />
     <text x="14.566" y="8.538" font-size="1.7" text-anchor="middle" fill="#0000ff">I</text>
-    <text x="16.365" y="8.538" font-size="1.7" text-anchor="middle" fill="#0000ff">Δ</text>
+    <line x1="15.753" y1="8.538" x2="16.977" y2="8.538" stroke="#0000ff" stroke-width="0.25" />
+    <line x1="16.977" y1="8.538" x2="16.365" y2="6.838" stroke="#0000ff" stroke-width="0.25" />
+    <line x1="16.365" y1="6.838" x2="15.753" y2="8.538" stroke="#0000ff" stroke-width="0.25" />
     <line x1="17.73" y1="7.936" x2="19.995" y2="7.936" stroke="#0000ff" stroke-width="0.25" />
     <line x1="20" y1="6.794" x2="20" y2="9.059" stroke="#0000ff" stroke-width="0.25" />
     <line x1="15.441" y1="4.529" x2="15.441" y2="5.662" stroke="#0000ff" stroke-width="0.25" />

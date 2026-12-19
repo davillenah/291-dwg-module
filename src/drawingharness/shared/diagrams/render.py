@@ -45,6 +45,9 @@ def _slot_texts(doc, library, item, slots, height, ratio):
     """Label slots of a placed symbol, as texts in the model space (blocks are shared, labels are not)."""
     record = library.resolve(item.symbol)
     values = slots(item)
+    label = library.type_label(item.symbol)
+    if label and not values.get("tag"):  # one name per symbol: the kind only where no tag names the device (CHG-059)
+        doc.text("sld.text", (item.x + label["x"], _y(height, item.y + label["y"])), label["size"] * ratio, label["content"], anchor=label["anchor"])
     for slot in record.label_slots:
         content = values.get(slot["key"])
         if content:
@@ -71,7 +74,7 @@ def _symbol_block(doc, library, symbol, curve_segments, ratio):
     record = library.resolve(symbol)
     master = master_path(record)
     if master:
-        add_master_block(doc, symbol.upper(), read_dxf(master), master.stem, SYMBOL_ROLES, curve_segments)
+        add_master_block(doc, symbol.upper(), read_dxf(master), master.stem, SYMBOL_ROLES, curve_segments, library.type_label(symbol))
     else:
         add_symbol_block(doc, symbol.upper(), library.markup(symbol), SYMBOL_ROLES, curve_segments, ratio)
 
